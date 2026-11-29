@@ -1,0 +1,716 @@
+# Update Lengkap Formasi CPNS 2026: `D-III Teknologi Informasi` & `D-IV TRPL`
+
+> **Terakhir diperbarui:** Minggu, **29 November 2026 pukul 18.45 WIB**  
+> **Sumber Data:** API Resmi *Daftar Formasi* SSCASN BKN (`sscasn.bkn.go.id/daftar-formasi`) + PDF Pengumuman Resmi Instansi *(Kejaksaan RI, BPKP, BPK, Kementerian Hukum, BSSN)*.  
+> **Dasar Hukum:** KepmenPANRB No. 613 Tahun 2026 (Total Nasional: **154.052 formasi**, 100% Instansi Pusat di **24 Kementerian/Lembaga**, 0 formasi Pemda) & Surat Kepala BKN No. 7758/B-KS.04.01/SD/K/2026.
+
+---
+
+## 0. Status Sinkronisasi Nasional CPNS 2026 (12 dari 24 Instansi Tayang)
+
+Per **29 November 2026 pukul 18.45 WIB**, sebanyak **12 dari 24 instansi pusat** (**6.048** baris, **87.032** kuota atau **56,5%** dari total nasional 154.052) sudah resmi tayang di SSCASN:
+
+| No | Instansi Pusat (Sudah Tayang di SSCASN) | Baris Formasi | Total Kuota | Kuota `D-III TI` | Kuota `D-IV TRPL` |
+|---:|---|---:|---:|---:|---:|
+| 1 | Kementerian Kehutanan | 3.782 | 70.000 | **112** | **158** |
+| 2 | Mahkamah Agung RI | 22 | 4.430 | 0 | 0 |
+| 3 | Kementerian Kelautan dan Perikanan | 606 | 2.132 | **2** | **2** |
+| 4 | Badan Pengawasan Keuangan dan Pembangunan | 27 | 2.007 | **18** | 0 |
+| 5 | Kejaksaan Republik Indonesia | 30 | 1.660 | **520** | 0 |
+| 6 | Badan Gizi Nasional | 552 | 1.618 | 0 | **26** |
+| 7 | Kementerian Hukum | 53 | 1.297 | 0 | 0 |
+| 8 | Kementerian Hak Asasi Manusia | 16 | 1.000 | 0 | 0 |
+| 9 | Kementerian Koperasi | 274 | 986 | **62** | 0 |
+| 10 | Badan Pemeriksa Keuangan | 51 | 952 | 0 | 0 |
+| 11 | Kepolisian Negara | 633 | 750 | 0 | **52** |
+| 12 | Badan Siber dan Sandi Negara | 2 | 200 | 0 | 0 |
+| | **TOTAL TAYANG DI SSCASN (12 Instansi)** | **6.048** | **87.032** | **714** | **238** |
+
+### 12 Instansi Pusat yang Masih Belum Tayang di SSCASN
+1. **Kementerian Keuangan** *(KepmenPANRB No. 675/2026: 1.915 formasi, termasuk 38 kursi D-III Pengolah Data & Informasi rumpun komputer — menunggu PDF final & sinkronisasi SSCASN)*
+2. **Badan Pusat Statistik (BPS)** *(sektor statistik & data: 7.285 formasi)*
+3. **Kementerian Pendidikan Tinggi, Sains, dan Teknologi (Kemdiktisaintek)**
+4. **Kementerian Pendidikan Dasar dan Menengah (Kemendikdasmen)** *(1.460 formasi awal SNT)*
+5. **Kementerian Kesehatan (Kemenkes)**
+6. **Kementerian Agama (Kemenag)**
+7. **Kementerian Imigrasi dan Pemasyarakatan (Kemenimipas)**
+8. **Kementerian Pertanian (Kementan)**
+9. **Kementerian Pemuda dan Olahraga (Kemenpora)**
+10. **Kementerian Kependudukan dan Pembangunan Keluarga (BKKBN)**
+11. **Kementerian Luar Negeri (Kemlu)** *(pengumuman sudah rilis di [e-casn.kemlu.go.id](https://e-casn.kemlu.go.id/pengumuman/detail/343243399) tanggal 28 Nov 2026, belum sinkron ke SSCASN — hasil cek langsung: **tidak membuka** `D-III Teknologi Informasi` maupun `D-IV TRPL`; `Pranata Informasi Diplomatik` khusus S-1 dan `Pengolah Data & Informasi` khusus D-III Akuntansi/Manajemen/Adm. Perkantoran/Kearsipan)*
+12. **Badan Intelijen Negara (BIN)**
+
+### Jadwal Resmi Seleksi CPNS 2026
+| Tahapan | Jadwal |
+|---|---|
+| Pengumuman Seleksi | 25 November – 9 Desember 2026 |
+| **Pendaftaran Seleksi (SSCASN)** | **27 November – 21 Desember 2026** |
+| Seleksi Administrasi | 27 November 2026 – 4 Januari 2027 |
+| Pengumuman Administrasi & Masa Sanggah | 5 – 16 Januari 2027 |
+| **Pelaksanaan SKD (CAT BKN)** | **2 – 21 Februari 2027** |
+| Pengumuman Hasil SKD | 1 – 7 Maret 2027 |
+| **Pelaksanaan SKB (CAT / Non-CAT)** | **30 Maret – 6 April 2027 (CAT) / 3 – 12 April 2027 (Non-CAT)** |
+| Pengumuman Kelulusan Akhir | 15 – 20 April 2027 |
+| Target Penetapan NIP CPNS | 1 Juni 2027 |
+
+---
+
+## 1. Formasi `D-III Teknologi Informasi`
+
+> **Ringkasan:** **5 Instansi** · **9 Jabatan** · **146 Unit/Baris Formasi** · Total **714** Kuota (**649 Umum**, **65 Khusus**)
+
+### 1.1 Tabel Rekapitulasi per Instansi & Jabatan
+
+| No | Instansi | Jabatan | Total | Umum | Disabilitas | Papua | Unit/Lokasi | Prodi Pesaing | Rentang Gaji (SSCASN) | Usia | Syarat Khusus (SSCASN) |
+|---:|---|---|---:|---:|---:|---:|---:|---:|---|---|---|
+| 1 | **Kejaksaan Republik Indonesia** | Pranata Komputer Terampil | **520** | 470 | 34 | 16 | 1 | 4 prodi | Rp 7,08 jt – 7,64 jt | 18–35 th | TOEFL (min. 400)/IELTS/TOEIC asli; Surat Dokter Tinggi/Berat/BMI (dr. PNS/Fasyankes Pemerintah); Akta Lahir (jalur Papua); Suket Kepala Desa/Suku (jalur Papua) |
+| 2 | **Kementerian Kehutanan** | Pranata Sumber Daya Manusia Aparatur Terampil | **49** | 39 | 5 | 5 | 27 | 15 prodi | Rp 2,49 jt – 6,50 jt | 18–35 th | Akta Lahir (jalur Papua); Suket Kepala Desa/Suku (jalur Papua) |
+| 3 | **Kementerian Koperasi** | Arsiparis Terampil | **48** | 44 | 4 | 0 | 28 | 6 prodi | Rp 4,98 jt – 6,35 jt | 18–35 th | Standar SSCASN *(tanpa TOEFL/BMI)* |
+| 4 | **Kementerian Kehutanan** | Arsiparis Terampil | **41** | 40 | 1 | 0 | 37 | 77 prodi | Rp 2,49 jt – 6,50 jt | 18–35 th | Standar SSCASN *(tanpa TOEFL/BMI)* |
+| 5 | **Kementerian Kehutanan** | Pranata Komputer Terampil | **22** | 22 | 0 | 0 | 19 | 8 prodi | Rp 2,49 jt – 6,50 jt | 18–35 th | Standar SSCASN *(tanpa TOEFL/BMI)* |
+| 6 | **Badan Pengawasan Keuangan dan Pembangunan** | PENGOLAH DATA DAN INFORMASI | **18** | 18 | 0 | 0 | 1 | 9 prodi | Rp 7,70 jt – 9,20 jt | 18–35 th | Standar SSCASN *(tanpa TOEFL/BMI)* |
+| 7 | **Kementerian Koperasi** | Pranata Komputer Terampil | **13** | 13 | 0 | 0 | 13 | 7 prodi | Rp 4,98 jt – 6,36 jt | 18–35 th | Standar SSCASN *(tanpa TOEFL/BMI)* |
+| 8 | **Kementerian Kelautan dan Perikanan** | Pranata Sumber Daya Manusia Aparatur Terampil | **2** | 2 | 0 | 0 | 2 | 15 prodi | Rp 6,40 jt – 6,90 jt | 18–35 th | Standar SSCASN *(tanpa TOEFL/BMI)* |
+| 9 | **Kementerian Koperasi** | PENGOLAH DATA DAN INFORMASI | **1** | 1 | 0 | 0 | 1 | 4 prodi | Rp 4,98 jt – 6,18 jt | 18–35 th | Standar SSCASN *(tanpa TOEFL/BMI)* |
+
+### 1.2 Rincian Detail Lengkap per Instansi, Jabatan, Syarat & Seluruh Lokasi Penempatan
+
+#### 1.2.1. Kejaksaan Republik Indonesia — Pranata Komputer Terampil (520 Kuota)
+
+- **Rentang Penghasilan (SSCASN):** Rp 7.078.720 s.d. Rp 7.644.006
+- **Batas Usia:** 18 – 35 tahun
+- **Uraian Tugas (*Jobdesc*):** Melaksanakan kegiatan pengelolaan, pengoperasian, pemeliharaan, dan dukungan teknis sistem teknologi informasi, perangkat komputer, jaringan, serta pengolahan data.
+- **Seluruh Prodi Pesaing (4 prodi):** `D-III SISTEM INFORMASI`, `D-III TEKNIK INFORMATIKA`, `D-III TEKNIK KOMPUTER`, `D-III TEKNOLOGI INFORMASI`
+- **Tambahan dari PDF Resmi Kejaksaan RI (`PENG-1/C/CP.2/11/2026`):** IPK min. **3,00** (Umum) / **2,75** (Disabilitas & Papua); Skor Bahasa Inggris D-III: **TOEFL PBT (Prediction)/ITP min. 400**, TOEFL iBT min. 32, TOEFL CBT min. 97, IELTS min. 4,5, atau TOEIC min. 350; Tinggi badan min. **160 cm (pria) / 155 cm (wanita)** & **BMI 18,5 – 28** (Umum & Papua); Penempatan riil tersebar pada **Kejaksaan Agung, Kejati Tipe A/B, dan Kejari Tipe A/B** seluruh Indonesia.
+- **Persyaratan Unggah Dokumen (SSCASN):**
+  1. Sertifikat asli TOEFL iBT, TOEFL PBT (Prediction), TOEFL CBT, IELTS, atau TOEIC yang masih berlaku, diterbitkan oleh lembaga resmi, dan ditandatangani oleh pejabat yang berwenang.
+  1. Surat Keterangan Dokter yang memuat hasil pengukuran tinggi badan, berat badan, dan perhitungan Body Mass Index (BMI), yang ditandatangani oleh dokter yang berstatus Pegawai Negeri Sipil (PNS) dengan mencantumkan Nomor Induk Pegawai (NIP).
+  1. Transkrip nilai asli (bukan hasil legalisir) yang memuat informasi Indeks Prestasi Kumulatif (IPK) atau nilai bagi lulusan SMA/sederajat. Bagi pelamar lulusan perguruan tinggi dalam negeri, wajib melampirkan sertifikat atau tangkapan layar (screen capture) akreditasi perguruan tinggi dan/atau program studi pada saat kelulusan dari PDDikti/BAN-PT/LAM. Bagi pelamar lulusan perguruan tinggi luar negeri, wajib melampirkan surat penyetaraan ijazah dan konversi nilai IPK yang diterbitkan oleh kementerian yang membidangi pendidikan tinggi. Seluruh dokumen digabung dalam 1 (satu) dokumen (Scan berwarna).
+  1. Scan berwarna Surat Lamaran dan Pernyataan yang dihasilkan dan diunduh dari laman SSCASN ditandatangani oleh pelamar menggunakan tanda tangan basah atau tanda tangan elektronik, serta dibubuhi meterai tempel atau meterai elektronik (e-meterai) Rp. 10.000,-;
+  1. Akta Kelahiran atau Surat Keterangan Lahir.
+  1. Surat keterangan dari Kepala Desa/Kepala Suku yang menyatakan bahwa Pelamar asli Papua.
+
+**Daftar Lengkap Unit / Lokasi Penempatan (3 baris):**
+
+| No | Unit Kerja / Lokasi Penempatan | Jenis Formasi | Kuota | Rentang Gaji |
+|---:|---|---|---:|---|
+| 1 | Kejaksaan Agung Jakarta | UMUM | **470** | Rp 7.078.720 – Rp 7.644.006 |
+| 2 | Kejaksaan Agung Jakarta | PENYANDANG DISABILITAS | **34** | Rp 7.078.720 – Rp 7.644.006 |
+| 3 | Kejaksaan Agung Jakarta | PUTRA/PUTRI PAPUA | **16** | Rp 7.078.720 – Rp 7.644.006 |
+
+#### 1.2.2. Kementerian Kehutanan — Pranata Sumber Daya Manusia Aparatur Terampil (49 Kuota)
+
+- **Rentang Penghasilan (SSCASN):** Rp 2.485.900 s.d. Rp 6.500.000
+- **Batas Usia:** 18 – 35 tahun
+- **Uraian Tugas (*Jobdesc*):** Melakukan pengelolaan sistem SDM Aparatur melalui kegiatan perumusan, analisis, evaluasi, pengembangan, asistensi, konsultasi dan penyusunan saran kebijakan dalam konteks kebutuhan serta kepentingan terbaik organisasi sesuai dengan peraturan perundang-undangan dan praktik SDM profesional mutakhir untuk menghasilkan pegawai aparatur sipil negara yang profesional, memiliki nilai dasar, etika profesi, bebas dari intervensi politik, bersih dari praktik korupsi, kolusi, dan nepotisme.
+- **Seluruh Prodi Pesaing (15 prodi):** `D-III ADMINISTRASI NEGARA`, `D-III ADMINISTRASI PERKANTORAN`, `D-III ADMINISTRASI PUBLIK`, `D-III KESEKRETARIATAN`, `D-III MANAJEMEN`, `D-III MANAJEMEN ADMINISTRASI`, `D-III MANAJEMEN INFORMATIKA`, `D-III MANAJEMEN PERKANTORAN`, `D-III MANAJEMEN PERSONALIA`, `D-III MANAJEMEN SUMBER DAYA MANUSIA`, `D-III SISTEM INFORMASI`, `D-III TEKNIK INFORMATIKA`, `D-III TEKNIK KOMPUTER`, `D-III TEKNOLOGI INFORMASI`, `D-III TEKNOLOGI KOMPUTER`
+- **Persyaratan Unggah Dokumen (SSCASN):**
+  1. Transkrip nilai asli (bukan hasil legalisir) yang memuat informasi Indeks Prestasi Kumulatif (IPK) atau nilai bagi lulusan SMA/sederajat. Bagi pelamar lulusan perguruan tinggi dalam negeri, wajib melampirkan sertifikat atau tangkapan layar (screen capture) akreditasi perguruan tinggi dan/atau program studi pada saat kelulusan dari PDDikti/BAN-PT/LAM. Bagi pelamar lulusan perguruan tinggi luar negeri, wajib melampirkan surat penyetaraan ijazah dan konversi nilai IPK yang diterbitkan oleh kementerian yang membidangi pendidikan tinggi. Seluruh dokumen digabung dalam 1 (satu) dokumen (Scan berwarna).
+  1. Scan berwarna Surat Lamaran dan Pernyataan yang dihasilkan dan diunduh dari laman SSCASN ditandatangani oleh pelamar menggunakan tanda tangan basah atau tanda tangan elektronik, serta dibubuhi meterai tempel atau meterai elektronik (e-meterai) Rp. 10.000,-;
+  1. Akta Kelahiran atau Surat Keterangan Lahir.
+  1. Surat keterangan dari Kepala Desa/Kepala Suku yang menyatakan bahwa Pelamar asli Papua.
+
+**Daftar Lengkap Unit / Lokasi Penempatan (37 baris):**
+
+| No | Unit Kerja / Lokasi Penempatan | Jenis Formasi | Kuota | Rentang Gaji |
+|---:|---|---|---:|---|
+| 1 | Kementerian Kehutanan \| Badan Penyuluhan dan Pengembangan Sumber Daya Manusia \| Balai Penyuluhan dan Pengembangan Sumber Daya Manusia Wilayah II \| Subbagian Tata Usaha | UMUM | **2** | Rp 2.485.900 – Rp 6.500.000 |
+| 2 | Kementerian Kehutanan \| Badan Penyuluhan dan Pengembangan Sumber Daya Manusia \| Balai Penyuluhan dan Pengembangan Sumber Daya Manusia Wilayah III \| Subbagian Tata Usaha | UMUM | **2** | Rp 2.485.900 – Rp 6.500.000 |
+| 3 | Kementerian Kehutanan \| Direktorat Jenderal Konservasi Sumber Daya Alam dan Ekosistem \| Balai Besar Konservasi Sumber Daya Alam Jawa Timur \| Bagian Tata Usaha | UMUM | **2** | Rp 2.485.900 – Rp 6.500.000 |
+| 4 | Kementerian Kehutanan \| Direktorat Jenderal Konservasi Sumber Daya Alam dan Ekosistem \| Balai Taman Nasional Alas Purwo \| Subbagian Tata Usaha | UMUM | **2** | Rp 2.485.900 – Rp 6.500.000 |
+| 5 | Kementerian Kehutanan \| Direktorat Jenderal Konservasi Sumber Daya Alam dan Ekosistem \| Balai Taman Nasional Bali Barat \| Subbagian Tata Usaha | UMUM | **2** | Rp 2.485.900 – Rp 6.500.000 |
+| 6 | Kementerian Kehutanan \| Direktorat Jenderal Konservasi Sumber Daya Alam dan Ekosistem \| Balai Taman Nasional Bukit Baka Bukit raya \| Subbagian Tata Usaha | UMUM | **2** | Rp 2.485.900 – Rp 6.500.000 |
+| 7 | Kementerian Kehutanan \| Direktorat Jenderal Konservasi Sumber Daya Alam dan Ekosistem \| Balai Taman Nasional Manupeu Tanah Daru dan Laiwangi Wanggameti \| Subbagian Tata Usaha | UMUM | **2** | Rp 2.485.900 – Rp 6.500.000 |
+| 8 | Kementerian Kehutanan \| Direktorat Jenderal Konservasi Sumber Daya Alam dan Ekosistem \| Balai Taman Nasional Siberut \| Subbagian Tata Usaha | UMUM | **2** | Rp 2.485.900 – Rp 6.500.000 |
+| 9 | Kementerian Kehutanan \| Direktorat Jenderal Pengelolaan Daerah Aliran Sungai dan Rehabilitasi Hutan \| Balai Pengelolaan Daerah Aliran Sungai Asahan Barumun \| Subbagian Tata Usaha | UMUM | **2** | Rp 2.485.900 – Rp 6.500.000 |
+| 10 | Kementerian Kehutanan \| Direktorat Jenderal Pengelolaan Daerah Aliran Sungai dan Rehabilitasi Hutan \| Balai Pengelolaan Daerah Aliran Sungai Sei Jang Duriangkang \| Subbagian Tata Usaha | UMUM | **2** | Rp 2.485.900 – Rp 6.500.000 |
+| 11 | Kementerian Kehutanan \| Direktorat Jenderal Pengelolaan Hutan Lestari \| Balai Pengelolaan Hutan Lestari Wilayah VI \| Subbagian Tata Usaha | UMUM | **2** | Rp 2.485.900 – Rp 6.500.000 |
+| 12 | Kementerian Kehutanan \| Direktorat Jenderal Planologi Kehutanan \| Balai Pemantapan Kawasan Hutan Wilayah XII \| Subbagian Tata Usaha | UMUM | **2** | Rp 2.485.900 – Rp 6.500.000 |
+| 13 | Kementerian Kehutanan \| Badan Penyuluhan dan Pengembangan Sumber Daya Manusia \| Pusat Perencanaan Pengembangan Sumber Daya Manusia \| Subbagian Tata Usaha | UMUM | **1** | Rp 2.485.900 – Rp 6.500.000 |
+| 14 | Kementerian Kehutanan \| Badan Penyuluhan dan Pengembangan Sumber Daya Manusia \| Sekolah Menengah Kejuruan Kehutanan Negeri Kadipaten \| Subbagian Tata Usaha | UMUM | **1** | Rp 2.485.900 – Rp 6.500.000 |
+| 15 | Kementerian Kehutanan \| Badan Penyuluhan dan Pengembangan Sumber Daya Manusia \| Sekolah Menengah Kejuruan Kehutanan Negeri Pekanbaru \| Subbagian Tata Usaha | UMUM | **1** | Rp 2.485.900 – Rp 6.500.000 |
+| 16 | Kementerian Kehutanan \| Direktorat Jenderal Konservasi Sumber Daya Alam dan Ekosistem \| Balai Taman Nasional Aketajawe Lolobata \| Subbagian Tata Usaha | UMUM | **1** | Rp 2.485.900 – Rp 6.500.000 |
+| 17 | Kementerian Kehutanan \| Direktorat Jenderal Konservasi Sumber Daya Alam dan Ekosistem \| Balai Taman Nasional Manusela \| Subbagian Tata Usaha | UMUM | **1** | Rp 2.485.900 – Rp 6.500.000 |
+| 18 | Kementerian Kehutanan \| Direktorat Jenderal Konservasi Sumber Daya Alam dan Ekosistem \| Balai Taman Nasional Taka Bone Rate \| Subbagian Tata Usaha | UMUM | **1** | Rp 2.485.900 – Rp 6.500.000 |
+| 19 | Kementerian Kehutanan \| Direktorat Jenderal Konservasi Sumber Daya Alam dan Ekosistem \| Balai Taman Nasional Wakatobi \| Subbagian Tata Usaha | UMUM | **1** | Rp 2.485.900 – Rp 6.500.000 |
+| 20 | Kementerian Kehutanan \| Direktorat Jenderal Konservasi Sumber Daya Alam dan Ekosistem \| Sekretariat Direktorat Jenderal Konservasi Sumber Daya Alam dan Ekosistem \| Subbagian Tata Usaha | UMUM | **1** | Rp 2.485.900 – Rp 6.500.000 |
+| 21 | Kementerian Kehutanan \| Direktorat Jenderal Penegakan Hukum Kehutanan \| Direktorat Penindakan Pidana Kehutanan \| Subbagian Tata Usaha | UMUM | **1** | Rp 2.485.900 – Rp 6.500.000 |
+| 22 | Kementerian Kehutanan \| Direktorat Jenderal Pengelolaan Daerah Aliran Sungai dan Rehabilitasi Hutan \| Balai Pengelolaan Daerah Aliran Sungai Jeneberang Saddang \| Subbagian Tata Usaha | UMUM | **1** | Rp 2.485.900 – Rp 6.500.000 |
+| 23 | Kementerian Kehutanan \| Direktorat Jenderal Pengelolaan Daerah Aliran Sungai dan Rehabilitasi Hutan \| Direktorat Perencanaan dan Evaluasi Pengelolaan Daerah Aliran Sungai \| Subbagian Tata Usaha | UMUM | **1** | Rp 2.485.900 – Rp 6.500.000 |
+| 24 | Kementerian Kehutanan \| Direktorat Jenderal Pengelolaan Daerah Aliran Sungai dan Rehabilitasi Hutan \| Direktorat Rehabilitasi Mangrove \| Subbagian Tata Usaha | UMUM | **1** | Rp 2.485.900 – Rp 6.500.000 |
+| 25 | Kementerian Kehutanan \| Inspektorat Jenderal \| Inspektorat Investigasi \| Subbagian Tata Usaha | UMUM | **1** | Rp 2.485.900 – Rp 6.500.000 |
+| 26 | Kementerian Kehutanan \| Sekretariat Jenderal \| Biro Perencanaan \| Subbagian Tata Usaha | UMUM | **1** | Rp 2.485.900 – Rp 6.500.000 |
+| 27 | Kementerian Kehutanan \| Sekretariat Jenderal \| Biro Sumber Daya Manusia dan Organisasi \| Bagian Pengelolaan Jabatan Fungsional, Organisasi, dan Tata Laksana | UMUM | **1** | Rp 2.485.900 – Rp 6.500.000 |
+| 28 | Kementerian Kehutanan \| Badan Penyuluhan dan Pengembangan Sumber Daya Manusia \| Pusat Perencanaan Pengembangan Sumber Daya Manusia \| Subbagian Tata Usaha | PENYANDANG DISABILITAS | **1** | Rp 2.485.900 – Rp 6.500.000 |
+| 29 | Kementerian Kehutanan \| Direktorat Jenderal Penegakan Hukum Kehutanan \| Direktorat Penindakan Pidana Kehutanan \| Subbagian Tata Usaha | PENYANDANG DISABILITAS | **1** | Rp 2.485.900 – Rp 6.500.000 |
+| 30 | Kementerian Kehutanan \| Direktorat Jenderal Pengelolaan Daerah Aliran Sungai dan Rehabilitasi Hutan \| Direktorat Perencanaan dan Evaluasi Pengelolaan Daerah Aliran Sungai \| Subbagian Tata Usaha | PENYANDANG DISABILITAS | **1** | Rp 2.485.900 – Rp 6.500.000 |
+| 31 | Kementerian Kehutanan \| Direktorat Jenderal Pengelolaan Daerah Aliran Sungai dan Rehabilitasi Hutan \| Direktorat Rehabilitasi Mangrove \| Subbagian Tata Usaha | PENYANDANG DISABILITAS | **1** | Rp 2.485.900 – Rp 6.500.000 |
+| 32 | Kementerian Kehutanan \| Inspektorat Jenderal \| Inspektorat Investigasi \| Subbagian Tata Usaha | PENYANDANG DISABILITAS | **1** | Rp 2.485.900 – Rp 6.500.000 |
+| 33 | Kementerian Kehutanan \| Direktorat Jenderal Konservasi Sumber Daya Alam dan Ekosistem \| Balai Taman Nasional Aketajawe Lolobata \| Subbagian Tata Usaha | PUTRA/PUTRI PAPUA | **1** | Rp 2.485.900 – Rp 6.500.000 |
+| 34 | Kementerian Kehutanan \| Direktorat Jenderal Konservasi Sumber Daya Alam dan Ekosistem \| Balai Taman Nasional Manusela \| Subbagian Tata Usaha | PUTRA/PUTRI PAPUA | **1** | Rp 2.485.900 – Rp 6.500.000 |
+| 35 | Kementerian Kehutanan \| Direktorat Jenderal Konservasi Sumber Daya Alam dan Ekosistem \| Balai Taman Nasional Taka Bone Rate \| Subbagian Tata Usaha | PUTRA/PUTRI PAPUA | **1** | Rp 2.485.900 – Rp 6.500.000 |
+| 36 | Kementerian Kehutanan \| Direktorat Jenderal Konservasi Sumber Daya Alam dan Ekosistem \| Balai Taman Nasional Wakatobi \| Subbagian Tata Usaha | PUTRA/PUTRI PAPUA | **1** | Rp 2.485.900 – Rp 6.500.000 |
+| 37 | Kementerian Kehutanan \| Direktorat Jenderal Pengelolaan Daerah Aliran Sungai dan Rehabilitasi Hutan \| Balai Pengelolaan Daerah Aliran Sungai Jeneberang Saddang \| Subbagian Tata Usaha | PUTRA/PUTRI PAPUA | **1** | Rp 2.485.900 – Rp 6.500.000 |
+
+#### 1.2.3. Kementerian Koperasi — Arsiparis Terampil (48 Kuota)
+
+- **Rentang Penghasilan (SSCASN):** Rp 4.977.040 s.d. Rp 6.346.300
+- **Batas Usia:** 18 – 35 tahun
+- **Uraian Tugas (*Jobdesc*):** Melaksanakan kegiatan pengelolaan arsip dinamis, pengelolaan arsip statis, pembinaan kearsipan dan pengolahan dan penyajian arsip menjadi informasi
+- **Seluruh Prodi Pesaing (7 prodi):** `D-III ADMINISTRASI NEGARA`, `D-III ADMINISTRASI PUBLIK`, `D-III BAHASA INGGRIS`, `D-III PERPUSTAKAAN`, `D-III SEKRETARIS`, `D-III TEKNOLOGI INFORMASI`, `D-III TEKNOLOGI KOMPUTER`
+- **Persyaratan Unggah Dokumen (SSCASN):**
+  1. Transkrip nilai asli (bukan hasil legalisir) yang memuat informasi Indeks Prestasi Kumulatif (IPK) atau nilai bagi lulusan SMA/sederajat. Bagi pelamar lulusan perguruan tinggi dalam negeri, wajib melampirkan sertifikat atau tangkapan layar (screen capture) akreditasi perguruan tinggi dan/atau program studi pada saat kelulusan dari PDDikti/BAN-PT/LAM. Bagi pelamar lulusan perguruan tinggi luar negeri, wajib melampirkan surat penyetaraan ijazah dan konversi nilai IPK yang diterbitkan oleh kementerian yang membidangi pendidikan tinggi. Seluruh dokumen digabung dalam 1 (satu) dokumen (Scan berwarna).
+  1. Scan berwarna Surat Lamaran dan Pernyataan yang dihasilkan dan diunduh dari laman SSCASN ditandatangani oleh pelamar menggunakan tanda tangan basah atau tanda tangan elektronik, serta dibubuhi meterai tempel atau meterai elektronik (e-meterai) Rp. 10.000,-;
+
+**Daftar Lengkap Unit / Lokasi Penempatan (32 baris):**
+
+| No | Unit Kerja / Lokasi Penempatan | Jenis Formasi | Kuota | Rentang Gaji |
+|---:|---|---|---:|---|
+| 1 | Kementerian Koperasi \| Deputi Bidang Kelembagaan dan Digitalisasi Koperasi \| Asisten Deputi Digitalisasi | UMUM | **2** | Rp 4.977.040 – Rp 6.346.300 |
+| 2 | Kementerian Koperasi \| Deputi Bidang Kelembagaan dan Digitalisasi Koperasi \| Asisten Deputi Restrukturisasi dan Revitalisasi | UMUM | **2** | Rp 4.977.040 – Rp 6.346.300 |
+| 3 | Kementerian Koperasi \| Deputi Bidang Kelembagaan dan Digitalisasi Koperasi \| Asisten Deputi Tata Kelola dan Manajemen Risiko | UMUM | **2** | Rp 4.977.040 – Rp 6.346.300 |
+| 4 | Kementerian Koperasi \| Deputi Bidang Pengembangan Talenta dan Daya Saing Koperasi \| Asisten Deputi Literasi dan Penyuluhan | UMUM | **2** | Rp 4.977.040 – Rp 6.346.300 |
+| 5 | Kementerian Koperasi \| Deputi Bidang Pengembangan Talenta dan Daya Saing Koperasi \| Asisten Deputi Pemasaran | UMUM | **2** | Rp 4.977.040 – Rp 6.346.300 |
+| 6 | Kementerian Koperasi \| Deputi Bidang Pengembangan Talenta dan Daya Saing Koperasi \| Asisten Deputi Pembiayaan | UMUM | **2** | Rp 4.977.040 – Rp 6.346.300 |
+| 7 | Kementerian Koperasi \| Deputi Bidang Pengembangan Talenta dan Daya Saing Koperasi \| Asisten Deputi Peningkatan Kapasitas Sumber Daya Manusia dan Talenta | UMUM | **2** | Rp 4.977.040 – Rp 6.346.300 |
+| 8 | Kementerian Koperasi \| Deputi Bidang Pengembangan Talenta dan Daya Saing Koperasi \| Asisten Deputi Rantai Pasok | UMUM | **2** | Rp 4.977.040 – Rp 6.346.300 |
+| 9 | Kementerian Koperasi \| Deputi Bidang Pengembangan Usaha Koperasi \| Asisten Deputi Akselerasi Jaringan Usaha | UMUM | **2** | Rp 4.977.040 – Rp 6.346.300 |
+| 10 | Kementerian Koperasi \| Deputi Bidang Pengembangan Usaha Koperasi \| Asisten Deputi Kemitraan | UMUM | **2** | Rp 4.977.040 – Rp 6.346.300 |
+| 11 | Kementerian Koperasi \| Deputi Bidang Pengembangan Usaha Koperasi \| Asisten Deputi Pemetaan Potensi Usaha | UMUM | **2** | Rp 4.977.040 – Rp 6.346.300 |
+| 12 | Kementerian Koperasi \| Deputi Bidang Pengembangan Usaha Koperasi \| Asisten Deputi Pengembangan Produksi | UMUM | **2** | Rp 4.977.040 – Rp 6.346.300 |
+| 13 | Kementerian Koperasi \| Sekretariat Kementerian \| Biro Hukum dan Kerja Sama | UMUM | **2** | Rp 4.977.040 – Rp 6.346.300 |
+| 14 | Kementerian Koperasi \| Sekretariat Kementerian \| Biro Manajemen Kinerja dan Dukungan Strategis Pimpinan | UMUM | **2** | Rp 4.977.040 – Rp 6.346.300 |
+| 15 | Kementerian Koperasi \| Sekretariat Kementerian \| Biro Sumber Daya Manusia dan Organisasi; | UMUM | **2** | Rp 4.977.040 – Rp 6.346.300 |
+| 16 | Kementerian Koperasi \| Sekretariat Kementerian \| Biro Umum dan Keuangan | UMUM | **2** | Rp 4.977.040 – Rp 6.346.300 |
+| 17 | Kementerian Koperasi \| Deputi Bidang Kelembagaan dan Digitalisasi Koperasi \| Asisten Deputi Organisasi dan Badan Hukum | UMUM | **1** | Rp 4.977.040 – Rp 6.346.300 |
+| 18 | Kementerian Koperasi \| Deputi Bidang Kelembagaan dan Digitalisasi Koperasi \| Asisten Deputi Pengelolaan Data | UMUM | **1** | Rp 4.977.040 – Rp 6.346.300 |
+| 19 | Kementerian Koperasi \| Deputi Bidang Kelembagaan dan Digitalisasi Koperasi \| Sekretariat Deputi Bidang Kelembagaan dan Digitalisasi Koperasi | UMUM | **1** | Rp 4.977.040 – Rp 6.346.300 |
+| 20 | Kementerian Koperasi \| Deputi Bidang Pengawasan Koperasi \| Asisten Deputi Kepatuhan Prinsip dan Penilaian Kesehatan | UMUM | **1** | Rp 4.977.040 – Rp 6.346.300 |
+| 21 | Kementerian Koperasi \| Deputi Bidang Pengawasan Koperasi \| Asisten Deputi Pelindungan Anggota | UMUM | **1** | Rp 4.977.040 – Rp 6.346.300 |
+| 22 | Kementerian Koperasi \| Deputi Bidang Pengawasan Koperasi \| Asisten Deputi Pemeriksaan | UMUM | **1** | Rp 4.977.040 – Rp 6.346.300 |
+| 23 | Kementerian Koperasi \| Deputi Bidang Pengawasan Koperasi \| Asisten Deputi Pengawasan Penataan Usaha | UMUM | **1** | Rp 4.977.040 – Rp 6.346.300 |
+| 24 | Kementerian Koperasi \| Deputi Bidang Pengawasan Koperasi \| Sekretariat Deputi Bidang Pengawasan Koperasi | UMUM | **1** | Rp 4.977.040 – Rp 6.346.300 |
+| 25 | Kementerian Koperasi \| Deputi Bidang Pengembangan Talenta dan Daya Saing Koperasi \| Sekretariat Deputi Bidang Pengembangan Talenta dan Daya Saing Koperasi | UMUM | **1** | Rp 4.977.040 – Rp 6.346.300 |
+| 26 | Kementerian Koperasi \| Deputi Bidang Pengembangan Usaha Koperasi \| Sekretariat Deputi Bidang Pengembangan Usaha Koperasi | UMUM | **1** | Rp 4.977.040 – Rp 6.346.300 |
+| 27 | Kementerian Koperasi \| Inspektorat | UMUM | **1** | Rp 4.977.040 – Rp 6.346.300 |
+| 28 | Kementerian Koperasi \| Sekretariat Kementerian \| Biro Hubungan Masyarakat, Tata Usaha, dan Teknologi Informasi | UMUM | **1** | Rp 4.977.040 – Rp 6.346.300 |
+| 29 | Kementerian Koperasi \| Deputi Bidang Kelembagaan dan Digitalisasi Koperasi \| Asisten Deputi Organisasi dan Badan Hukum | PENYANDANG DISABILITAS | **1** | Rp 4.977.040 – Rp 6.346.300 |
+| 30 | Kementerian Koperasi \| Deputi Bidang Kelembagaan dan Digitalisasi Koperasi \| Sekretariat Deputi Bidang Kelembagaan dan Digitalisasi Koperasi | PENYANDANG DISABILITAS | **1** | Rp 4.977.040 – Rp 6.346.300 |
+| 31 | Kementerian Koperasi \| Deputi Bidang Pengembangan Talenta dan Daya Saing Koperasi \| Sekretariat Deputi Bidang Pengembangan Talenta dan Daya Saing Koperasi | PENYANDANG DISABILITAS | **1** | Rp 4.977.040 – Rp 6.346.300 |
+| 32 | Kementerian Koperasi \| Sekretariat Kementerian \| Biro Hubungan Masyarakat, Tata Usaha, dan Teknologi Informasi | PENYANDANG DISABILITAS | **1** | Rp 4.977.040 – Rp 6.346.300 |
+
+#### 1.2.4. Kementerian Kehutanan — Arsiparis Terampil (41 Kuota)
+
+- **Rentang Penghasilan (SSCASN):** Rp 2.485.900 s.d. Rp 6.500.000
+- **Batas Usia:** 18 – 35 tahun
+- **Uraian Tugas (*Jobdesc*):** Melaksanakan kegiatan pengelolaan arsip dan pembinaan kearsipan sesuai dengan peraturan ketatalaksanaan kearsipan dan prosedur pengelolaan kearsipan untuk tertib administrasi kearsipan di lingkungan kerja.
+- **Seluruh Prodi Pesaing (77 prodi):** `D-III ADMINISTRASI BISNIS`, `D-III ADMINISTRASI LAYANAN KESEHATAN`, `D-III ADMINISTRASI NEGARA`, `D-III ADMINISTRASI NIAGA`, `D-III ADMINISTRASI PERKANTORAN`, `D-III ADMINISTRASI PERKANTORAN KEIMIGRASIAN`, `D-III ADMINISTRASI PERPAJAKAN`, `D-III ADMINISTRASI PUBLIK`, `D-III ADMINISTRASI RUMAH SAKIT`, `D-III AGRIBISNIS`, `D-III AKUNTANSI`, `D-III ANALISIS KIMIA`, `D-III ASURANSI JIWA`, `D-III ASURANSI KERUGIAN`, `D-III ASURANSI KESEHATAN`, `D-III BAHASA ARAB`, `D-III BAHASA BALI`, `D-III BAHASA BELANDA`, `D-III BAHASA INDONESIA`, `D-III BAHASA INGGRIS`, `D-III BAHASA JAWA`, `D-III BAHASA JEPANG`, `D-III BAHASA JERMAN`, `D-III BAHASA KOREA`, `D-III BAHASA MANDARIN`, `D-III BAHASA PERANCIS`, `D-III BUDI DAYA TANAMAN HORTIKULTURA`, `D-III DESAIN GRAFIS`, `D-III DESAIN KOMUNIKASI VISUAL`, `D-III DESAIN PRODUK`, `D-III ENTOMOLOGI PERMUKIMAN`, `D-III FARMASI`, `D-III FOTOGRAFI`, `D-III GAMBAR ARSITEKTUR`, `D-III GIZI`, `D-III HUBUNGAN MASYARAKAT`, `D-III ILMU INFORMASI PERPUSTAKAAN DAN KEARSIPAN`, `D-III JURNALISTIK`, `D-III KEARSIPAN`, `D-III KESEKRETARIATAN`, `D-III KOPERASI`, `D-III MANAJEMEN`, `D-III MANAJEMEN ASET`, `D-III MANAJEMEN INDUSTRI`, `D-III MANAJEMEN KEUANGAN`, `D-III MANAJEMEN LOGISTIK`, `D-III MANAJEMEN PAJAK`, `D-III MANAJEMEN PEMASARAN`, `D-III MANAJEMEN SUMBER DAYA MANUSIA`, `D-III MULTIMEDIA`, `D-III MUSIK`, `D-III PEMBANGUNAN SOSIAL`, `D-III PENERBITAN`, `D-III PENGOLAHAN LIMBAH INDUSTRI KIMIA`, `D-III PENJAMINAN MUTU INDUSTRI PANGAN`, `D-III PENYIARAN`, `D-III PENYULUHAN KEHUTANAN`, `D-III PENYULUHAN PERKEBUNAN`, `D-III PENYULUHAN PERTANIAN`, `D-III PERBANKAN DAN KEUANGAN`, `D-III PERIKLANAN`, `D-III PERPUSTAKAAN`, `D-III PRODUKSI FILM DAN TELEVISI`, `D-III REKAM MEDIS DAN INFORMASI KESEHATAN`, `D-III REKAYASA PERANGKAT LUNAK APLIKASI`, `D-III SEKRETARIS`, `D-III SISTEM INFORMASI`, `D-III SISTEM INFORMASI AKUNTANSI`, `D-III SISTEM INFORMASI GEOGRAFIS`, `D-III SOSIOLOGI PEDESAAN`, `D-III STATISTIKA BISNIS`, `D-III STATISTIKA TERAPAN`, `D-III TEKNISI PERPUSTAKAAN`, `D-III TEKNOLOGI CETAK`, `D-III TEKNOLOGI INFORMASI`, `D-III TEKNOLOGI KOMPUTER`, `D-III TEKNOLOGI KOMPUTER GRAFIS`
+- **Persyaratan Unggah Dokumen (SSCASN):**
+  1. Transkrip nilai asli (bukan hasil legalisir) yang memuat informasi Indeks Prestasi Kumulatif (IPK) atau nilai bagi lulusan SMA/sederajat. Bagi pelamar lulusan perguruan tinggi dalam negeri, wajib melampirkan sertifikat atau tangkapan layar (screen capture) akreditasi perguruan tinggi dan/atau program studi pada saat kelulusan dari PDDikti/BAN-PT/LAM. Bagi pelamar lulusan perguruan tinggi luar negeri, wajib melampirkan surat penyetaraan ijazah dan konversi nilai IPK yang diterbitkan oleh kementerian yang membidangi pendidikan tinggi. Seluruh dokumen digabung dalam 1 (satu) dokumen (Scan berwarna).
+  1. Scan berwarna Surat Lamaran dan Pernyataan yang dihasilkan dan diunduh dari laman SSCASN ditandatangani oleh pelamar menggunakan tanda tangan basah atau tanda tangan elektronik, serta dibubuhi meterai tempel atau meterai elektronik (e-meterai) Rp. 10.000,-;
+
+**Daftar Lengkap Unit / Lokasi Penempatan (38 baris):**
+
+| No | Unit Kerja / Lokasi Penempatan | Jenis Formasi | Kuota | Rentang Gaji |
+|---:|---|---|---:|---|
+| 1 | Kementerian Kehutanan \| Direktorat Jenderal Konservasi Sumber Daya Alam dan Ekosistem \| Balai Besar Taman Nasional Bukit Barisan Selatan \| Bagian Tata Usaha | UMUM | **2** | Rp 2.485.900 – Rp 6.500.000 |
+| 2 | Kementerian Kehutanan \| Direktorat Jenderal Konservasi Sumber Daya Alam dan Ekosistem \| Balai Taman Nasional Karimunjawa \| Subbagian Tata Usaha | UMUM | **2** | Rp 2.485.900 – Rp 6.500.000 |
+| 3 | Kementerian Kehutanan \| Direktorat Jenderal Planologi Kehutanan \| Balai Pemantapan Kawasan Hutan Wilayah XX \| Subbagian Tata Usaha | UMUM | **2** | Rp 2.485.900 – Rp 6.500.000 |
+| 4 | Kementerian Kehutanan \| Badan Penyuluhan dan Pengembangan Sumber Daya Manusia \| Pusat Pendidikan dan Pelatihan Sumber Daya Manusia \| Subbagian Tata Usaha | UMUM | **1** | Rp 2.485.900 – Rp 6.500.000 |
+| 5 | Kementerian Kehutanan \| Direktorat Jenderal Konservasi Sumber Daya Alam dan Ekosistem \| Balai Besar Konservasi Sumber Daya Alam Nusa Tenggara Timur \| Bagian Tata Usaha | UMUM | **1** | Rp 2.485.900 – Rp 6.500.000 |
+| 6 | Kementerian Kehutanan \| Direktorat Jenderal Konservasi Sumber Daya Alam dan Ekosistem \| Balai Besar Taman Nasional Gunung Leuser \| Bagian Tata Usaha | UMUM | **1** | Rp 2.485.900 – Rp 6.500.000 |
+| 7 | Kementerian Kehutanan \| Direktorat Jenderal Konservasi Sumber Daya Alam dan Ekosistem \| Balai Konservasi Sumber Daya Alam Bengkulu \| Subbagian Tata Usaha | UMUM | **1** | Rp 2.485.900 – Rp 6.500.000 |
+| 8 | Kementerian Kehutanan \| Direktorat Jenderal Konservasi Sumber Daya Alam dan Ekosistem \| Balai Konservasi Sumber Daya Alam Jakarta \| Subbagian Tata Usaha | UMUM | **1** | Rp 2.485.900 – Rp 6.500.000 |
+| 9 | Kementerian Kehutanan \| Direktorat Jenderal Konservasi Sumber Daya Alam dan Ekosistem \| Balai Konservasi Sumber Daya Alam Jawa Tengah \| Subbagian Tata Usaha | UMUM | **1** | Rp 2.485.900 – Rp 6.500.000 |
+| 10 | Kementerian Kehutanan \| Direktorat Jenderal Konservasi Sumber Daya Alam dan Ekosistem \| Balai Konservasi Sumber Daya Alam Kalimantan Barat \| Subbagian Tata Usaha | UMUM | **1** | Rp 2.485.900 – Rp 6.500.000 |
+| 11 | Kementerian Kehutanan \| Direktorat Jenderal Konservasi Sumber Daya Alam dan Ekosistem \| Balai Konservasi Sumber Daya Alam Maluku \| Subbagian Tata Usaha | UMUM | **1** | Rp 2.485.900 – Rp 6.500.000 |
+| 12 | Kementerian Kehutanan \| Direktorat Jenderal Konservasi Sumber Daya Alam dan Ekosistem \| Balai Konservasi Sumber Daya Alam Nusa Tenggara Barat \| Subbagian Tata Usaha | UMUM | **1** | Rp 2.485.900 – Rp 6.500.000 |
+| 13 | Kementerian Kehutanan \| Direktorat Jenderal Konservasi Sumber Daya Alam dan Ekosistem \| Balai Konservasi Sumber Daya Alam Sulawesi Tenggara \| Subbagian Tata Usaha | UMUM | **1** | Rp 2.485.900 – Rp 6.500.000 |
+| 14 | Kementerian Kehutanan \| Direktorat Jenderal Konservasi Sumber Daya Alam dan Ekosistem \| Balai Konservasi Sumber Daya Alam Sumatera Barat \| Subbagian Tata Usaha | UMUM | **1** | Rp 2.485.900 – Rp 6.500.000 |
+| 15 | Kementerian Kehutanan \| Direktorat Jenderal Konservasi Sumber Daya Alam dan Ekosistem \| Balai Taman Nasional Gunung Merapi \| Subbagian Tata Usaha | UMUM | **1** | Rp 2.485.900 – Rp 6.500.000 |
+| 16 | Kementerian Kehutanan \| Direktorat Jenderal Konservasi Sumber Daya Alam dan Ekosistem \| Balai Taman Nasional Gunung Palung \| Subbagian Tata Usaha | UMUM | **1** | Rp 2.485.900 – Rp 6.500.000 |
+| 17 | Kementerian Kehutanan \| Direktorat Jenderal Konservasi Sumber Daya Alam dan Ekosistem \| Balai Taman Nasional Sebangau \| Subbagian Tata Usaha | UMUM | **1** | Rp 2.485.900 – Rp 6.500.000 |
+| 18 | Kementerian Kehutanan \| Direktorat Jenderal Konservasi Sumber Daya Alam dan Ekosistem \| Balai Taman Nasional Tesso Nilo \| Subbagian Tata Usaha | UMUM | **1** | Rp 2.485.900 – Rp 6.500.000 |
+| 19 | Kementerian Kehutanan \| Direktorat Jenderal Konservasi Sumber Daya Alam dan Ekosistem \| Direktorat Konservasi Spesies dan Genetik \| Subbagian Tata Usaha | UMUM | **1** | Rp 2.485.900 – Rp 6.500.000 |
+| 20 | Kementerian Kehutanan \| Direktorat Jenderal Konservasi Sumber Daya Alam dan Ekosistem \| Direktorat Pemanfaatan Jasa Lingkungan \| Subbagian Tata Usaha | UMUM | **1** | Rp 2.485.900 – Rp 6.500.000 |
+| 21 | Kementerian Kehutanan \| Direktorat Jenderal Konservasi Sumber Daya Alam dan Ekosistem \| Direktorat Pemulihan Ekosistem dan Bina Areal Preservasi \| Subbagian Tata Usaha | UMUM | **1** | Rp 2.485.900 – Rp 6.500.000 |
+| 22 | Kementerian Kehutanan \| Direktorat Jenderal Konservasi Sumber Daya Alam dan Ekosistem \| Sekretariat Direktorat Jenderal Konservasi Sumber Daya Alam dan Ekosistem \| Bagian Keuangan, Sumber Daya Manusia, Organisasi, dan Tata Laksana | UMUM | **1** | Rp 2.485.900 – Rp 6.500.000 |
+| 23 | Kementerian Kehutanan \| Direktorat Jenderal Penegakan Hukum Kehutanan \| Balai Penegakan Hukum Kehutanan Wilayah Sumatera \| Subbagian Tata Usaha | UMUM | **1** | Rp 2.485.900 – Rp 6.500.000 |
+| 24 | Kementerian Kehutanan \| Direktorat Jenderal Penegakan Hukum Kehutanan \| Direktorat Pendayagunaan Sumber Daya dan Pengamanan Hutan \| Subbagian Tata Usaha | UMUM | **1** | Rp 2.485.900 – Rp 6.500.000 |
+| 25 | Kementerian Kehutanan \| Direktorat Jenderal Penegakan Hukum Kehutanan \| Direktorat Pengawasan, Pengenaan Sanksi Administratif dan Keperdataan Kehutanan \| Subbagian Tata Usaha | UMUM | **1** | Rp 2.485.900 – Rp 6.500.000 |
+| 26 | Kementerian Kehutanan \| Direktorat Jenderal Penegakan Hukum Kehutanan \| Sekretariat Direktorat Jenderal Penegakan Hukum Kehutanan \| Bagian Program, Evaluasi, Hukum, dan Kerja Sama Teknik | UMUM | **1** | Rp 2.485.900 – Rp 6.500.000 |
+| 27 | Kementerian Kehutanan \| Direktorat Jenderal Pengelolaan Daerah Aliran Sungai dan Rehabilitasi Hutan \| Balai Pengelolaan Daerah Aliran Sungai Indragiri Rokan \| Subbagian Tata Usaha | UMUM | **1** | Rp 2.485.900 – Rp 6.500.000 |
+| 28 | Kementerian Kehutanan \| Direktorat Jenderal Pengelolaan Daerah Aliran Sungai dan Rehabilitasi Hutan \| Balai Pengelolaan Daerah Aliran Sungai Mahakam Berau \| Subbagian Tata Usaha | UMUM | **1** | Rp 2.485.900 – Rp 6.500.000 |
+| 29 | Kementerian Kehutanan \| Direktorat Jenderal Pengelolaan Daerah Aliran Sungai dan Rehabilitasi Hutan \| Balai Pengelolaan Daerah Aliran Sungai Solo \| Subbagian Tata Usaha | UMUM | **1** | Rp 2.485.900 – Rp 6.500.000 |
+| 30 | Kementerian Kehutanan \| Direktorat Jenderal Pengelolaan Daerah Aliran Sungai dan Rehabilitasi Hutan \| Balai Pengelolaan Daerah Aliran Sungai Way Seputih Way Sekampung \| Subbagian Tata Usaha | UMUM | **1** | Rp 2.485.900 – Rp 6.500.000 |
+| 31 | Kementerian Kehutanan \| Direktorat Jenderal Pengelolaan Hutan Lestari \| Balai Pengelolaan Hutan Lestari Wilayah I \| Subbagian Tata Usaha | UMUM | **1** | Rp 2.485.900 – Rp 6.500.000 |
+| 32 | Kementerian Kehutanan \| Direktorat Jenderal Pengelolaan Hutan Lestari \| Balai Pengelolaan Hutan Lestari Wilayah V \| Subbagian Tata Usaha | UMUM | **1** | Rp 2.485.900 – Rp 6.500.000 |
+| 33 | Kementerian Kehutanan \| Direktorat Jenderal Perhutanan Sosial \| Direktorat Pengembangan Usaha Perhutanan Sosial \| Subbagian Tata Usaha | UMUM | **1** | Rp 2.485.900 – Rp 6.500.000 |
+| 34 | Kementerian Kehutanan \| Direktorat Jenderal Planologi Kehutanan \| Direktorat Inventarisasi dan Pemantauan Sumber Daya Hutan \| Subbagian Tata Usaha | UMUM | **1** | Rp 2.485.900 – Rp 6.500.000 |
+| 35 | Kementerian Kehutanan \| Direktorat Jenderal Planologi Kehutanan \| Sekretariat Direktorat Jenderal Planologi Kehutanan \| Bagian Keuangan, Sumber Daya Manusia, Organisasi dan Tata laksana | UMUM | **1** | Rp 2.485.900 – Rp 6.500.000 |
+| 36 | Kementerian Kehutanan \| Pusat Pengembangan Hutan Berkelanjutan \| Subbagian Tata Usaha | UMUM | **1** | Rp 2.485.900 – Rp 6.500.000 |
+| 37 | Kementerian Kehutanan \| Sekretariat Jenderal \| Biro Umum \| Subbagian Tata Usaha | UMUM | **1** | Rp 2.485.900 – Rp 6.500.000 |
+| 38 | Kementerian Kehutanan \| Direktorat Jenderal Perhutanan Sosial \| Direktorat Pengembangan Usaha Perhutanan Sosial \| Subbagian Tata Usaha | PENYANDANG DISABILITAS | **1** | Rp 2.485.900 – Rp 6.500.000 |
+
+#### 1.2.5. Kementerian Kehutanan — Pranata Komputer Terampil (22 Kuota)
+
+- **Rentang Penghasilan (SSCASN):** Rp 2.485.900 s.d. Rp 6.500.000
+- **Batas Usia:** 18 – 35 tahun
+- **Uraian Tugas (*Jobdesc*):** Melaksanakan kegiatan teknologi informasi berbasis komputer yang meliputi tata kelola dan tata laksana teknologi informasi, infrastruktur teknologi informasi, serta sistem informasi dan multimedia.
+- **Seluruh Prodi Pesaing (8 prodi):** `D-III PERANCANGAN PERMAINAN`, `D-III REKAYASA PERANGKAT LUNAK APLIKASI`, `D-III SISTEM INFORMASI`, `D-III SISTEM INFORMASI GEOGRAFIS`, `D-III TEKNIK INFORMATIKA`, `D-III TEKNOLOGI INFORMASI`, `D-III TEKNOLOGI KOMPUTER GRAFIS`, `D-III TEKNOLOGI PERMAINAN`
+- **Persyaratan Unggah Dokumen (SSCASN):**
+  1. Transkrip nilai asli (bukan hasil legalisir) yang memuat informasi Indeks Prestasi Kumulatif (IPK) atau nilai bagi lulusan SMA/sederajat. Bagi pelamar lulusan perguruan tinggi dalam negeri, wajib melampirkan sertifikat atau tangkapan layar (screen capture) akreditasi perguruan tinggi dan/atau program studi pada saat kelulusan dari PDDikti/BAN-PT/LAM. Bagi pelamar lulusan perguruan tinggi luar negeri, wajib melampirkan surat penyetaraan ijazah dan konversi nilai IPK yang diterbitkan oleh kementerian yang membidangi pendidikan tinggi. Seluruh dokumen digabung dalam 1 (satu) dokumen (Scan berwarna).
+  1. Scan berwarna Surat Lamaran dan Pernyataan yang dihasilkan dan diunduh dari laman SSCASN ditandatangani oleh pelamar menggunakan tanda tangan basah atau tanda tangan elektronik, serta dibubuhi meterai tempel atau meterai elektronik (e-meterai) Rp. 10.000,-;
+
+**Daftar Lengkap Unit / Lokasi Penempatan (19 baris):**
+
+| No | Unit Kerja / Lokasi Penempatan | Jenis Formasi | Kuota | Rentang Gaji |
+|---:|---|---|---:|---|
+| 1 | Kementerian Kehutanan \| Direktorat Jenderal Perhutanan Sosial \| Balai Perhutanan Sosial Banjarbaru \| Subbagian Tata Usaha | UMUM | **2** | Rp 2.485.900 – Rp 6.500.000 |
+| 2 | Kementerian Kehutanan \| Pusat Pengembangan Hutan Berkelanjutan \| Subbagian Tata Usaha | UMUM | **2** | Rp 2.485.900 – Rp 6.500.000 |
+| 3 | Kementerian Kehutanan \| Sekretariat Jenderal \| Biro Sumber Daya Manusia dan Organisasi \| Bagian Administrasi Sumber Daya Manusia | UMUM | **2** | Rp 2.485.900 – Rp 6.500.000 |
+| 4 | Kementerian Kehutanan \| Badan Penyuluhan dan Pengembangan Sumber Daya Manusia \| Balai Penyuluhan dan Pengembangan Sumber Daya Manusia Wilayah IV \| Subbagian Tata Usaha | UMUM | **1** | Rp 2.485.900 – Rp 6.500.000 |
+| 5 | Kementerian Kehutanan \| Direktorat Jenderal Konservasi Sumber Daya Alam dan Ekosistem \| Balai Besar Taman Nasional Bukit Barisan Selatan \| Bagian Tata Usaha | UMUM | **1** | Rp 2.485.900 – Rp 6.500.000 |
+| 6 | Kementerian Kehutanan \| Direktorat Jenderal Konservasi Sumber Daya Alam dan Ekosistem \| Balai Besar Taman Nasional Kerinci Seblat \| Bagian Tata Usaha | UMUM | **1** | Rp 2.485.900 – Rp 6.500.000 |
+| 7 | Kementerian Kehutanan \| Direktorat Jenderal Konservasi Sumber Daya Alam dan Ekosistem \| Balai Konservasi Sumber Daya Alam Kalimantan Barat \| Subbagian Tata Usaha | UMUM | **1** | Rp 2.485.900 – Rp 6.500.000 |
+| 8 | Kementerian Kehutanan \| Direktorat Jenderal Konservasi Sumber Daya Alam dan Ekosistem \| Direktorat Konservasi Spesies dan Genetik \| Subbagian Tata Usaha | UMUM | **1** | Rp 2.485.900 – Rp 6.500.000 |
+| 9 | Kementerian Kehutanan \| Direktorat Jenderal Penegakan Hukum Kehutanan \| Balai Pengendalian Kebakaran Hutan Wilayah Sumatera \| Subbagian Tata Usaha | UMUM | **1** | Rp 2.485.900 – Rp 6.500.000 |
+| 10 | Kementerian Kehutanan \| Direktorat Jenderal Pengelolaan Hutan Lestari \| Balai Pengelolaan Hutan Lestari Wilayah I \| Subbagian Tata Usaha | UMUM | **1** | Rp 2.485.900 – Rp 6.500.000 |
+| 11 | Kementerian Kehutanan \| Direktorat Jenderal Pengelolaan Hutan Lestari \| Balai Pengelolaan Hutan Lestari Wilayah V \| Subbagian Tata Usaha | UMUM | **1** | Rp 2.485.900 – Rp 6.500.000 |
+| 12 | Kementerian Kehutanan \| Direktorat Jenderal Pengelolaan Hutan Lestari \| Balai Pengelolaan Hutan Lestari Wilayah X \| Subbagian Tata Usaha | UMUM | **1** | Rp 2.485.900 – Rp 6.500.000 |
+| 13 | Kementerian Kehutanan \| Direktorat Jenderal Perhutanan Sosial \| Sekretariat Direktorat Jenderal Perhutanan Sosial \| Subbagian Tata Usaha | UMUM | **1** | Rp 2.485.900 – Rp 6.500.000 |
+| 14 | Kementerian Kehutanan \| Direktorat Jenderal Planologi Kehutanan \| Balai Pemantapan Kawasan Hutan Wilayah XX \| Subbagian Tata Usaha | UMUM | **1** | Rp 2.485.900 – Rp 6.500.000 |
+| 15 | Kementerian Kehutanan \| Direktorat Jenderal Planologi Kehutanan \| Direktorat Rencana, Perubahan Kawasan Hutan dan Pembentukan Wilayah Pengelolaan Hutan \| Subdirektorat Perubahan Peruntukan dan Fungsi Kawasan Hutan | UMUM | **1** | Rp 2.485.900 – Rp 6.500.000 |
+| 16 | Kementerian Kehutanan \| Inspektorat Jenderal \| Sekretariat Inspektorat Jenderal \| Bagian Rencana dan Informasi Hasil Pengawasan | UMUM | **1** | Rp 2.485.900 – Rp 6.500.000 |
+| 17 | Kementerian Kehutanan \| Pusat Pengembangan Hutan Berkelanjutan \| Bidang Perencanaan dan Formulasi Pengembangan Hutan Berkelanjutan | UMUM | **1** | Rp 2.485.900 – Rp 6.500.000 |
+| 18 | Kementerian Kehutanan \| Sekretariat Jenderal \| Biro Umum \| Bagian Rumah Tangga Kementerian | UMUM | **1** | Rp 2.485.900 – Rp 6.500.000 |
+| 19 | Kementerian Kehutanan \| Sekretariat Jenderal \| Biro Umum \| Bagian Tata Usaha Pimpinan | UMUM | **1** | Rp 2.485.900 – Rp 6.500.000 |
+
+#### 1.2.6. Badan Pengawasan Keuangan dan Pembangunan — PENGOLAH DATA DAN INFORMASI (18 Kuota)
+
+- **Rentang Penghasilan (SSCASN):** Rp 7.700.000 s.d. Rp 9.200.000
+- **Batas Usia:** 18 – 35 tahun
+- **Uraian Tugas (*Jobdesc*):** Melaksanakan pengelolaan, verifikasi, dan penyusunan terhadap data serta laporan di di bidang penyelenggaraan diklat
+- **Seluruh Prodi Pesaing (9 prodi):** `D-III ADMINISTRASI PENDIDIKAN`, `D-III KOMUNIKASI`, `D-III MANAJEMEN INFORMASI`, `D-III MANAJEMEN INFORMATIKA`, `D-III MANAJEMEN PENDIDIKAN`, `D-III SISTEM INFORMASI`, `D-III TEKNIK KOMPUTER`, `D-III TEKNOLOGI INFORMASI`, `D-III TEKNOLOGI SISTEM INFORMASI`
+- **Tambahan dari PDF Resmi BPKP (`KP.00.01/PENG-2/SU/02/2026`):** IPK min. **3,00** (skala 4,00), PT & Prodi terakreditasi BAN-PT; Tanpa syarat TOEFL & tanpa syarat BMI/tinggi badan; Bersedia ditempatkan di seluruh wilayah NKRI atau negara lain yang ditentukan BPKP.
+- **Persyaratan Unggah Dokumen (SSCASN):**
+  1. Transkrip nilai asli (bukan hasil legalisir) yang memuat informasi Indeks Prestasi Kumulatif (IPK) atau nilai bagi lulusan SMA/sederajat. Bagi pelamar lulusan perguruan tinggi dalam negeri, wajib melampirkan sertifikat atau tangkapan layar (screen capture) akreditasi perguruan tinggi dan/atau program studi pada saat kelulusan dari PDDikti/BAN-PT/LAM. Bagi pelamar lulusan perguruan tinggi luar negeri, wajib melampirkan surat penyetaraan ijazah dan konversi nilai IPK yang diterbitkan oleh kementerian yang membidangi pendidikan tinggi. Seluruh dokumen digabung dalam 1 (satu) dokumen (Scan berwarna).
+  1. Scan berwarna Surat Lamaran dan Pernyataan yang dihasilkan dan diunduh dari laman SSCASN ditandatangani oleh pelamar menggunakan tanda tangan basah atau tanda tangan elektronik, serta dibubuhi meterai tempel atau meterai elektronik (e-meterai) Rp. 10.000,-;
+
+**Daftar Lengkap Unit / Lokasi Penempatan (1 baris):**
+
+| No | Unit Kerja / Lokasi Penempatan | Jenis Formasi | Kuota | Rentang Gaji |
+|---:|---|---|---:|---|
+| 1 | Badan Pengawasan Keuangan dan Pembangunan \| PUSAT PENDIDIKAN DAN PELATIHAN PENGAWASAN | UMUM | **18** | Rp 7.700.000 – Rp 9.200.000 |
+
+#### 1.2.7. Kementerian Koperasi — Pranata Komputer Terampil (13 Kuota)
+
+- **Rentang Penghasilan (SSCASN):** Rp 4.977.040 s.d. Rp 6.356.300
+- **Batas Usia:** 18 – 35 tahun
+- **Uraian Tugas (*Jobdesc*):** Melaksanakan kegiatan teknologi informasi berbasis komputer yang meliputi tata kelola dan tata laksana teknologi informasi, infrastruktur teknologi informasi, serta sistem informasi dan multimedia
+- **Seluruh Prodi Pesaing (7 prodi):** `D-III ILMU KOMPUTER`, `D-III KOMPUTERISASI AKUNTANSI`, `D-III MANAJEMEN INFORMATIKA`, `D-III SISTEM INFORMASI`, `D-III TEKNIK INFORMATIKA`, `D-III TEKNIK KOMPUTER`, `D-III TEKNOLOGI INFORMASI`
+- **Persyaratan Unggah Dokumen (SSCASN):**
+  1. Transkrip nilai asli (bukan hasil legalisir) yang memuat informasi Indeks Prestasi Kumulatif (IPK) atau nilai bagi lulusan SMA/sederajat. Bagi pelamar lulusan perguruan tinggi dalam negeri, wajib melampirkan sertifikat atau tangkapan layar (screen capture) akreditasi perguruan tinggi dan/atau program studi pada saat kelulusan dari PDDikti/BAN-PT/LAM. Bagi pelamar lulusan perguruan tinggi luar negeri, wajib melampirkan surat penyetaraan ijazah dan konversi nilai IPK yang diterbitkan oleh kementerian yang membidangi pendidikan tinggi. Seluruh dokumen digabung dalam 1 (satu) dokumen (Scan berwarna).
+  1. Scan berwarna Surat Lamaran dan Pernyataan yang dihasilkan dan diunduh dari laman SSCASN ditandatangani oleh pelamar menggunakan tanda tangan basah atau tanda tangan elektronik, serta dibubuhi meterai tempel atau meterai elektronik (e-meterai) Rp. 10.000,-;
+
+**Daftar Lengkap Unit / Lokasi Penempatan (13 baris):**
+
+| No | Unit Kerja / Lokasi Penempatan | Jenis Formasi | Kuota | Rentang Gaji |
+|---:|---|---|---:|---|
+| 1 | Kementerian Koperasi \| Deputi Bidang Kelembagaan dan Digitalisasi Koperasi \| Asisten Deputi Digitalisasi | UMUM | **1** | Rp 4.977.040 – Rp 6.356.300 |
+| 2 | Kementerian Koperasi \| Deputi Bidang Kelembagaan dan Digitalisasi Koperasi \| Asisten Deputi Pengelolaan Data | UMUM | **1** | Rp 4.977.040 – Rp 6.356.300 |
+| 3 | Kementerian Koperasi \| Deputi Bidang Pengawasan Koperasi \| Asisten Deputi Kepatuhan Prinsip dan Penilaian Kesehatan | UMUM | **1** | Rp 4.977.040 – Rp 6.356.300 |
+| 4 | Kementerian Koperasi \| Deputi Bidang Pengawasan Koperasi \| Asisten Deputi Pemeriksaan | UMUM | **1** | Rp 4.977.040 – Rp 6.356.300 |
+| 5 | Kementerian Koperasi \| Deputi Bidang Pengawasan Koperasi \| Sekretariat Deputi Bidang Pengawasan Koperasi | UMUM | **1** | Rp 4.977.040 – Rp 6.356.300 |
+| 6 | Kementerian Koperasi \| Deputi Bidang Pengembangan Talenta dan Daya Saing Koperasi \| Asisten Deputi Literasi dan Penyuluhan | UMUM | **1** | Rp 4.977.040 – Rp 6.356.300 |
+| 7 | Kementerian Koperasi \| Deputi Bidang Pengembangan Talenta dan Daya Saing Koperasi \| Asisten Deputi Peningkatan Kapasitas Sumber Daya Manusia dan Talenta | UMUM | **1** | Rp 4.977.040 – Rp 6.356.300 |
+| 8 | Kementerian Koperasi \| Deputi Bidang Pengembangan Usaha Koperasi \| Asisten Deputi Akselerasi Jaringan Usaha | UMUM | **1** | Rp 4.977.040 – Rp 6.356.300 |
+| 9 | Kementerian Koperasi \| Deputi Bidang Pengembangan Usaha Koperasi \| Asisten Deputi Pemetaan Potensi Usaha | UMUM | **1** | Rp 4.977.040 – Rp 6.356.300 |
+| 10 | Kementerian Koperasi \| Inspektorat | UMUM | **1** | Rp 4.977.040 – Rp 6.356.300 |
+| 11 | Kementerian Koperasi \| Sekretariat Kementerian \| Biro Hukum dan Kerja Sama | UMUM | **1** | Rp 4.977.040 – Rp 6.356.300 |
+| 12 | Kementerian Koperasi \| Sekretariat Kementerian \| Biro Sumber Daya Manusia dan Organisasi; | UMUM | **1** | Rp 4.977.040 – Rp 6.356.300 |
+| 13 | Kementerian Koperasi \| Sekretariat Kementerian \| Biro Umum dan Keuangan | UMUM | **1** | Rp 4.977.040 – Rp 6.356.300 |
+
+#### 1.2.8. Kementerian Kelautan dan Perikanan — Pranata Sumber Daya Manusia Aparatur Terampil (2 Kuota)
+
+- **Rentang Penghasilan (SSCASN):** Rp 6.400.000 s.d. Rp 6.900.000
+- **Batas Usia:** 18 – 35 tahun
+- **Uraian Tugas (*Jobdesc*):** Melaksanakan kegiatan penataan administrasi pengelolaan dan pelayanan kepegawaian aparatur sipil negara
+- **Seluruh Prodi Pesaing (15 prodi):** `D-III ADMINISTRASI NEGARA`, `D-III ADMINISTRASI PERKANTORAN`, `D-III ADMINISTRASI PUBLIK`, `D-III KESEKRETARIATAN`, `D-III MANAJEMEN`, `D-III MANAJEMEN ADMINISTRASI`, `D-III MANAJEMEN INFORMATIKA`, `D-III MANAJEMEN PERKANTORAN`, `D-III MANAJEMEN PERSONALIA`, `D-III MANAJEMEN SUMBER DAYA MANUSIA`, `D-III SISTEM INFORMASI`, `D-III TEKNIK INFORMATIKA`, `D-III TEKNIK KOMPUTER`, `D-III TEKNOLOGI INFORMASI`, `D-III TEKNOLOGI KOMPUTER`
+- **Persyaratan Unggah Dokumen (SSCASN):**
+  1. Transkrip nilai asli (bukan hasil legalisir) yang memuat informasi Indeks Prestasi Kumulatif (IPK) atau nilai bagi lulusan SMA/sederajat. Bagi pelamar lulusan perguruan tinggi dalam negeri, wajib melampirkan sertifikat atau tangkapan layar (screen capture) akreditasi perguruan tinggi dan/atau program studi pada saat kelulusan dari PDDikti/BAN-PT/LAM. Bagi pelamar lulusan perguruan tinggi luar negeri, wajib melampirkan surat penyetaraan ijazah dan konversi nilai IPK yang diterbitkan oleh kementerian yang membidangi pendidikan tinggi. Seluruh dokumen digabung dalam 1 (satu) dokumen (Scan berwarna).
+  1. Scan berwarna Surat Lamaran dan Pernyataan yang dihasilkan dan diunduh dari laman SSCASN ditandatangani oleh pelamar menggunakan tanda tangan basah atau tanda tangan elektronik, serta dibubuhi meterai tempel atau meterai elektronik (e-meterai) Rp. 10.000,-;
+
+**Daftar Lengkap Unit / Lokasi Penempatan (2 baris):**
+
+| No | Unit Kerja / Lokasi Penempatan | Jenis Formasi | Kuota | Rentang Gaji |
+|---:|---|---|---:|---|
+| 1 | Kementerian Kelautan dan Perikanan \| SEKRETARIAT JENDERAL \| BIRO HUKUM \| SUBBAGIAN TATA USAHA | UMUM | **1** | Rp 6.400.000 – Rp 6.900.000 |
+| 2 | Kementerian Kelautan dan Perikanan \| SEKRETARIAT JENDERAL \| BIRO SUMBER DAYA MANUSIA APARATUR DAN ORGANISASI | UMUM | **1** | Rp 6.400.000 – Rp 6.900.000 |
+
+#### 1.2.9. Kementerian Koperasi — PENGOLAH DATA DAN INFORMASI (1 Kuota)
+
+- **Rentang Penghasilan (SSCASN):** Rp 4.977.040 s.d. Rp 6.176.300
+- **Batas Usia:** 18 – 35 tahun
+- **Uraian Tugas (*Jobdesc*):** Melaksanakan pengelolaan, verifikasi, dan penyusunan terhadap data, dan laporan di lingkungan instansi pemerintah
+- **Seluruh Prodi Pesaing (4 prodi):** `D-III ADMINISTRASI BISNIS`, `D-III MANAJEMEN PERKANTORAN`, `D-III SISTEM INFORMASI AKUNTANSI`, `D-III TEKNOLOGI INFORMASI`
+- **Persyaratan Unggah Dokumen (SSCASN):**
+  1. Transkrip nilai asli (bukan hasil legalisir) yang memuat informasi Indeks Prestasi Kumulatif (IPK) atau nilai bagi lulusan SMA/sederajat. Bagi pelamar lulusan perguruan tinggi dalam negeri, wajib melampirkan sertifikat atau tangkapan layar (screen capture) akreditasi perguruan tinggi dan/atau program studi pada saat kelulusan dari PDDikti/BAN-PT/LAM. Bagi pelamar lulusan perguruan tinggi luar negeri, wajib melampirkan surat penyetaraan ijazah dan konversi nilai IPK yang diterbitkan oleh kementerian yang membidangi pendidikan tinggi. Seluruh dokumen digabung dalam 1 (satu) dokumen (Scan berwarna).
+  1. Scan berwarna Surat Lamaran dan Pernyataan yang dihasilkan dan diunduh dari laman SSCASN ditandatangani oleh pelamar menggunakan tanda tangan basah atau tanda tangan elektronik, serta dibubuhi meterai tempel atau meterai elektronik (e-meterai) Rp. 10.000,-;
+
+**Daftar Lengkap Unit / Lokasi Penempatan (1 baris):**
+
+| No | Unit Kerja / Lokasi Penempatan | Jenis Formasi | Kuota | Rentang Gaji |
+|---:|---|---|---:|---|
+| 1 | Kementerian Koperasi \| Deputi Bidang Kelembagaan dan Digitalisasi Koperasi \| Sekretariat Deputi Bidang Kelembagaan dan Digitalisasi Koperasi \| Bagian Umum dan Keuangan | UMUM | **1** | Rp 4.977.040 – Rp 6.176.300 |
+
+---
+
+## 2. Formasi `D-IV Teknologi Rekayasa Perangkat Lunak (TRPL)`
+
+> **Ringkasan:** **4 Instansi** · **6 Jabatan** · **184 Unit/Baris Formasi** · Total **238** Kuota (**227 Umum**, **11 Khusus**)
+
+### 2.1 Tabel Rekapitulasi per Instansi & Jabatan
+
+| No | Instansi | Jabatan | Total | Umum | Cumlaude | Disabilitas | Papua | Unit/Lokasi | Prodi Pesaing | Rentang Gaji (SSCASN) | Usia | Syarat Khusus (SSCASN) |
+|---:|---|---|---:|---:|---:|---:|---:|---:|---:|---|---|---|
+| 1 | **Kementerian Kehutanan** | Arsiparis Ahli Pertama | **102** | 97 | 0 | 2 | 3 | 81 | 354 prodi | Rp 2,79 jt – 8,00 jt | 18–35 th | Akta Lahir (jalur Papua); Suket Kepala Desa/Suku (jalur Papua) |
+| 2 | **Kepolisian Negara** | Pranata Komputer Ahli Pertama | **52** | 51 | 1 | 0 | 0 | 49 | 10–15 prodi | Rp 5,50 jt – 7,50 jt | 18–35 th | SKCK (berkelakuan baik); Bukti Cumlaude + Akreditasi PT & Prodi A/Unggul (jalur Cumlaude) |
+| 3 | **Kementerian Kehutanan** | Pranata Hubungan Masyarakat Ahli Pertama | **41** | 40 | 0 | 0 | 1 | 29 | 101 prodi | Rp 2,79 jt – 8,00 jt | 18–35 th | Akta Lahir (jalur Papua); Suket Kepala Desa/Suku (jalur Papua) |
+| 4 | **Badan Gizi Nasional** | Pranata Komputer Ahli Pertama | **26** | 26 | 0 | 0 | 0 | 3 | 9 prodi | Rp 6,90 jt – 8,73 jt | 18–35 th | Surat Pernyataan Kesediaan Penempatan |
+| 5 | **Kementerian Kehutanan** | Pranata Komputer Ahli Pertama | **15** | 11 | 0 | 4 | 0 | 10 | 28 prodi | Rp 2,79 jt – 8,00 jt | 18–35 th | Standar SSCASN *(tanpa TOEFL/BMI)* |
+| 6 | **Kementerian Kelautan dan Perikanan** | Perencana Ahli Pertama | **2** | 2 | 0 | 0 | 0 | 1 | 4 prodi | Rp 8,00 jt – 8,50 jt | 18–35 th | Standar SSCASN *(tanpa TOEFL/BMI)* |
+
+### 2.2 Rincian Detail Lengkap per Instansi, Jabatan, Syarat & Seluruh Lokasi Penempatan
+
+#### 2.2.1. Kementerian Kehutanan — Arsiparis Ahli Pertama (102 Kuota)
+
+- **Rentang Penghasilan (SSCASN):** Rp 2.785.700 s.d. Rp 8.000.000
+- **Batas Usia:** 18 – 35 tahun
+- **Uraian Tugas (*Jobdesc*):** Melaksanakan kegiatan pembuatan daftar arsip yang akan disusutkan, pembuatan inventaris arsip organisasi/perorangan sebagai anggota, penilaian senerai arsip, pengeditan hasil liputan akuisisi, penyusunan rencana penyimpanan arsip, pelayanan konsultasi aplikasi sistem kearsipan, penyusunan unjuk citra pameran kearsipan, dan supervisi kearsipan sesuai dengan peraturan yang berlaku dalam rangka mewujudkan penyelenggaraan kearsipan yang benar dan maju.
+- **Seluruh Prodi Pesaing (353 prodi):** `D-IV ADMINISTRASI NEGARA`, `D-IV ADMINISTRASI PEMERINTAHAN DAERAH`, `D-IV AKUNTANSI SEKTOR PUBLIK`, `D-IV ANALISIS KEUANGAN`, `D-IV ANIMASI`, `D-IV ARSITEKTUR BANGUNAN GEDUNG`, `D-IV DESAIN MEDIA`, `D-IV DESAIN MODE`, `D-IV KEAMANAN SISTEM INFORMASI`, `D-IV KEAMANAN SISTEM INFORMASI KEIMIGRASIAN`, `D-IV KEARSIPAN`, `D-IV KEARSIPAN DAN INFORMASI DIGITAL`, `D-IV KEARSIPAN DIGITAL`, `D-IV KEBIJAKAN DAN MANAJEMEN PAJAK`, `D-IV KECERDASAN BUATAN DAN ROBOTIK`, `D-IV KESELAMATAN DAN KESEHATAN KERJA`, `D-IV KEUANGAN PUBLIK`, `D-IV KIMIA TERAPAN`, `D-IV KOMUNIKASI MASSA`, `D-IV LAYANAN PUBLIK`, `D-IV MANAJEMEN ASET SEKTOR PUBLIK`, `D-IV MANAJEMEN INFORMASI KESEHATAN`, `D-IV MANAJEMEN KEAMANAN DAN KESELAMATAN PUBLIK`, `D-IV MANAJEMEN KEUANGAN SEKTOR PUBLIK`, `D-IV MANAJEMEN KONSTRUKSI`, `D-IV MANAJEMEN KONTRAK PEMERINTAH`, `D-IV MANAJEMEN PENANGGULANGAN BENCANA DAN KEGAWATDARURATAN`, `D-IV MANAJEMEN REKOD DAN ARSIP`, `D-IV MANAJEMEN SUMBER DAYA MANUSIA SEKTOR PUBLIK`, `D-IV PEMBANGUNAN EKONOMI KEWILAYAHAN`, `D-IV PENGELOLAAN ARSIP DAN REKAMAN INFORMASI`, `D-IV PERPUSTAKAAN DIGITAL`, `D-IV PRODUKSI MEDIA`, `D-IV REKAYASA KEAMANAN SIBER`, `D-IV SAINS DATA TERAPAN`, `D-IV SISTEM INFORMASI BISNIS`, `D-IV STUDI KEBIJAKAN PUBLIK`, `D-IV STUDI KEPENDUDUKAN DAN PENCATATAN SIPIL`, `D-IV TEKNOLOGI REKAYASA KOMPUTER GRAFIS`, `D-IV TEKNOLOGI REKAYASA MULTIMEDIA`, `D-IV TEKNOLOGI REKAYASA MULTIMEDIA GRAFIS`, `D-IV TEKNOLOGI REKAYASA PERANGKAT LUNAK`, `DAN MEDIA`, `DAN PERBANKAN`, `KEUANGAN`, `S-1 ADMINISTRASI BISNIS`, `S-1 ADMINISTRASI KESEHATAN`, `S-1 ADMINISTRASI NEGARA`, `S-1 ADMINISTRASI PAJAK`, `S-1 ADMINISTRASI PENDIDIKAN`, `S-1 ADMINISTRASI PUBLIK`, `S-1 ADMINISTRASI RUMAH SAKIT`, `S-1 AGRIBISNIS`, `S-1 AGROEKOTEKNOLOGI`, `S-1 AGRONOMI`, `S-1 AGROTEKNOLOGI`, `S-1 AKUNTANSI`, `S-1 ANTROPOLOGI`, `S-1 ANTROPOLOGI BUDAYA`, `S-1 ANTROPOLOGI SOSIAL`, `S-1 ARKEOLOGI`, `S-1 ARSITEKTUR`, `S-1 ARSITEKTUR LANSKAP`, `S-1 ASTRONOMI`, `S-1 BAHASA ACEH`, `S-1 BAHASA ARAB`, `S-1 BAHASA BALI`, `S-1 BAHASA BATAK`, `S-1 BAHASA BELANDA`, `S-1 BAHASA BUGIS`, `S-1 BAHASA DAN KEBUDAYAAN ACEH`, `S-1 BAHASA DAN KEBUDAYAAN ARAB`, `S-1 BAHASA DAN KEBUDAYAAN BALI`, `S-1 BAHASA DAN KEBUDAYAAN BATAK`, `S-1 BAHASA DAN KEBUDAYAAN BELANDA`, `S-1 BAHASA DAN KEBUDAYAAN INDONESIA`, `S-1 BAHASA DAN KEBUDAYAAN INGGRIS`, `S-1 BAHASA DAN KEBUDAYAAN JAWA`, `S-1 BAHASA DAN KEBUDAYAAN JEPANG`, `S-1 BAHASA DAN KEBUDAYAAN JERMAN`, `S-1 BAHASA DAN KEBUDAYAAN KOREA`, `S-1 BAHASA DAN KEBUDAYAAN PERANCIS`, `S-1 BAHASA DAN KEBUDAYAAN RUSIA`, `S-1 BAHASA DAN KEBUDAYAAN SUNDA`, `S-1 BAHASA INGGRIS`, `S-1 BAHASA JAWA`, `S-1 BAHASA JEPANG`, `S-1 BAHASA JERMAN`, `S-1 BAHASA KOREA`, `S-1 BAHASA MAKASSAR`, `S-1 BAHASA MANDARIN`, `S-1 BAHASA MANDARIN DAN KEBUDAYAAN TIONGKOK`, `S-1 BAHASA PERANCIS`, `S-1 BAHASA RUSIA`, `S-1 BAHASA SUNDA`, `S-1 BIMBINGAN DAN KONSELING`, `S-1 BIOINFORMATIKA`, `S-1 BIOKIMIA`, `S-1 BIOLOGI`, `S-1 BIOLOGI TERAPAN`, `S-1 BIOTEKNOLOGI`, `S-1 DESAIN INTERIOR`, `S-1 DESAIN KOMUNIKASI VISUAL`, `S-1 DESAIN MODE`, `S-1 DESAIN PRODUK`, `S-1 DESAIN PRODUK INDUSTRI`, `S-1 EKONOMI`, `S-1 EKONOMI DAN KEUANGAN ISLAM`, `S-1 EKONOMI KOPERASI`, `S-1 EKONOMI PEMBANGUNAN`, `S-1 EKONOMI SUMBER DAYA`, `S-1 EKONOMI SYARIAH`, `S-1 FILM`, `S-1 FILM DAN TELEVISI`, `S-1 FILSAFAT`, `S-1 FISIKA`, `S-1 FOTOGRAFI`, `S-1 GEOFISIKA`, `S-1 GEOGRAFI`, `S-1 GEOGRAFI LINGKUNGAN`, `S-1 GEOLOGI`, `S-1 HUBUNGAN INTERNASIONAL`, `S-1 HUBUNGAN MASYARAKAT`, `S-1 HUKUM`, `S-1 ILMU ADMINISTRASI NEGARA`, `S-1 ILMU ADMINISTRASI NIAGA`, `S-1 ILMU BIOMEDIS`, `S-1 ILMU EKONOMI`, `S-1 ILMU HUKUM`, `S-1 ILMU INFORMASI`, `S-1 ILMU INFORMASI DAN PERPUSTAKAAN`, `S-1 ILMU INFORMATIKA`, `S-1 ILMU KELAUTAN`, `S-1 ILMU KOMPUTASI`, `S-1 ILMU KOMPUTER`, `S-1 ILMU KOMUNIKASI`, `S-1 ILMU LINGKUNGAN`, `S-1 ILMU PANGAN`, `S-1 ILMU PEMERINTAHAN`, `S-1 ILMU PERIKANAN`, `S-1 ILMU PERPUSTAKAAN`, `S-1 ILMU PERPUSTAKAAN DAN INFORMASI ISLAM`, `S-1 ILMU PERTANIAN`, `S-1 ILMU POLITIK`, `S-1 ILMU SEJARAH`, `S-1 ILMU TANAH`, `S-1 INFORMATIKA KESEHATAN`, `S-1 INFORMATIKA MEDIS`, `S-1 JURNALISTIK`, `S-1 KAJIAN FILM`, `S-1 KAJIAN SASTRA DAN BUDAYA`, `S-1 KEARSIPAN`, `S-1 KEHUTANAN`, `S-1 KESEHATAN LINGKUNGAN`, `S-1 KESEJAHTERAAN SOSIAL`, `S-1 KESELAMATAN DAN KESEHATAN KERJA`, `S-1 KEUANGAN ISLAM`, `S-1 KIMIA`, `S-1 KLIMATOLOGI`, `S-1 KOMUNIKASI PEMBANGUNAN`, `S-1 KONSERVASI BIOLOGI`, `S-1 KONSERVASI HUTAN`, `S-1 KONSERVASI SUMBER DAYA ALAM`, `S-1 KRIMINOLOGI`, `S-1 LINGUISTIK INDONESIA`, `S-1 LINGUISTIK TERAPAN BAHASA INGGRIS`, `S-1 LOGISTIK`, `S-1 MANAJEMEN`, `S-1 MANAJEMEN BENCANA`, `S-1 MANAJEMEN BISNIS INTERNASIONAL`, `S-1 MANAJEMEN HUTAN`, `S-1 MANAJEMEN KOMUNIKASI`, `S-1 MANAJEMEN OLAHRAGA`, `S-1 MANAJEMEN PAJAK`, `S-1 MANAJEMEN PENDIDIKAN`, `S-1 MANAJEMEN REKAYASA`, `S-1 MANAJEMEN SUMBER DAYA LAHAN`, `S-1 MANAJEMEN TEKNOLOGI`, `S-1 METEOROLOGI`, `S-1 OSEANOGRAFI`, `S-1 PARIWISATA`, `S-1 PEMBANGUNAN SOSIAL`, `S-1 PEMBANGUNAN WILAYAH`, `S-1 PENDIDIKAN ADMINISTRASI PERKANTORAN`, `S-1 PENDIDIKAN AGAMA ISLAM`, `S-1 PENDIDIKAN AKUNTANSI`, `S-1 PENDIDIKAN ANTROPOLOGI`, `S-1 PENDIDIKAN BAHASA ARAB`, `S-1 PENDIDIKAN BAHASA BALI`, `S-1 PENDIDIKAN BAHASA BUGIS`, `S-1 PENDIDIKAN BAHASA DAN SASTRA INDONESIA`, `S-1 PENDIDIKAN BAHASA DAN SASTRA JAWA`, `S-1 PENDIDIKAN BAHASA INDONESIA`, `S-1 PENDIDIKAN BAHASA INGGRIS`, `S-1 PENDIDIKAN BAHASA JAWA`, `S-1 PENDIDIKAN BAHASA JEPANG`, `S-1 PENDIDIKAN BAHASA JERMAN`, `S-1 PENDIDIKAN BAHASA KOREA`, `S-1 PENDIDIKAN BAHASA LAMPUNG`, `S-1 PENDIDIKAN BAHASA MAKASSAR`, `S-1 PENDIDIKAN BAHASA MANDARIN`, `S-1 PENDIDIKAN BAHASA MELAYU`, `S-1 PENDIDIKAN BAHASA PERANCIS`, `S-1 PENDIDIKAN BAHASA SUNDA`, `S-1 PENDIDIKAN BIOLOGI`, `S-1 PENDIDIKAN BISNIS`, `S-1 PENDIDIKAN BUDAYA SUNDA`, `S-1 PENDIDIKAN EKONOMI`, `S-1 PENDIDIKAN FISIKA`, `S-1 PENDIDIKAN GEOGRAFI`, `S-1 PENDIDIKAN GURU PENDIDIKAN ANAK USIA DINI`, `S-1 PENDIDIKAN GURU SEKOLAH DASAR`, `S-1 PENDIDIKAN ILMU PENGETAHUAN ALAM`, `S-1 PENDIDIKAN ILMU PENGETAHUAN SOSIAL`, `S-1 PENDIDIKAN INFORMATIKA`, `S-1 PENDIDIKAN JASMANI`, `S-1 PENDIDIKAN JASMANI SD`, `S-1 PENDIDIKAN KEAGAMAAN BUDDHA`, `S-1 PENDIDIKAN KEAGAMAAN HINDU`, `S-1 PENDIDIKAN KEAGAMAAN KATOLIK`, `S-1 PENDIDIKAN KEAGAMAAN KRISTEN`, `S-1 PENDIDIKAN KEPELATIHAN OLAHRAGA`, `S-1 PENDIDIKAN KEPERCAYAAN TERHADAP TUHAN YANG MAHA ESA`, `S-1 PENDIDIKAN KHUSUS`, `S-1 PENDIDIKAN KIMIA`, `S-1 PENDIDIKAN KOMPUTER`, `S-1 PENDIDIKAN KOPERASI`, `S-1 PENDIDIKAN KRIYA`, `S-1 PENDIDIKAN MATEMATIKA`, `S-1 PENDIDIKAN MUSIK`, `S-1 PENDIDIKAN NONFORMAL ATAU PENDIDIKAN MASYARAKAT`, `S-1 PENDIDIKAN PANCASILA DAN KEWARGANEGARAAN`, `S-1 PENDIDIKAN SASTRA INDONESIA`, `S-1 PENDIDIKAN SASTRA JAWA`, `S-1 PENDIDIKAN SEJARAH`, `S-1 PENDIDIKAN SENI PERTUNJUKAN`, `S-1 PENDIDIKAN SENI RUPA`, `S-1 PENDIDIKAN SOSIOLOGI`, `S-1 PENDIDIKAN TARI`, `S-1 PENDIDIKAN TEKNOLOGI INFORMASI`, `S-1 PENGELOLAAN HUTAN`, `S-1 PENGELOLAAN SUMBER DAYA LAHAN`, `S-1 PERDAGANGAN INTERNASIONAL`, `S-1 PERENCANAAN KOTA`, `S-1 PERENCANAAN WILAYAH`, `S-1 PERENCANAAN WILAYAH DAN KOTA`, `S-1 PERPUSTAKAAN DAN SAINS INFORMASI`, `S-1 PETERNAKAN`, `S-1 PSIKOLOGI`, `S-1 RANCANG KOTA`, `S-1 REKAYASA PERANGKAT LUNAK`, `S-1 REKAYASA SISTEM KOMPUTER`, `S-1 SAINS BIOMEDIS`, `S-1 SAINS DATA`, `S-1 SAINS DATA SPASIAL`, `S-1 SAINS INFORMASI`, `S-1 SAINS INFORMASI GEOGRAFI`, `S-1 SAINS KELAUTAN`, `S-1 SAINS KOMPUTASI`, `S-1 SAINS KOMUNIKASI`, `S-1 SAINS LINGKUNGAN`, `S-1 SAINS PANGAN`, `S-1 SAINS PERIKANAN`, `S-1 SAINS PERTANIAN`, `S-1 SAINS POLITIK`, `S-1 SAINS TANAH`, `S-1 SASTRA ACEH`, `S-1 SASTRA ARAB`, `S-1 SASTRA BALI`, `S-1 SASTRA BATAK`, `S-1 SASTRA BELANDA`, `S-1 SASTRA BUGIS`, `S-1 SASTRA INDONESIA`, `S-1 SASTRA INGGRIS`, `S-1 SASTRA JAWA`, `S-1 SASTRA JAWA KUNO`, `S-1 SASTRA JEPANG`, `S-1 SASTRA JERMAN`, `S-1 SASTRA KOREA`, `S-1 SASTRA MELAYU`, `S-1 SASTRA MINANGKABAU`, `S-1 SASTRA PERANCIS`, `S-1 SASTRA RUSIA`, `S-1 SASTRA SUNDA`, `S-1 SASTRA TIONGKOK`, `S-1 SEJARAH`, `S-1 SEJARAH SENI`, `S-1 SISTEM DAN TEKNOLOGI INFORMASI`, `S-1 SISTEM INFORMASI`, `S-1 SOSIAL EKONOMI PERTANIAN`, `S-1 SOSIOLOGI`, `S-1 STATISTIKA`, `S-1 STATISTIKA TERAPAN`, `S-1 STUDI PEMERINTAHAN`, `S-1 STUDI PERBANDINGAN LITERATUR`, `S-1 TEKNIK AERONAUTIKA`, `S-1 TEKNIK BIOENERGI DAN KEMURGI`, `S-1 TEKNIK BIOMEDIS`, `S-1 TEKNIK BIOPROSES`, `S-1 TEKNIK BIOSISTEM`, `S-1 TEKNIK DIRGANTARA`, `S-1 TEKNIK ELEKTRO`, `S-1 TEKNIK FISIKA`, `S-1 TEKNIK GEODESI`, `S-1 TEKNIK GEOFISIKA`, `S-1 TEKNIK GEOLOGI`, `S-1 TEKNIK GEOMATIKA`, `S-1 TEKNIK INDUSTRI`, `S-1 TEKNIK INDUSTRI PERTANIAN`, `S-1 TEKNIK INFRASTRUKTUR DAN LINGKUNGAN`, `S-1 TEKNIK INSTRUMENTASI DAN AUTOMASI`, `S-1 TEKNIK KELAUTAN`, `S-1 TEKNIK KESELAMATAN`, `S-1 TEKNIK KESELAMATAN KEBAKARAN`, `S-1 TEKNIK KIMIA`, `S-1 TEKNIK KOMPUTER`, `S-1 TEKNIK LINGKUNGAN`, `S-1 TEKNIK LOGISTIK`, `S-1 TEKNIK MANUFAKTUR`, `S-1 TEKNIK MATERIAL`, `S-1 TEKNIK MEKATRONIKA`, `S-1 TEKNIK MESIN`, `S-1 TEKNIK METALURGI`, `S-1 TEKNIK MINYAK DAN GAS`, `S-1 TEKNIK NUKLIR`, `S-1 TEKNIK PERKAPALAN`, `S-1 TEKNIK PERKERETAAPIAN`, `S-1 TEKNIK PERMINYAKAN`, `S-1 TEKNIK PERTAMBANGAN`, `S-1 TEKNIK PERTANIAN`, `S-1 TEKNIK PERTANIAN DAN BIOSISTEM`, `S-1 TEKNIK SIPIL`, `S-1 TEKNIK SISTEM ENERGI`, `S-1 TEKNIK SISTEM PERKAPALAN`, `S-1 TEKNIK SUMBER DAYA AIR`, `S-1 TEKNIK SUMBER DAYA PENGAIRAN`, `S-1 TEKNIK TELEKOMUNIKASI`, `S-1 TEKNIK TENAGA LISTRIK`, `S-1 TEKNIK TRANSPORTASI LAUT`, `S-1 TEKNOLOGI HASIL HUTAN`, `S-1 TEKNOLOGI HASIL PERTANIAN`, `S-1 TEKNOLOGI HASIL PETERNAKAN`, `S-1 TEKNOLOGI HAYATI`, `S-1 TEKNOLOGI INDUSTRI PERTANIAN`, `S-1 TEKNOLOGI INFORMASI`, `S-1 TEKNOLOGI PANGAN`, `S-1 TEKNOLOGI PANGAN DAN HASIL PERTANIAN`, `S-1 TEKNOLOGI PASCA PANEN`, `S-1 TEKNOLOGI PENDIDIKAN`, `S-1 TEKNOLOGI TEKSTIL`, `S-1 TRANSPORTASI`, `S-1 USAHA KOPERASI`, `TELEVISI`
+- **Persyaratan Unggah Dokumen (SSCASN):**
+  1. Transkrip nilai asli (bukan hasil legalisir) yang memuat informasi Indeks Prestasi Kumulatif (IPK) atau nilai bagi lulusan SMA/sederajat. Bagi pelamar lulusan perguruan tinggi dalam negeri, wajib melampirkan sertifikat atau tangkapan layar (screen capture) akreditasi perguruan tinggi dan/atau program studi pada saat kelulusan dari PDDikti/BAN-PT/LAM. Bagi pelamar lulusan perguruan tinggi luar negeri, wajib melampirkan surat penyetaraan ijazah dan konversi nilai IPK yang diterbitkan oleh kementerian yang membidangi pendidikan tinggi. Seluruh dokumen digabung dalam 1 (satu) dokumen (Scan berwarna).
+  1. Scan berwarna Surat Lamaran dan Pernyataan yang dihasilkan dan diunduh dari laman SSCASN ditandatangani oleh pelamar menggunakan tanda tangan basah atau tanda tangan elektronik, serta dibubuhi meterai tempel atau meterai elektronik (e-meterai) Rp. 10.000,-;
+  1. Akta Kelahiran atau Surat Keterangan Lahir.
+  1. Surat keterangan dari Kepala Desa/Kepala Suku yang menyatakan bahwa Pelamar asli Papua.
+
+**Daftar Lengkap Unit / Lokasi Penempatan (86 baris):**
+
+| No | Unit Kerja / Lokasi Penempatan | Jenis Formasi | Kuota | Rentang Gaji |
+|---:|---|---|---:|---|
+| 1 | Kementerian Kehutanan \| Sekretariat Jenderal \| Biro Umum \| Bagian Rumah Tangga Kementerian | UMUM | **7** | Rp 2.785.700 – Rp 8.000.000 |
+| 2 | Kementerian Kehutanan \| Badan Penyuluhan dan Pengembangan Sumber Daya Manusia \| Sekretariat Badan Penyuluhan dan Pengembangan Sumber Daya Manusia \| Subbagian Tata Usaha | UMUM | **2** | Rp 2.785.700 – Rp 8.000.000 |
+| 3 | Kementerian Kehutanan \| Direktorat Jenderal Konservasi Sumber Daya Alam dan Ekosistem \| Balai Besar Konservasi Sumber Daya Alam Jawa Barat \| Bagian Tata Usaha | UMUM | **2** | Rp 2.785.700 – Rp 8.000.000 |
+| 4 | Kementerian Kehutanan \| Direktorat Jenderal Penegakan Hukum Kehutanan \| Balai Penegakan Hukum Kehutanan Wilayah Sumatera \| Subbagian Tata Usaha | UMUM | **2** | Rp 2.785.700 – Rp 8.000.000 |
+| 5 | Kementerian Kehutanan \| Direktorat Jenderal Pengelolaan Daerah Aliran Sungai dan Rehabilitasi Hutan \| Balai Pengelolaan Daerah Aliran Sungai Barito \| Subbagian Tata Usaha | UMUM | **2** | Rp 2.785.700 – Rp 8.000.000 |
+| 6 | Kementerian Kehutanan \| Direktorat Jenderal Pengelolaan Daerah Aliran Sungai dan Rehabilitasi Hutan \| Balai Pengelolaan Daerah Aliran Sungai Batanghari \| Subbagian Tata Usaha | UMUM | **2** | Rp 2.785.700 – Rp 8.000.000 |
+| 7 | Kementerian Kehutanan \| Direktorat Jenderal Pengelolaan Daerah Aliran Sungai dan Rehabilitasi Hutan \| Balai Pengelolaan Daerah Aliran Sungai Bone Limboto \| Subbagian Tata Usaha | UMUM | **2** | Rp 2.785.700 – Rp 8.000.000 |
+| 8 | Kementerian Kehutanan \| Direktorat Jenderal Pengelolaan Hutan Lestari \| Balai Pengelolaan Hutan Lestari Wilayah XII \| Subbagian Tata Usaha | UMUM | **2** | Rp 2.785.700 – Rp 8.000.000 |
+| 9 | Kementerian Kehutanan \| Direktorat Jenderal Planologi Kehutanan \| Balai Pemantapan Kawasan Hutan Wilayah XVIII \| Subbagian Tata Usaha | UMUM | **2** | Rp 2.785.700 – Rp 8.000.000 |
+| 10 | Kementerian Kehutanan \| Direktorat Jenderal Planologi Kehutanan \| Direktorat Rencana, Perubahan Kawasan Hutan dan Pembentukan Wilayah Pengelolaan Hutan \| Subdirektorat Perubahan Peruntukan dan Fungsi Kawasan Hutan | UMUM | **2** | Rp 2.785.700 – Rp 8.000.000 |
+| 11 | Kementerian Kehutanan \| Pusat Pengembangan Sosial Ekonomi Masyarakat Hutan \| Subbagian Tata Usaha | UMUM | **2** | Rp 2.785.700 – Rp 8.000.000 |
+| 12 | Kementerian Kehutanan \| Badan Penyuluhan dan Pengembangan Sumber Daya Manusia \| Balai Penyuluhan dan Pengembangan Sumber Daya Manusia Wilayah I \| Subbagian Tata Usaha | UMUM | **1** | Rp 2.785.700 – Rp 8.000.000 |
+| 13 | Kementerian Kehutanan \| Badan Penyuluhan dan Pengembangan Sumber Daya Manusia \| Balai Penyuluhan dan Pengembangan Sumber Daya Manusia Wilayah VI \| Subbagian Tata Usaha | UMUM | **1** | Rp 2.785.700 – Rp 8.000.000 |
+| 14 | Kementerian Kehutanan \| Badan Penyuluhan dan Pengembangan Sumber Daya Manusia \| Pusat Pengembangan Generasi Pelestari Hutan \| Subbagian Tata Usaha | UMUM | **1** | Rp 2.785.700 – Rp 8.000.000 |
+| 15 | Kementerian Kehutanan \| Badan Penyuluhan dan Pengembangan Sumber Daya Manusia \| Sekolah Menengah Kejuruan Kehutanan Negeri Makassar \| Subbagian Tata Usaha | UMUM | **1** | Rp 2.785.700 – Rp 8.000.000 |
+| 16 | Kementerian Kehutanan \| Direktorat Jenderal Konservasi Sumber Daya Alam dan Ekosistem \| Balai Besar Konservasi Sumber Daya Alam Papua Barat Daya \| Bagian Tata Usaha | UMUM | **1** | Rp 2.785.700 – Rp 8.000.000 |
+| 17 | Kementerian Kehutanan \| Direktorat Jenderal Konservasi Sumber Daya Alam dan Ekosistem \| Balai Besar Konservasi Sumber Daya Alam Papua \| Bagian Tata Usaha | UMUM | **1** | Rp 2.785.700 – Rp 8.000.000 |
+| 18 | Kementerian Kehutanan \| Direktorat Jenderal Konservasi Sumber Daya Alam dan Ekosistem \| Balai Besar Taman Nasional Kerinci Seblat \| Bagian Tata Usaha | UMUM | **1** | Rp 2.785.700 – Rp 8.000.000 |
+| 19 | Kementerian Kehutanan \| Direktorat Jenderal Konservasi Sumber Daya Alam dan Ekosistem \| Balai Konservasi Sumber Daya Alam Bengkulu \| Subbagian Tata Usaha | UMUM | **1** | Rp 2.785.700 – Rp 8.000.000 |
+| 20 | Kementerian Kehutanan \| Direktorat Jenderal Konservasi Sumber Daya Alam dan Ekosistem \| Balai Konservasi Sumber Daya Alam Jawa Tengah \| Subbagian Tata Usaha | UMUM | **1** | Rp 2.785.700 – Rp 8.000.000 |
+| 21 | Kementerian Kehutanan \| Direktorat Jenderal Konservasi Sumber Daya Alam dan Ekosistem \| Balai Konservasi Sumber Daya Alam Kalimantan Selatan \| Subbagian Tata Usaha | UMUM | **1** | Rp 2.785.700 – Rp 8.000.000 |
+| 22 | Kementerian Kehutanan \| Direktorat Jenderal Konservasi Sumber Daya Alam dan Ekosistem \| Balai Konservasi Sumber Daya Alam Nusa Tenggara Barat \| Subbagian Tata Usaha | UMUM | **1** | Rp 2.785.700 – Rp 8.000.000 |
+| 23 | Kementerian Kehutanan \| Direktorat Jenderal Konservasi Sumber Daya Alam dan Ekosistem \| Balai Konservasi Sumber Daya Alam Yogyakarta \| Subbagian Tata Usaha | UMUM | **1** | Rp 2.785.700 – Rp 8.000.000 |
+| 24 | Kementerian Kehutanan \| Direktorat Jenderal Konservasi Sumber Daya Alam dan Ekosistem \| Balai Taman Nasional Bogani Nani Wartabone \| Subbagian Tata Usaha | UMUM | **1** | Rp 2.785.700 – Rp 8.000.000 |
+| 25 | Kementerian Kehutanan \| Direktorat Jenderal Konservasi Sumber Daya Alam dan Ekosistem \| Balai Taman Nasional Gunung Ciremai \| Subbagian Tata Usaha | UMUM | **1** | Rp 2.785.700 – Rp 8.000.000 |
+| 26 | Kementerian Kehutanan \| Direktorat Jenderal Konservasi Sumber Daya Alam dan Ekosistem \| Balai Taman Nasional Kayan Mentarang \| Subbagian Tata Usaha | UMUM | **1** | Rp 2.785.700 – Rp 8.000.000 |
+| 27 | Kementerian Kehutanan \| Direktorat Jenderal Konservasi Sumber Daya Alam dan Ekosistem \| Balai Taman Nasional Kelimutu \| Subbagian Tata Usaha | UMUM | **1** | Rp 2.785.700 – Rp 8.000.000 |
+| 28 | Kementerian Kehutanan \| Direktorat Jenderal Konservasi Sumber Daya Alam dan Ekosistem \| Balai Taman Nasional Sebangau \| Subbagian Tata Usaha | UMUM | **1** | Rp 2.785.700 – Rp 8.000.000 |
+| 29 | Kementerian Kehutanan \| Direktorat Jenderal Konservasi Sumber Daya Alam dan Ekosistem \| Direktorat Perencanaan Konservasi \| Subbagian Tata Usaha | UMUM | **1** | Rp 2.785.700 – Rp 8.000.000 |
+| 30 | Kementerian Kehutanan \| Direktorat Jenderal Penegakan Hukum Kehutanan \| Balai Penegakan Hukum Kehutanan Wilayah Jawa, Bali, dan Nusa Tenggara \| Subbagian Tata Usaha | UMUM | **1** | Rp 2.785.700 – Rp 8.000.000 |
+| 31 | Kementerian Kehutanan \| Direktorat Jenderal Penegakan Hukum Kehutanan \| Balai Pengendalian Kebakaran Hutan Wilayah Kalimantan \| Subbagian Tata Usaha | UMUM | **1** | Rp 2.785.700 – Rp 8.000.000 |
+| 32 | Kementerian Kehutanan \| Direktorat Jenderal Penegakan Hukum Kehutanan \| Balai Pengendalian Kebakaran Hutan Wilayah Sumatera \| Subbagian Tata Usaha | UMUM | **1** | Rp 2.785.700 – Rp 8.000.000 |
+| 33 | Kementerian Kehutanan \| Direktorat Jenderal Pengelolaan Daerah Aliran Sungai dan Rehabilitasi Hutan \| Balai Pengelolaan Daerah Aliran Sungai Cimanuk Citanduy \| Subbagian Tata Usaha | UMUM | **1** | Rp 2.785.700 – Rp 8.000.000 |
+| 34 | Kementerian Kehutanan \| Direktorat Jenderal Pengelolaan Daerah Aliran Sungai dan Rehabilitasi Hutan \| Balai Pengelolaan Daerah Aliran Sungai Citarum Ciliwung \| Subbagian Tata Usaha | UMUM | **1** | Rp 2.785.700 – Rp 8.000.000 |
+| 35 | Kementerian Kehutanan \| Direktorat Jenderal Pengelolaan Daerah Aliran Sungai dan Rehabilitasi Hutan \| Balai Pengelolaan Daerah Aliran Sungai Dodokan Moyosari \| Subbagian Tata Usaha | UMUM | **1** | Rp 2.785.700 – Rp 8.000.000 |
+| 36 | Kementerian Kehutanan \| Direktorat Jenderal Pengelolaan Daerah Aliran Sungai dan Rehabilitasi Hutan \| Balai Pengelolaan Daerah Aliran Sungai Kapuas \| Subbagian Tata Usaha | UMUM | **1** | Rp 2.785.700 – Rp 8.000.000 |
+| 37 | Kementerian Kehutanan \| Direktorat Jenderal Pengelolaan Daerah Aliran Sungai dan Rehabilitasi Hutan \| Balai Pengelolaan Daerah Aliran Sungai Karama \| Subbagian Tata Usaha | UMUM | **1** | Rp 2.785.700 – Rp 8.000.000 |
+| 38 | Kementerian Kehutanan \| Direktorat Jenderal Pengelolaan Daerah Aliran Sungai dan Rehabilitasi Hutan \| Balai Pengelolaan Daerah Aliran Sungai Konaweha \| Subbagian Tata Usaha | UMUM | **1** | Rp 2.785.700 – Rp 8.000.000 |
+| 39 | Kementerian Kehutanan \| Direktorat Jenderal Pengelolaan Daerah Aliran Sungai dan Rehabilitasi Hutan \| Balai Pengelolaan Daerah Aliran Sungai Mahakam Berau \| Subbagian Tata Usaha | UMUM | **1** | Rp 2.785.700 – Rp 8.000.000 |
+| 40 | Kementerian Kehutanan \| Direktorat Jenderal Pengelolaan Daerah Aliran Sungai dan Rehabilitasi Hutan \| Balai Pengelolaan Daerah Aliran Sungai Memberamo \| Subbagian Tata Usaha | UMUM | **1** | Rp 2.785.700 – Rp 8.000.000 |
+| 41 | Kementerian Kehutanan \| Direktorat Jenderal Pengelolaan Daerah Aliran Sungai dan Rehabilitasi Hutan \| Balai Pengelolaan Daerah Aliran Sungai Musi \| Subbagian Tata Usaha | UMUM | **1** | Rp 2.785.700 – Rp 8.000.000 |
+| 42 | Kementerian Kehutanan \| Direktorat Jenderal Pengelolaan Daerah Aliran Sungai dan Rehabilitasi Hutan \| Balai Pengelolaan Daerah Aliran Sungai Palu Poso \| Subbagian Tata Usaha | UMUM | **1** | Rp 2.785.700 – Rp 8.000.000 |
+| 43 | Kementerian Kehutanan \| Direktorat Jenderal Pengelolaan Daerah Aliran Sungai dan Rehabilitasi Hutan \| Balai Pengelolaan Daerah Aliran Sungai Pemali Jratun \| Subbagian Tata Usaha | UMUM | **1** | Rp 2.785.700 – Rp 8.000.000 |
+| 44 | Kementerian Kehutanan \| Direktorat Jenderal Pengelolaan Daerah Aliran Sungai dan Rehabilitasi Hutan \| Balai Pengelolaan Daerah Aliran Sungai Serayu Opak Progo \| Subbagian Tata Usaha | UMUM | **1** | Rp 2.785.700 – Rp 8.000.000 |
+| 45 | Kementerian Kehutanan \| Direktorat Jenderal Pengelolaan Daerah Aliran Sungai dan Rehabilitasi Hutan \| Balai Pengelolaan Daerah Aliran Sungai Tondano \| Subbagian Tata Usaha | UMUM | **1** | Rp 2.785.700 – Rp 8.000.000 |
+| 46 | Kementerian Kehutanan \| Direktorat Jenderal Pengelolaan Daerah Aliran Sungai dan Rehabilitasi Hutan \| Balai Pengelolaan Daerah Aliran Sungai Unda Anyar \| Subbagian Tata Usaha | UMUM | **1** | Rp 2.785.700 – Rp 8.000.000 |
+| 47 | Kementerian Kehutanan \| Direktorat Jenderal Pengelolaan Daerah Aliran Sungai dan Rehabilitasi Hutan \| Balai Pengelolaan Daerah Aliran Sungai Waehapu Batu Merah \| Subbagian Tata Usaha | UMUM | **1** | Rp 2.785.700 – Rp 8.000.000 |
+| 48 | Kementerian Kehutanan \| Direktorat Jenderal Pengelolaan Daerah Aliran Sungai dan Rehabilitasi Hutan \| Balai Perbenihan Tanaman Hutan Wilayah III \| Subbagian Tata Usaha | UMUM | **1** | Rp 2.785.700 – Rp 8.000.000 |
+| 49 | Kementerian Kehutanan \| Direktorat Jenderal Pengelolaan Daerah Aliran Sungai dan Rehabilitasi Hutan \| Direktorat Penghijauan dan Perbenihan Tanaman Hutan \| Subbagian Tata Usaha | UMUM | **1** | Rp 2.785.700 – Rp 8.000.000 |
+| 50 | Kementerian Kehutanan \| Direktorat Jenderal Pengelolaan Daerah Aliran Sungai dan Rehabilitasi Hutan \| Direktorat Rehabilitasi Hutan \| Subbagian Tata Usaha | UMUM | **1** | Rp 2.785.700 – Rp 8.000.000 |
+| 51 | Kementerian Kehutanan \| Direktorat Jenderal Pengelolaan Daerah Aliran Sungai dan Rehabilitasi Hutan \| Direktorat Teknik Konservasi Tanah dan Reklamasi Hutan \| Subbagian Tata Usaha | UMUM | **1** | Rp 2.785.700 – Rp 8.000.000 |
+| 52 | Kementerian Kehutanan \| Direktorat Jenderal Pengelolaan Hutan Lestari \| Balai Pengelolaan Hutan Lestari Wilayah II \| Subbagian Tata Usaha | UMUM | **1** | Rp 2.785.700 – Rp 8.000.000 |
+| 53 | Kementerian Kehutanan \| Direktorat Jenderal Pengelolaan Hutan Lestari \| Balai Pengelolaan Hutan Lestari Wilayah III \| Subbagian Tata Usaha | UMUM | **1** | Rp 2.785.700 – Rp 8.000.000 |
+| 54 | Kementerian Kehutanan \| Direktorat Jenderal Pengelolaan Hutan Lestari \| Balai Pengelolaan Hutan Lestari Wilayah IX \| Subbagian Tata Usaha | UMUM | **1** | Rp 2.785.700 – Rp 8.000.000 |
+| 55 | Kementerian Kehutanan \| Direktorat Jenderal Pengelolaan Hutan Lestari \| Balai Pengelolaan Hutan Lestari Wilayah VII \| Subbagian Tata Usaha | UMUM | **1** | Rp 2.785.700 – Rp 8.000.000 |
+| 56 | Kementerian Kehutanan \| Direktorat Jenderal Pengelolaan Hutan Lestari \| Balai Pengelolaan Hutan Lestari Wilayah VIII \| Subbagian Tata Usaha | UMUM | **1** | Rp 2.785.700 – Rp 8.000.000 |
+| 57 | Kementerian Kehutanan \| Direktorat Jenderal Pengelolaan Hutan Lestari \| Balai Pengelolaan Hutan Lestari Wilayah X \| Subbagian Tata Usaha | UMUM | **1** | Rp 2.785.700 – Rp 8.000.000 |
+| 58 | Kementerian Kehutanan \| Direktorat Jenderal Pengelolaan Hutan Lestari \| Balai Pengelolaan Hutan Lestari Wilayah XIII \| Subbagian Tata Usaha | UMUM | **1** | Rp 2.785.700 – Rp 8.000.000 |
+| 59 | Kementerian Kehutanan \| Direktorat Jenderal Pengelolaan Hutan Lestari \| Balai Pengelolaan Hutan Lestari Wilayah XVII \| Subbagian Tata Usaha | UMUM | **1** | Rp 2.785.700 – Rp 8.000.000 |
+| 60 | Kementerian Kehutanan \| Direktorat Jenderal Pengelolaan Hutan Lestari \| Balai Pengelolaan Hutan Lestari Wilayah XVIII \| Subbagian Tata Usaha | UMUM | **1** | Rp 2.785.700 – Rp 8.000.000 |
+| 61 | Kementerian Kehutanan \| Direktorat Jenderal Pengelolaan Hutan Lestari \| Direktorat Bina Pengolahan dan Pemasaran Hasil Hutan \| Subbagian Tata Usaha | UMUM | **1** | Rp 2.785.700 – Rp 8.000.000 |
+| 62 | Kementerian Kehutanan \| Direktorat Jenderal Pengelolaan Hutan Lestari \| Direktorat Bina Rencana Pemanfaatan Hutan \| Subbagian Tata Usaha | UMUM | **1** | Rp 2.785.700 – Rp 8.000.000 |
+| 63 | Kementerian Kehutanan \| Direktorat Jenderal Pengelolaan Hutan Lestari \| Direktorat Iuran dan Penatausahaan Hasil Hutan \| Subbagian Tata Usaha | UMUM | **1** | Rp 2.785.700 – Rp 8.000.000 |
+| 64 | Kementerian Kehutanan \| Direktorat Jenderal Pengelolaan Hutan Lestari \| Direktorat Pengendalian Usaha Pemanfaatan Hutan \| Subbagian Tata Usaha | UMUM | **1** | Rp 2.785.700 – Rp 8.000.000 |
+| 65 | Kementerian Kehutanan \| Direktorat Jenderal Perhutanan Sosial \| Balai Perhutanan Sosial Bogor \| Subbagian Tata Usaha | UMUM | **1** | Rp 2.785.700 – Rp 8.000.000 |
+| 66 | Kementerian Kehutanan \| Direktorat Jenderal Perhutanan Sosial \| Balai Perhutanan Sosial Denpasar \| Subbagian Tata Usaha | UMUM | **1** | Rp 2.785.700 – Rp 8.000.000 |
+| 67 | Kementerian Kehutanan \| Direktorat Jenderal Perhutanan Sosial \| Balai Perhutanan Sosial Yogyakarta \| Subbagian Tata Usaha | UMUM | **1** | Rp 2.785.700 – Rp 8.000.000 |
+| 68 | Kementerian Kehutanan \| Direktorat Jenderal Perhutanan Sosial \| Direktorat Pengembangan Usaha Perhutanan Sosial \| Subbagian Tata Usaha | UMUM | **1** | Rp 2.785.700 – Rp 8.000.000 |
+| 69 | Kementerian Kehutanan \| Direktorat Jenderal Perhutanan Sosial \| Direktorat Pengendalian Perhutanan Sosial \| Subbagian Tata Usaha | UMUM | **1** | Rp 2.785.700 – Rp 8.000.000 |
+| 70 | Kementerian Kehutanan \| Direktorat Jenderal Perhutanan Sosial \| Direktorat Penyiapan Kawasan Perhutanan Sosial \| Subbagian Tata Usaha | UMUM | **1** | Rp 2.785.700 – Rp 8.000.000 |
+| 71 | Kementerian Kehutanan \| Direktorat Jenderal Planologi Kehutanan \| Balai Pemantapan Kawasan Hutan Wilayah X \| Subbagian Tata Usaha | UMUM | **1** | Rp 2.785.700 – Rp 8.000.000 |
+| 72 | Kementerian Kehutanan \| Direktorat Jenderal Planologi Kehutanan \| Balai Pemantapan Kawasan Hutan Wilayah XVII \| Subbagian Tata Usaha | UMUM | **1** | Rp 2.785.700 – Rp 8.000.000 |
+| 73 | Kementerian Kehutanan \| Direktorat Jenderal Planologi Kehutanan \| Balai Pemantapan Kawasan Hutan Wilayah XXI \| Subbagian Tata Usaha | UMUM | **1** | Rp 2.785.700 – Rp 8.000.000 |
+| 74 | Kementerian Kehutanan \| Direktorat Jenderal Planologi Kehutanan \| Sekretariat Direktorat Jenderal Planologi Kehutanan \| Subbagian Tata Usaha | UMUM | **1** | Rp 2.785.700 – Rp 8.000.000 |
+| 75 | Kementerian Kehutanan \| Pusat Pengembangan Mitigasi dan Adaptasi Bencana Hidrometeorologi Kehutanan \| Subbagian Tata Usaha | UMUM | **1** | Rp 2.785.700 – Rp 8.000.000 |
+| 76 | Kementerian Kehutanan \| Sekretariat Jenderal \| Biro Hubungan Masyarakat dan Kerja Sama Luar Negeri \| Subbagian Tata Usaha | UMUM | **1** | Rp 2.785.700 – Rp 8.000.000 |
+| 77 | Kementerian Kehutanan \| Sekretariat Jenderal \| Biro Hukum \| Subbagian Tata Usaha | UMUM | **1** | Rp 2.785.700 – Rp 8.000.000 |
+| 78 | Kementerian Kehutanan \| Sekretariat Jenderal \| Biro Perencanaan \| Bagian Pengelolaan Kinerja | UMUM | **1** | Rp 2.785.700 – Rp 8.000.000 |
+| 79 | Kementerian Kehutanan \| Sekretariat Jenderal \| Biro Sumber Daya Manusia dan Organisasi \| Subbagian Tata Usaha | UMUM | **1** | Rp 2.785.700 – Rp 8.000.000 |
+| 80 | Kementerian Kehutanan \| Sekretariat Jenderal \| Biro Umum \| Bagian Pengelolaan Barang Milik Negara | UMUM | **1** | Rp 2.785.700 – Rp 8.000.000 |
+| 81 | Kementerian Kehutanan \| Sekretariat Jenderal \| Biro Umum \| Subbagian Tata Usaha | UMUM | **1** | Rp 2.785.700 – Rp 8.000.000 |
+| 82 | Kementerian Kehutanan \| Badan Penyuluhan dan Pengembangan Sumber Daya Manusia \| Sekretariat Badan Penyuluhan dan Pengembangan Sumber Daya Manusia \| Subbagian Tata Usaha | PENYANDANG DISABILITAS | **1** | Rp 2.785.700 – Rp 8.000.000 |
+| 83 | Kementerian Kehutanan \| Sekretariat Jenderal \| Biro Hukum \| Subbagian Tata Usaha | PENYANDANG DISABILITAS | **1** | Rp 2.785.700 – Rp 8.000.000 |
+| 84 | Kementerian Kehutanan \| Direktorat Jenderal Pengelolaan Daerah Aliran Sungai dan Rehabilitasi Hutan \| Balai Pengelolaan Daerah Aliran Sungai Bone Limboto \| Subbagian Tata Usaha | PUTRA/PUTRI PAPUA | **1** | Rp 2.785.700 – Rp 8.000.000 |
+| 85 | Kementerian Kehutanan \| Direktorat Jenderal Pengelolaan Daerah Aliran Sungai dan Rehabilitasi Hutan \| Balai Pengelolaan Daerah Aliran Sungai Karama \| Subbagian Tata Usaha | PUTRA/PUTRI PAPUA | **1** | Rp 2.785.700 – Rp 8.000.000 |
+| 86 | Kementerian Kehutanan \| Direktorat Jenderal Pengelolaan Daerah Aliran Sungai dan Rehabilitasi Hutan \| Balai Pengelolaan Daerah Aliran Sungai Konaweha \| Subbagian Tata Usaha | PUTRA/PUTRI PAPUA | **1** | Rp 2.785.700 – Rp 8.000.000 |
+
+#### 2.2.2. Kepolisian Negara — Pranata Komputer Ahli Pertama (52 Kuota)
+
+- **Rentang Penghasilan (SSCASN):** Rp 5.500.000 s.d. Rp 7.500.000
+- **Batas Usia:** 18 – 35 tahun
+- **Uraian Tugas (*Jobdesc*):** Menganalisis kebutuhan teknologi informasi satuan kerja Polri, merancang atau mengembangkan aplikasi, basis data, integrasi data, maupun layanan TI pendukung operasional dan administrasi. Menguji kelayakan sistem, mendokumentasikan perubahan, serta menjaga keandalan layanan TI sesuai standar keamanan informasi Polri.
+- **Seluruh Prodi Pesaing (16 prodi):** `D-IV KOMPUTER`, `D-IV REKAYASA PERANGKAT LUNAK`, `D-IV SISTEM INFORMASI`, `D-IV TEKNIK INFORMATIKA`, `D-IV TEKNIK KOMPUTER`, `D-IV TEKNIK KOMPUTER DAN JARINGAN`, `D-IV TEKNOLOGI REKAYASA PERANGKAT LUNAK`, `S-1 JARINGAN`, `S-1 KOMPUTER`, `S-1 REKAYASA PERANGKAT LUNAK`, `S-1 SISTEM INFORMASI`, `S-1 TEKNIK INFORMATIKA`, `S-1 TEKNIK KOMPUTER`, `S-1 TEKNIK KOMPUTER DAN JARINGAN`, `S-1 TEKNOLOGI KOMPUTER`, `S-1 TEKNOLOGI REKAYASA PERANGKAT LUNAK`
+- **Catatan Resmi SSCASN Polri:** Wajib melampirkan **SKCK** (Surat Keterangan Catatan Kepolisian) yang menyatakan berkelakuan baik; Tanpa syarat TOEFL di SSCASN (tetap pantau PDF pengumuman resmi Polri jika ada ketentuan kesehatan/postur tambahan).
+- **Persyaratan Unggah Dokumen (SSCASN):**
+  1. SURAT KETERANGAN CATATAN KEPOLISIAN (SKCK) YANG MENYATAKAN PELAMAR BERKELAKUAN BAIK
+  1. Transkrip nilai asli (bukan hasil legalisir) yang memuat informasi Indeks Prestasi Kumulatif (IPK) atau nilai bagi lulusan SMA/sederajat. Bagi pelamar lulusan perguruan tinggi dalam negeri, wajib melampirkan sertifikat atau tangkapan layar (screen capture) akreditasi perguruan tinggi dan/atau program studi pada saat kelulusan dari PDDikti/BAN-PT/LAM. Bagi pelamar lulusan perguruan tinggi luar negeri, wajib melampirkan surat penyetaraan ijazah dan konversi nilai IPK yang diterbitkan oleh kementerian yang membidangi pendidikan tinggi. Seluruh dokumen digabung dalam 1 (satu) dokumen (Scan berwarna).
+  1. Scan berwarna Surat Lamaran dan Pernyataan yang dihasilkan dan diunduh dari laman SSCASN ditandatangani oleh pelamar menggunakan tanda tangan basah atau tanda tangan elektronik, serta dibubuhi meterai tempel atau meterai elektronik (e-meterai) Rp. 10.000,-;
+  1. Bukti predikat lulusan terbaik (cum laude); dan Bukti akreditasi perguruan tinggi dan program studi masing-masing A/Unggul pada saat tanggal kelulusan dari PDDikti/BAN-PT/LAM. Seluruh dokumen digabung dalam 1 (satu) file pdf.
+
+**Daftar Lengkap Unit / Lokasi Penempatan (50 baris):**
+
+| No | Unit Kerja / Lokasi Penempatan | Jenis Formasi | Kuota | Rentang Gaji |
+|---:|---|---|---:|---|
+| 1 | KEPOLISIAN NEGARA REPUBLIK INDONESIA \| POLDA NTT \| BID TIK POLDA NTT | UMUM | **2** | Rp 5.500.000 – Rp 7.500.000 |
+| 2 | KEPOLISIAN NEGARA REPUBLIK INDONESIA \| POLDA PAPUA TENGAH \| BIDTIK POLDA PAPUA TENGAH | UMUM | **2** | Rp 5.500.000 – Rp 7.500.000 |
+| 3 | KEPOLISIAN NEGARA REPUBLIK INDONESIA \| BARESKRIM POLRI \| PUSLABFOR BARESKRIM POLRI \| BIDFISKOMFOR PUSLABFOR BARESKRIM POLRI | UMUM | **1** | Rp 5.500.000 – Rp 7.500.000 |
+| 4 | KEPOLISIAN NEGARA REPUBLIK INDONESIA \| KORBRIMOB POLRI \| RORENMINOPS KORBRIMOB POLRI \| BAGREN RORENMINOPS KORBRIMOB POLRI | UMUM | **1** | Rp 5.500.000 – Rp 7.500.000 |
+| 5 | KEPOLISIAN NEGARA REPUBLIK INDONESIA \| KORTASTIPIDKOR POLRI \| BAGOPS KORTASTIPIDKOR POLRI | UMUM | **1** | Rp 5.500.000 – Rp 7.500.000 |
+| 6 | KEPOLISIAN NEGARA REPUBLIK INDONESIA \| KORTASTIPIDKOR POLRI \| BAGWASBANTEK KORTASTIPIDKOR POLRI | UMUM | **1** | Rp 5.500.000 – Rp 7.500.000 |
+| 7 | KEPOLISIAN NEGARA REPUBLIK INDONESIA \| KORTASTIPIDKOR POLRI \| DITP2A KORTASTIPIDKOR POLRI | UMUM | **1** | Rp 5.500.000 – Rp 7.500.000 |
+| 8 | KEPOLISIAN NEGARA REPUBLIK INDONESIA \| POLDA ACEH \| BIDTIK POLDA ACEH | UMUM | **1** | Rp 5.500.000 – Rp 7.500.000 |
+| 9 | KEPOLISIAN NEGARA REPUBLIK INDONESIA \| POLDA BALI \| BID TIK POLDA BALI | UMUM | **1** | Rp 5.500.000 – Rp 7.500.000 |
+| 10 | KEPOLISIAN NEGARA REPUBLIK INDONESIA \| POLDA BENGKULU \| BIDHUMAS POLDA BENGKULU \| SUBBIDMULMED BIDHUMAS POLDA BENGKULU | UMUM | **1** | Rp 5.500.000 – Rp 7.500.000 |
+| 11 | KEPOLISIAN NEGARA REPUBLIK INDONESIA \| POLDA BENGKULU \| BIDTIK POLDA BENGKULU \| SUBBIDTEKKOM BIDTIK POLDA BENGKULU | UMUM | **1** | Rp 5.500.000 – Rp 7.500.000 |
+| 12 | KEPOLISIAN NEGARA REPUBLIK INDONESIA \| POLDA GORONTALO \| BIDTIK POLDA GORONTALO | UMUM | **1** | Rp 5.500.000 – Rp 7.500.000 |
+| 13 | KEPOLISIAN NEGARA REPUBLIK INDONESIA \| POLDA GORONTALO \| ROSDM POLDA GORONTALO | UMUM | **1** | Rp 5.500.000 – Rp 7.500.000 |
+| 14 | KEPOLISIAN NEGARA REPUBLIK INDONESIA \| POLDA JAMBI \| BIDHUMAS POLDA JAMBI \| SUBBIDMULMED BIDHUMAS POLDA JAMBI | UMUM | **1** | Rp 5.500.000 – Rp 7.500.000 |
+| 15 | KEPOLISIAN NEGARA REPUBLIK INDONESIA \| POLDA JAMBI \| BIDTIK POLDA JAMBI \| SUBBIDTEKKOM BIDTIK POLDA JAMBI | UMUM | **1** | Rp 5.500.000 – Rp 7.500.000 |
+| 16 | KEPOLISIAN NEGARA REPUBLIK INDONESIA \| POLDA KALBAR \| BIDKEU POLDA KALBAR | UMUM | **1** | Rp 5.500.000 – Rp 7.500.000 |
+| 17 | KEPOLISIAN NEGARA REPUBLIK INDONESIA \| POLDA KALBAR \| BIDTIK POLDA KALBAR | UMUM | **1** | Rp 5.500.000 – Rp 7.500.000 |
+| 18 | KEPOLISIAN NEGARA REPUBLIK INDONESIA \| POLDA KALSEL \| DITRESKRIMUM POLDA KALSEL | UMUM | **1** | Rp 5.500.000 – Rp 7.500.000 |
+| 19 | KEPOLISIAN NEGARA REPUBLIK INDONESIA \| POLDA KALSEL \| ROSDM POLDA KALSEL | UMUM | **1** | Rp 5.500.000 – Rp 7.500.000 |
+| 20 | KEPOLISIAN NEGARA REPUBLIK INDONESIA \| POLDA KALTENG \| BID TIK POLDA KALTENG | UMUM | **1** | Rp 5.500.000 – Rp 7.500.000 |
+| 21 | KEPOLISIAN NEGARA REPUBLIK INDONESIA \| POLDA KALTENG \| ROLOG POLDA KALTENG | UMUM | **1** | Rp 5.500.000 – Rp 7.500.000 |
+| 22 | KEPOLISIAN NEGARA REPUBLIK INDONESIA \| POLDA KALTENG \| ROOPS POLDA KALTENG | UMUM | **1** | Rp 5.500.000 – Rp 7.500.000 |
+| 23 | KEPOLISIAN NEGARA REPUBLIK INDONESIA \| POLDA KALTENG \| ROSDM POLDA KALTENG | UMUM | **1** | Rp 5.500.000 – Rp 7.500.000 |
+| 24 | KEPOLISIAN NEGARA REPUBLIK INDONESIA \| POLDA KEP. BABEL \| BIDHUMAS POLDA KEP. BABEL \| SUBBIDMULMED BIDHUMAS POLDA KEP. BABEL | UMUM | **1** | Rp 5.500.000 – Rp 7.500.000 |
+| 25 | KEPOLISIAN NEGARA REPUBLIK INDONESIA \| POLDA KEP. BABEL \| BIDTIK POLDA KEP. BABEL \| SUBBIDTEKKOM BIDTIK POLDA KEP. BABEL | UMUM | **1** | Rp 5.500.000 – Rp 7.500.000 |
+| 26 | KEPOLISIAN NEGARA REPUBLIK INDONESIA \| POLDA KEPRI \| BID TIK POLDA KEPRI \| SUBBIDTEKKOM BID TIK POLDA KEPRI | UMUM | **1** | Rp 5.500.000 – Rp 7.500.000 |
+| 27 | KEPOLISIAN NEGARA REPUBLIK INDONESIA \| POLDA KEPRI \| BIDHUMAS POLDA KEPRI \| SUBBIDMULMED BIDHUMAS POLDA KEPRI | UMUM | **1** | Rp 5.500.000 – Rp 7.500.000 |
+| 28 | KEPOLISIAN NEGARA REPUBLIK INDONESIA \| POLDA LAMPUNG \| BIDHUMAS POLDA LAMPUNG \| SUBBAGRENMIN BIDHUMAS POLDA LAMPUNG | UMUM | **1** | Rp 5.500.000 – Rp 7.500.000 |
+| 29 | KEPOLISIAN NEGARA REPUBLIK INDONESIA \| POLDA LAMPUNG \| BIDTIK POLDA LAMPUNG | UMUM | **1** | Rp 5.500.000 – Rp 7.500.000 |
+| 30 | KEPOLISIAN NEGARA REPUBLIK INDONESIA \| POLDA MALUKU \| BID TIK POLDA MALUKU | UMUM | **1** | Rp 5.500.000 – Rp 7.500.000 |
+| 31 | KEPOLISIAN NEGARA REPUBLIK INDONESIA \| POLDA MALUT \| BIDTIK POLDA MALUT | UMUM | **1** | Rp 5.500.000 – Rp 7.500.000 |
+| 32 | KEPOLISIAN NEGARA REPUBLIK INDONESIA \| POLDA MALUT \| ROOPS POLDA MALUT | UMUM | **1** | Rp 5.500.000 – Rp 7.500.000 |
+| 33 | KEPOLISIAN NEGARA REPUBLIK INDONESIA \| POLDA MALUT \| ROSDM POLDA MALUT | UMUM | **1** | Rp 5.500.000 – Rp 7.500.000 |
+| 34 | KEPOLISIAN NEGARA REPUBLIK INDONESIA \| POLDA MALUT \| SPN POLDA MALUT | UMUM | **1** | Rp 5.500.000 – Rp 7.500.000 |
+| 35 | KEPOLISIAN NEGARA REPUBLIK INDONESIA \| POLDA NTB \| BID TIK POLDA NTB | UMUM | **1** | Rp 5.500.000 – Rp 7.500.000 |
+| 36 | KEPOLISIAN NEGARA REPUBLIK INDONESIA \| POLDA NTT \| BIDHUMAS POLDA NTT | UMUM | **1** | Rp 5.500.000 – Rp 7.500.000 |
+| 37 | KEPOLISIAN NEGARA REPUBLIK INDONESIA \| POLDA NTT \| ROSDM POLDA NTT | UMUM | **1** | Rp 5.500.000 – Rp 7.500.000 |
+| 38 | KEPOLISIAN NEGARA REPUBLIK INDONESIA \| POLDA RIAU \| POLRES BENGKALIS POLDA RIAU \| BAG SDM POLRES BENGKALIS POLDA RIAU | UMUM | **1** | Rp 5.500.000 – Rp 7.500.000 |
+| 39 | KEPOLISIAN NEGARA REPUBLIK INDONESIA \| POLDA RIAU \| POLRES KEPULAUAN MERANTI POLDA RIAU \| BAG SDM POLRES KEPULAUAN MERANTI POLDA RIAU | UMUM | **1** | Rp 5.500.000 – Rp 7.500.000 |
+| 40 | KEPOLISIAN NEGARA REPUBLIK INDONESIA \| POLDA RIAU \| POLRES ROKAN HILIR POLDA RIAU \| BAG SDM POLRES ROKAN HILIR POLDA RIAU | UMUM | **1** | Rp 5.500.000 – Rp 7.500.000 |
+| 41 | KEPOLISIAN NEGARA REPUBLIK INDONESIA \| POLDA SULBAR \| BIDTIK POLDA SULBAR | UMUM | **1** | Rp 5.500.000 – Rp 7.500.000 |
+| 42 | KEPOLISIAN NEGARA REPUBLIK INDONESIA \| POLDA SULSEL \| BID TIK POLDA SULSEL | UMUM | **1** | Rp 5.500.000 – Rp 7.500.000 |
+| 43 | KEPOLISIAN NEGARA REPUBLIK INDONESIA \| POLDA SULUT \| BIDHUMAS POLDA SULUT | UMUM | **1** | Rp 5.500.000 – Rp 7.500.000 |
+| 44 | KEPOLISIAN NEGARA REPUBLIK INDONESIA \| POLDA SULUT \| BIDTIK POLDA SULUT | UMUM | **1** | Rp 5.500.000 – Rp 7.500.000 |
+| 45 | KEPOLISIAN NEGARA REPUBLIK INDONESIA \| PUSDOKKES POLRI \| RUMKIT BHAYANGKARA TK I PUSDOKKES POLRI | UMUM | **1** | Rp 5.500.000 – Rp 7.500.000 |
+| 46 | KEPOLISIAN NEGARA REPUBLIK INDONESIA \| PUSJARAH POLRI \| SET PUSJARAH POLRI \| SUBBAGREN SET PUSJARAH POLRI | UMUM | **1** | Rp 5.500.000 – Rp 7.500.000 |
+| 47 | KEPOLISIAN NEGARA REPUBLIK INDONESIA \| SETUM POLRI \| SUBBAGTAKAH SETUM POLRI | UMUM | **1** | Rp 5.500.000 – Rp 7.500.000 |
+| 48 | KEPOLISIAN NEGARA REPUBLIK INDONESIA \| STAMAOPS POLRI \| RORENMIN STAMAOPS POLRI \| BAGREN RORENMIN STAMAOPS POLRI | UMUM | **1** | Rp 5.500.000 – Rp 7.500.000 |
+| 49 | KEPOLISIAN NEGARA REPUBLIK INDONESIA \| STAMAOPS POLRI \| RORENMIN STAMAOPS POLRI \| BAGSUMDA RORENMIN STAMAOPS POLRI | UMUM | **1** | Rp 5.500.000 – Rp 7.500.000 |
+| 50 | KEPOLISIAN NEGARA REPUBLIK INDONESIA \| KORBRIMOB POLRI \| RORENMINOPS KORBRIMOB POLRI \| BAGREN RORENMINOPS KORBRIMOB POLRI | LULUSAN TERBAIK | **1** | Rp 5.500.000 – Rp 7.500.000 |
+
+#### 2.2.3. Kementerian Kehutanan — Pranata Hubungan Masyarakat Ahli Pertama (41 Kuota)
+
+- **Rentang Penghasilan (SSCASN):** Rp 2.785.700 s.d. Rp 8.000.000
+- **Batas Usia:** 18 – 35 tahun
+- **Uraian Tugas (*Jobdesc*):** Melakukan kegiatan pelayanan informasi dan kehumasan, meliputi perencanaan, pelayanan informasi dan kehumasan, hubungan eksternal dan internal, audit komunikasi kehumasan serta pengembangan pelayanan informasi dan kehumasan sesuai peraturan perundangan yang berlaku untuk meningkatkan hubungan yang harmonis antar lembaga yang ada dalam masyarakat dan antara satuan kerja/unit organisasi di lingkungan instansi pemerintah.
+- **Seluruh Prodi Pesaing (101 prodi):** `D-IV ADMINISTRASI PEMERINTAHAN DAERAH`, `D-IV DESAIN GRAFIS`, `D-IV DESAIN KOMUNIKASI VISUAL`, `D-IV DESAIN MEDIA`, `D-IV HUBUNGAN MASYARAKAT`, `D-IV KOMUNIKASI MASSA`, `D-IV MANAJEMEN INFORMASI DAN KOMUNIKASI`, `D-IV MANAJEMEN PRODUKSI BERITA`, `D-IV MANAJEMEN PRODUKSI SIARAN`, `D-IV NAUTIKA`, `D-IV TEKNIK INFORMATIKA`, `D-IV TEKNOLOGI REKAYASA KOMPUTER`, `D-IV TEKNOLOGI REKAYASA KOMPUTER GRAFIS`, `D-IV TEKNOLOGI REKAYASA PERANGKAT LUNAK`, `S-1 ADMINISTRASI BISNIS`, `S-1 ADMINISTRASI PUBLIK`, `S-1 AGROTEKNOLOGI`, `S-1 BAHASA ARAB`, `S-1 BAHASA DAN KEBUDAYAAN ARAB`, `S-1 BAHASA DAN KEBUDAYAAN INDONESIA`, `S-1 BAHASA DAN KEBUDAYAAN INGGRIS`, `S-1 BAHASA INGGRIS`, `S-1 BAHASA PERANCIS`, `S-1 BIMBINGAN DAN KONSELING`, `S-1 BIOLOGI`, `S-1 DESAIN KOMUNIKASI VISUAL`, `S-1 EKONOMI`, `S-1 EKONOMI PEMBANGUNAN`, `S-1 EKONOMI SYARIAH`, `S-1 FILM`, `S-1 FILM DAN TELEVISI`, `S-1 FILSAFAT`, `S-1 GEOGRAFI`, `S-1 HUBUNGAN MASYARAKAT`, `S-1 HUKUM`, `S-1 ILMU KELAUTAN`, `S-1 ILMU KOMPUTER`, `S-1 ILMU KOMUNIKASI`, `S-1 ILMU LINGKUNGAN`, `S-1 ILMU PEMERINTAHAN`, `S-1 ILMU PERTANIAN`, `S-1 ILMU POLITIK`, `S-1 ILMU TANAH`, `S-1 JURNALISTIK`, `S-1 KEHUTANAN`, `S-1 KEPERAWATAN`, `S-1 KESEHATAN MASYARAKAT`, `S-1 KIMIA`, `S-1 KOMUNIKASI DAN PENGEMBANGAN MASYARAKAT`, `S-1 KOMUNIKASI DAN PENYIARAN ISLAM`, `S-1 KOMUNIKASI MASSA`, `S-1 KOMUNIKASI PEMBANGUNAN`, `S-1 KOMUNIKASI PENYIARAN ISLAM`, `S-1 MANAJEMEN`, `S-1 MANAJEMEN HUTAN`, `S-1 MANAJEMEN KOMUNIKASI`, `S-1 MANAJEMEN PENDIDIKAN`, `S-1 MATEMATIKA`, `S-1 PENDIDIKAN AGAMA ISLAM`, `S-1 PENDIDIKAN BAHASA ARAB`, `S-1 PENDIDIKAN BAHASA DAN SASTRA INDONESIA`, `S-1 PENDIDIKAN BAHASA INDONESIA`, `S-1 PENDIDIKAN BAHASA INGGRIS`, `S-1 PENDIDIKAN BAHASA JEPANG`, `S-1 PENDIDIKAN GURU PENDIDIKAN ANAK USIA DINI`, `S-1 PENDIDIKAN GURU SEKOLAH DASAR`, `S-1 PENDIDIKAN INFORMATIKA`, `S-1 PENDIDIKAN JASMANI`, `S-1 PENDIDIKAN JASMANI SD`, `S-1 PENDIDIKAN KEAGAMAAN BUDDHA`, `S-1 PENDIDIKAN KEAGAMAAN HINDU`, `S-1 PENDIDIKAN KEAGAMAAN KATOLIK`, `S-1 PENDIDIKAN KEAGAMAAN KRISTEN`, `S-1 PENDIDIKAN KIMIA`, `S-1 PENDIDIKAN KOMPUTER`, `S-1 PENYULUHAN PERTANIAN`, `S-1 PERIKLANAN`, `S-1 PETERNAKAN`, `S-1 PSIKOLOGI`, `S-1 REKAYASA KIMIA`, `S-1 REKAYASA KOMPUTER`, `S-1 REKAYASA PERANGKAT LUNAK`, `S-1 REKAYASA PERTANIAN`, `S-1 REKAYASA SISTEM KOMPUTER`, `S-1 REKAYASA TELEKOMUNIKASI`, `S-1 SASTRA INDONESIA`, `S-1 SASTRA INGGRIS`, `S-1 SASTRA PERANCIS`, `S-1 SEJARAH`, `S-1 SISTEM DAN TEKNOLOGI INFORMASI`, `S-1 SISTEM INFORMASI`, `S-1 SOSIOLOGI`, `S-1 STATISTIKA`, `S-1 STUDI PERBANDINGAN AGAMA`, `S-1 TEKNIK ELEKTRO`, `S-1 TEKNIK INDUSTRI`, `S-1 TEKNIK LINGKUNGAN`, `S-1 TEKNIK MESIN`, `S-1 TEKNIK SIPIL`, `S-1 TEKNIK TELEKOMUNIKASI`, `S-1 TEKNOLOGI PENDIDIKAN`
+- **Persyaratan Unggah Dokumen (SSCASN):**
+  1. Transkrip nilai asli (bukan hasil legalisir) yang memuat informasi Indeks Prestasi Kumulatif (IPK) atau nilai bagi lulusan SMA/sederajat. Bagi pelamar lulusan perguruan tinggi dalam negeri, wajib melampirkan sertifikat atau tangkapan layar (screen capture) akreditasi perguruan tinggi dan/atau program studi pada saat kelulusan dari PDDikti/BAN-PT/LAM. Bagi pelamar lulusan perguruan tinggi luar negeri, wajib melampirkan surat penyetaraan ijazah dan konversi nilai IPK yang diterbitkan oleh kementerian yang membidangi pendidikan tinggi. Seluruh dokumen digabung dalam 1 (satu) dokumen (Scan berwarna).
+  1. Scan berwarna Surat Lamaran dan Pernyataan yang dihasilkan dan diunduh dari laman SSCASN ditandatangani oleh pelamar menggunakan tanda tangan basah atau tanda tangan elektronik, serta dibubuhi meterai tempel atau meterai elektronik (e-meterai) Rp. 10.000,-;
+  1. Akta Kelahiran atau Surat Keterangan Lahir.
+  1. Surat keterangan dari Kepala Desa/Kepala Suku yang menyatakan bahwa Pelamar asli Papua.
+
+**Daftar Lengkap Unit / Lokasi Penempatan (30 baris):**
+
+| No | Unit Kerja / Lokasi Penempatan | Jenis Formasi | Kuota | Rentang Gaji |
+|---:|---|---|---:|---|
+| 1 | Kementerian Kehutanan \| Sekretariat Jenderal \| Biro Hubungan Masyarakat dan Kerja Sama Luar Negeri \| Bagian Pelayanan dan Penyajian Informasi Publik | UMUM | **4** | Rp 2.785.700 – Rp 8.000.000 |
+| 2 | Kementerian Kehutanan \| Direktorat Jenderal Konservasi Sumber Daya Alam dan Ekosistem \| Balai Taman Nasional Gunung Palung \| Subbagian Tata Usaha | UMUM | **2** | Rp 2.785.700 – Rp 8.000.000 |
+| 3 | Kementerian Kehutanan \| Direktorat Jenderal Konservasi Sumber Daya Alam dan Ekosistem \| Balai Taman Nasional Kelimutu \| Subbagian Tata Usaha | UMUM | **2** | Rp 2.785.700 – Rp 8.000.000 |
+| 4 | Kementerian Kehutanan \| Direktorat Jenderal Konservasi Sumber Daya Alam dan Ekosistem \| Balai Taman Nasional Tesso Nilo \| Subbagian Tata Usaha | UMUM | **2** | Rp 2.785.700 – Rp 8.000.000 |
+| 5 | Kementerian Kehutanan \| Direktorat Jenderal Konservasi Sumber Daya Alam dan Ekosistem \| Sekretariat Direktorat Jenderal Konservasi Sumber Daya Alam dan Ekosistem \| Bagian Program, Evaluasi, Hukum, dan Kerja Sama Teknik | UMUM | **2** | Rp 2.785.700 – Rp 8.000.000 |
+| 6 | Kementerian Kehutanan \| Direktorat Jenderal Pengelolaan Daerah Aliran Sungai dan Rehabilitasi Hutan \| Balai Pengelolaan Daerah Aliran Sungai Bone Limboto \| Subbagian Tata Usaha | UMUM | **2** | Rp 2.785.700 – Rp 8.000.000 |
+| 7 | Kementerian Kehutanan \| Direktorat Jenderal Pengelolaan Daerah Aliran Sungai dan Rehabilitasi Hutan \| Balai Pengelolaan Daerah Aliran Sungai Ketahun \| Subbagian Tata Usaha | UMUM | **2** | Rp 2.785.700 – Rp 8.000.000 |
+| 8 | Kementerian Kehutanan \| Direktorat Jenderal Pengelolaan Daerah Aliran Sungai dan Rehabilitasi Hutan \| Sekretariat Direktorat Jenderal Pengelolaan Daerah Aliran Sungai dan Rehabilitasi Hutan \| Bagian Program, Evaluasi, Hukum, dan Kerja Sama Teknik | UMUM | **2** | Rp 2.785.700 – Rp 8.000.000 |
+| 9 | Kementerian Kehutanan \| Sekretariat Jenderal \| Biro Umum \| Bagian Tata Usaha Pimpinan | UMUM | **2** | Rp 2.785.700 – Rp 8.000.000 |
+| 10 | Kementerian Kehutanan \| Badan Penyuluhan dan Pengembangan Sumber Daya Manusia \| Sekolah Menengah Kejuruan Kehutanan Negeri Samarinda \| Subbagian Tata Usaha | UMUM | **1** | Rp 2.785.700 – Rp 8.000.000 |
+| 11 | Kementerian Kehutanan \| Direktorat Jenderal Konservasi Sumber Daya Alam dan Ekosistem \| Balai Besar Taman Nasional Bromo Tengger Semeru \| Bagian Tata Usaha | UMUM | **1** | Rp 2.785.700 – Rp 8.000.000 |
+| 12 | Kementerian Kehutanan \| Direktorat Jenderal Konservasi Sumber Daya Alam dan Ekosistem \| Balai Besar Taman Nasional Gunung Leuser \| Bagian Tata Usaha | UMUM | **1** | Rp 2.785.700 – Rp 8.000.000 |
+| 13 | Kementerian Kehutanan \| Direktorat Jenderal Konservasi Sumber Daya Alam dan Ekosistem \| Balai Konservasi Sumber Daya Alam Bengkulu \| Subbagian Tata Usaha | UMUM | **1** | Rp 2.785.700 – Rp 8.000.000 |
+| 14 | Kementerian Kehutanan \| Direktorat Jenderal Konservasi Sumber Daya Alam dan Ekosistem \| Balai Konservasi Sumber Daya Alam Yogyakarta \| Subbagian Tata Usaha | UMUM | **1** | Rp 2.785.700 – Rp 8.000.000 |
+| 15 | Kementerian Kehutanan \| Direktorat Jenderal Konservasi Sumber Daya Alam dan Ekosistem \| Balai Taman Nasional Gunung Rinjani \| Subbagian Tata Usaha | UMUM | **1** | Rp 2.785.700 – Rp 8.000.000 |
+| 16 | Kementerian Kehutanan \| Direktorat Jenderal Konservasi Sumber Daya Alam dan Ekosistem \| Balai Taman Nasional Kutai \| Subbagian Tata Usaha | UMUM | **1** | Rp 2.785.700 – Rp 8.000.000 |
+| 17 | Kementerian Kehutanan \| Direktorat Jenderal Konservasi Sumber Daya Alam dan Ekosistem \| Balai Taman Nasional Meru Betiri \| Subbagian Tata Usaha | UMUM | **1** | Rp 2.785.700 – Rp 8.000.000 |
+| 18 | Kementerian Kehutanan \| Direktorat Jenderal Konservasi Sumber Daya Alam dan Ekosistem \| Balai Taman Nasional Wasur \| Subbagian Tata Usaha | UMUM | **1** | Rp 2.785.700 – Rp 8.000.000 |
+| 19 | Kementerian Kehutanan \| Direktorat Jenderal Konservasi Sumber Daya Alam dan Ekosistem \| Sekretariat Direktorat Jenderal Konservasi Sumber Daya Alam dan Ekosistem \| Bagian Keuangan, Sumber Daya Manusia, Organisasi, dan Tata Laksana | UMUM | **1** | Rp 2.785.700 – Rp 8.000.000 |
+| 20 | Kementerian Kehutanan \| Direktorat Jenderal Pengelolaan Daerah Aliran Sungai dan Rehabilitasi Hutan \| Balai Pengelolaan Daerah Aliran Sungai Barito \| Subbagian Tata Usaha | UMUM | **1** | Rp 2.785.700 – Rp 8.000.000 |
+| 21 | Kementerian Kehutanan \| Direktorat Jenderal Pengelolaan Daerah Aliran Sungai dan Rehabilitasi Hutan \| Balai Pengelolaan Daerah Aliran Sungai Krueng Aceh \| Subbagian Tata Usaha | UMUM | **1** | Rp 2.785.700 – Rp 8.000.000 |
+| 22 | Kementerian Kehutanan \| Direktorat Jenderal Pengelolaan Hutan Lestari \| Balai Pengelolaan Hutan Lestari Wilayah XVIII \| Subbagian Tata Usaha | UMUM | **1** | Rp 2.785.700 – Rp 8.000.000 |
+| 23 | Kementerian Kehutanan \| Direktorat Jenderal Pengelolaan Hutan Lestari \| Sekretariat Direktorat Jenderal Pengelolaan Hutan Lestari \| Bagian Program, Evaluasi, Hukum, dan Kerja Sama Teknik | UMUM | **1** | Rp 2.785.700 – Rp 8.000.000 |
+| 24 | Kementerian Kehutanan \| Direktorat Jenderal Perhutanan Sosial \| Sekretariat Direktorat Jenderal Perhutanan Sosial \| Bagian Program, Evaluasi, Hukum, dan Kerja Sama Teknik | UMUM | **1** | Rp 2.785.700 – Rp 8.000.000 |
+| 25 | Kementerian Kehutanan \| Direktorat Jenderal Planologi Kehutanan \| Balai Pemantapan Kawasan Hutan Wilayah V \| Subbagian Tata Usaha | UMUM | **1** | Rp 2.785.700 – Rp 8.000.000 |
+| 26 | Kementerian Kehutanan \| Inspektorat Jenderal \| Sekretariat Inspektorat Jenderal \| Bagian Umum dan Kepatuhan Internal | UMUM | **1** | Rp 2.785.700 – Rp 8.000.000 |
+| 27 | Kementerian Kehutanan \| Pusat Data dan Informasi \| Bidang Pengelolaan Data dan Informasi | UMUM | **1** | Rp 2.785.700 – Rp 8.000.000 |
+| 28 | Kementerian Kehutanan \| Sekretariat Jenderal \| Biro Hukum \| Bagian Advokasi dan Peraturan Perundang-Undangan | UMUM | **1** | Rp 2.785.700 – Rp 8.000.000 |
+| 29 | Kementerian Kehutanan \| Sekretariat Jenderal \| Biro Perencanaan \| Bagian Rencana, Program dan Anggaran | UMUM | **1** | Rp 2.785.700 – Rp 8.000.000 |
+| 30 | Kementerian Kehutanan \| Direktorat Jenderal Konservasi Sumber Daya Alam dan Ekosistem \| Balai Taman Nasional Wasur \| Subbagian Tata Usaha | PUTRA/PUTRI PAPUA | **1** | Rp 2.785.700 – Rp 8.000.000 |
+
+#### 2.2.4. Badan Gizi Nasional — Pranata Komputer Ahli Pertama (26 Kuota)
+
+- **Rentang Penghasilan (SSCASN):** Rp 6.903.680 s.d. Rp 8.734.850
+- **Batas Usia:** 18 – 35 tahun
+- **Uraian Tugas (*Jobdesc*):** Melaksanakan kegiatan teknologi informasi berbasis komputer yang meliputi tata kelola dan tata laksana teknologi informasi, infrastruktur teknologi informasi, serta sistem informasi dan multimedia di lingkungan Badan Gizi Nasional sesuai uraian kegiatan jenjang Ahli Pertama.
+- **Seluruh Prodi Pesaing (9 prodi):** `D-IV INFORMATIKA`, `D-IV TEKNIK KOMPUTER`, `D-IV TEKNOLOGI INFORMASI`, `D-IV TEKNOLOGI REKAYASA PERANGKAT LUNAK`, `S-1 ILMU KOMPUTER`, `S-1 INFORMATIKA`, `S-1 SISTEM INFORMASI`, `S-1 TEKNIK KOMPUTER`, `S-1 TEKNOLOGI INFORMASI`
+- **Catatan Resmi SSCASN BGN:** Wajib melampirkan **Surat Pernyataan Kesediaan Penempatan**; Tanpa syarat TOEFL di SSCASN.
+- **Persyaratan Unggah Dokumen (SSCASN):**
+  1. Surat Pernyataan Kesediaan Penempatan
+  1. Transkrip nilai asli (bukan hasil legalisir) yang memuat informasi Indeks Prestasi Kumulatif (IPK) atau nilai bagi lulusan SMA/sederajat. Bagi pelamar lulusan perguruan tinggi dalam negeri, wajib melampirkan sertifikat atau tangkapan layar (screen capture) akreditasi perguruan tinggi dan/atau program studi pada saat kelulusan dari PDDikti/BAN-PT/LAM. Bagi pelamar lulusan perguruan tinggi luar negeri, wajib melampirkan surat penyetaraan ijazah dan konversi nilai IPK yang diterbitkan oleh kementerian yang membidangi pendidikan tinggi. Seluruh dokumen digabung dalam 1 (satu) dokumen (Scan berwarna).
+  1. Scan berwarna Surat Lamaran dan Pernyataan yang dihasilkan dan diunduh dari laman SSCASN ditandatangani oleh pelamar menggunakan tanda tangan basah atau tanda tangan elektronik, serta dibubuhi meterai tempel atau meterai elektronik (e-meterai) Rp. 10.000,-;
+
+**Daftar Lengkap Unit / Lokasi Penempatan (3 baris):**
+
+| No | Unit Kerja / Lokasi Penempatan | Jenis Formasi | Kuota | Rentang Gaji |
+|---:|---|---|---:|---|
+| 1 | Badan Gizi Nasional \| Pusat Data dan Sistem Informasi | UMUM | **18** | Rp 6.903.680 – Rp 8.734.850 |
+| 2 | Badan Gizi Nasional \| Sekretariat Utama \| Biro Manajemen Kinerja | UMUM | **4** | Rp 6.903.680 – Rp 8.734.850 |
+| 3 | Badan Gizi Nasional \| Sekretariat Utama \| Biro Sumber Daya Manusia dan Organisasi | UMUM | **4** | Rp 6.903.680 – Rp 8.734.850 |
+
+#### 2.2.5. Kementerian Kehutanan — Pranata Komputer Ahli Pertama (15 Kuota)
+
+- **Rentang Penghasilan (SSCASN):** Rp 2.785.700 s.d. Rp 8.000.000
+- **Batas Usia:** 18 – 35 tahun
+- **Uraian Tugas (*Jobdesc*):** Melaksanakan kegiatan teknologi informasi berbasis komputer yang meliputi tata kelola dan tata laksana teknologi informasi, infrastruktur teknologi informasi, serta sistem informasi dan multimedia sesuai dengan peraturan perundangan yang berlaku untuk mewujudkan ketersediaan data yang handal dan dapat dipercaya serta terinformasikan secara efektif dan efisien melalui teknologi terkini.
+- **Seluruh Prodi Pesaing (28 prodi):** `D-IV KEAMANAN SISTEM INFORMASI`, `D-IV KEAMANAN SISTEM INFORMASI KEIMIGRASIAN`, `D-IV KECERDASAN BUATAN DAN ROBOTIK`, `D-IV PENGINDERAAN JAUH DAN SISTEM INFORMASI GEOGRAFIS`, `D-IV REKAYASA KEAMANAN SIBER`, `D-IV SISTEM INFORMASI INDUSTRI OTOMOTIF`, `D-IV SISTEM INFORMASI KOTA CERDAS`, `D-IV SISTEM SIBER-FISIK`, `D-IV TEKNIK INFORMATIKA`, `D-IV TEKNOLOGI PERMAINAN`, `D-IV TEKNOLOGI REKAYASA KOMPUTER GRAFIS`, `D-IV TEKNOLOGI REKAYASA MULTIMEDIA`, `D-IV TEKNOLOGI REKAYASA MULTIMEDIA GRAFIS`, `D-IV TEKNOLOGI REKAYASA PERANGKAT LUNAK`, `S-1 ILMU INFORMATIKA`, `S-1 ILMU KOMPUTASI`, `S-1 ILMU KOMPUTER`, `S-1 REKAYASA ELEKTRO`, `S-1 REKAYASA KOMPUTER`, `S-1 REKAYASA PERANGKAT LUNAK`, `S-1 REKAYASA SISTEM KOMPUTER`, `S-1 SAINS KOMPUTASI`, `S-1 SISTEM DAN TEKNOLOGI INFORMASI`, `S-1 SISTEM INFORMASI`, `S-1 TEKNIK ELEKTRO`, `S-1 TEKNIK INFORMATIKA`, `S-1 TEKNIK KOMPUTER`, `S-1 TEKNOLOGI INFORMASI`
+- **Persyaratan Unggah Dokumen (SSCASN):**
+  1. Transkrip nilai asli (bukan hasil legalisir) yang memuat informasi Indeks Prestasi Kumulatif (IPK) atau nilai bagi lulusan SMA/sederajat. Bagi pelamar lulusan perguruan tinggi dalam negeri, wajib melampirkan sertifikat atau tangkapan layar (screen capture) akreditasi perguruan tinggi dan/atau program studi pada saat kelulusan dari PDDikti/BAN-PT/LAM. Bagi pelamar lulusan perguruan tinggi luar negeri, wajib melampirkan surat penyetaraan ijazah dan konversi nilai IPK yang diterbitkan oleh kementerian yang membidangi pendidikan tinggi. Seluruh dokumen digabung dalam 1 (satu) dokumen (Scan berwarna).
+  1. Scan berwarna Surat Lamaran dan Pernyataan yang dihasilkan dan diunduh dari laman SSCASN ditandatangani oleh pelamar menggunakan tanda tangan basah atau tanda tangan elektronik, serta dibubuhi meterai tempel atau meterai elektronik (e-meterai) Rp. 10.000,-;
+
+**Daftar Lengkap Unit / Lokasi Penempatan (14 baris):**
+
+| No | Unit Kerja / Lokasi Penempatan | Jenis Formasi | Kuota | Rentang Gaji |
+|---:|---|---|---:|---|
+| 1 | Kementerian Kehutanan \| Pusat Data dan Informasi \| Bidang Pengelolaan Teknologi Informasi dan Komunikasi | UMUM | **2** | Rp 2.785.700 – Rp 8.000.000 |
+| 2 | Kementerian Kehutanan \| Badan Penyuluhan dan Pengembangan Sumber Daya Manusia \| Sekretariat Badan Penyuluhan dan Pengembangan Sumber Daya Manusia \| Subbagian Tata Usaha | UMUM | **1** | Rp 2.785.700 – Rp 8.000.000 |
+| 3 | Kementerian Kehutanan \| Direktorat Jenderal Konservasi Sumber Daya Alam dan Ekosistem \| Sekretariat Direktorat Jenderal Konservasi Sumber Daya Alam dan Ekosistem \| Subbagian Tata Usaha | UMUM | **1** | Rp 2.785.700 – Rp 8.000.000 |
+| 4 | Kementerian Kehutanan \| Direktorat Jenderal Penegakan Hukum Kehutanan \| Sekretariat Direktorat Jenderal Penegakan Hukum Kehutanan \| Subbagian Tata Usaha | UMUM | **1** | Rp 2.785.700 – Rp 8.000.000 |
+| 5 | Kementerian Kehutanan \| Direktorat Jenderal Pengelolaan Daerah Aliran Sungai dan Rehabilitasi Hutan \| Sekretariat Direktorat Jenderal Pengelolaan Daerah Aliran Sungai dan Rehabilitasi Hutan \| Subbagian Tata Usaha | UMUM | **1** | Rp 2.785.700 – Rp 8.000.000 |
+| 6 | Kementerian Kehutanan \| Direktorat Jenderal Pengelolaan Hutan Lestari \| Sekretariat Direktorat Jenderal Pengelolaan Hutan Lestari \| Subbagian Tata Usaha | UMUM | **1** | Rp 2.785.700 – Rp 8.000.000 |
+| 7 | Kementerian Kehutanan \| Direktorat Jenderal Perhutanan Sosial \| Sekretariat Direktorat Jenderal Perhutanan Sosial \| Subbagian Tata Usaha | UMUM | **1** | Rp 2.785.700 – Rp 8.000.000 |
+| 8 | Kementerian Kehutanan \| Direktorat Jenderal Planologi Kehutanan \| Sekretariat Direktorat Jenderal Planologi Kehutanan \| Subbagian Tata Usaha | UMUM | **1** | Rp 2.785.700 – Rp 8.000.000 |
+| 9 | Kementerian Kehutanan \| Inspektorat Jenderal \| Sekretariat Inspektorat Jenderal \| Subbagian Tata Usaha | UMUM | **1** | Rp 2.785.700 – Rp 8.000.000 |
+| 10 | Kementerian Kehutanan \| Sekretariat Jenderal \| Biro Sumber Daya Manusia dan Organisasi \| Bagian Administrasi Sumber Daya Manusia | UMUM | **1** | Rp 2.785.700 – Rp 8.000.000 |
+| 11 | Kementerian Kehutanan \| Direktorat Jenderal Penegakan Hukum Kehutanan \| Sekretariat Direktorat Jenderal Penegakan Hukum Kehutanan \| Subbagian Tata Usaha | PENYANDANG DISABILITAS | **1** | Rp 2.785.700 – Rp 8.000.000 |
+| 12 | Kementerian Kehutanan \| Direktorat Jenderal Pengelolaan Daerah Aliran Sungai dan Rehabilitasi Hutan \| Sekretariat Direktorat Jenderal Pengelolaan Daerah Aliran Sungai dan Rehabilitasi Hutan \| Subbagian Tata Usaha | PENYANDANG DISABILITAS | **1** | Rp 2.785.700 – Rp 8.000.000 |
+| 13 | Kementerian Kehutanan \| Direktorat Jenderal Pengelolaan Hutan Lestari \| Sekretariat Direktorat Jenderal Pengelolaan Hutan Lestari \| Subbagian Tata Usaha | PENYANDANG DISABILITAS | **1** | Rp 2.785.700 – Rp 8.000.000 |
+| 14 | Kementerian Kehutanan \| Inspektorat Jenderal \| Sekretariat Inspektorat Jenderal \| Subbagian Tata Usaha | PENYANDANG DISABILITAS | **1** | Rp 2.785.700 – Rp 8.000.000 |
+
+#### 2.2.6. Kementerian Kelautan dan Perikanan — Perencana Ahli Pertama (2 Kuota)
+
+- **Rentang Penghasilan (SSCASN):** Rp 8.000.000 s.d. Rp 8.500.000
+- **Batas Usia:** 18 – 35 tahun
+- **Uraian Tugas (*Jobdesc*):** Menyiapkan data dan dokumen pendukung lain untuk penyusunan dokumen dan evaluasi pelaksanaan rencana pembangunan tahunan
+- **Seluruh Prodi Pesaing (4 prodi):** `D-IV TEKNOLOGI REKAYASA PERANGKAT LUNAK`, `S-1 ILMU KELAUTAN`, `S-1 PERENCANAAN WILAYAH DAN KOTA`, `S-1 TEKNIK GEODESI DAN GEOMATIKA`
+- **Persyaratan Unggah Dokumen (SSCASN):**
+  1. Transkrip nilai asli (bukan hasil legalisir) yang memuat informasi Indeks Prestasi Kumulatif (IPK) atau nilai bagi lulusan SMA/sederajat. Bagi pelamar lulusan perguruan tinggi dalam negeri, wajib melampirkan sertifikat atau tangkapan layar (screen capture) akreditasi perguruan tinggi dan/atau program studi pada saat kelulusan dari PDDikti/BAN-PT/LAM. Bagi pelamar lulusan perguruan tinggi luar negeri, wajib melampirkan surat penyetaraan ijazah dan konversi nilai IPK yang diterbitkan oleh kementerian yang membidangi pendidikan tinggi. Seluruh dokumen digabung dalam 1 (satu) dokumen (Scan berwarna).
+  1. Scan berwarna Surat Lamaran dan Pernyataan yang dihasilkan dan diunduh dari laman SSCASN ditandatangani oleh pelamar menggunakan tanda tangan basah atau tanda tangan elektronik, serta dibubuhi meterai tempel atau meterai elektronik (e-meterai) Rp. 10.000,-;
+
+**Daftar Lengkap Unit / Lokasi Penempatan (1 baris):**
+
+| No | Unit Kerja / Lokasi Penempatan | Jenis Formasi | Kuota | Rentang Gaji |
+|---:|---|---|---:|---|
+| 1 | Kementerian Kelautan dan Perikanan \| SEKRETARIAT JENDERAL \| BIRO PERENCANAAN | UMUM | **2** | Rp 8.000.000 – Rp 8.500.000 |
+
+---
+
+## 3. Data Pelamar Tahun Lalu (CPNS 2024 BKN) & Perbandingan Rasio Peluang CPNS 2026
+
+> **Catatan Metodologi:** Data pelamar tahun lalu bersumber dari rekapitulasi final resmi **BKN CPNS 2024** (*Nasional: 3.572.414 pelamar submit untuk 246.390 formasi, rata-rata nasional **1 : 14,5***). Karena BKN mempublikasikan rekap final pada level **instansi** (bukan per kode prodi), tabel di bawah memadukan **rasio keketatan historis instansi CPNS 2024** dengan **struktur persaingan riil CPNS 2026** (kuota per jurusan, lonjakan kuota instansi 2024→2026, jumlah prodi pesaing, sebaran unit, dan filter awal) agar peta peluangnya akurat.
+
+### 3.1 Tabel Perbandingan Pelamar 2024 & Rasio Peluang 2026 — Khusus `D-III Teknologi Informasi`
+
+| Peringkat Peluang | Instansi | Formasi Instansi 2024 | Pelamar Submit 2024 (BKN) | Rasio Instansi 2024 | Total Instansi 2026 *(Perubahan)* | Kuota `D-III TI` 2026 *(Umum)* | Jabatan & Prodi Pesaing 2026 | Rentang Gaji 2026 | Filter Masuk & Rekomendasi |
+|---:|---|---:|---:|---:|---|---:|---|---|---|
+| **#1 (Terbaik)** | **Kejaksaan RI** | 9.694 | 80.929 | **1 : 8,3** *(Sangat Longgar)* | 1.660 *(0,17×)* | **520** *(470 Umum)* | Pranata Komputer Terampil (**4 prodi** D-III IT murni, 1 kolam besar) | Rp 7,08 – 7,64 jt | **Wajib TOEFL min. 400 + IPK ≥ 3,00 + Tinggi 160/155 cm & BMI 18,5–28.** Filter awal ini justru memangkas banyak pesaing; peluang lolos secara statistik paling tinggi jika memenuhi syarat. |
+| **#2 (Kuat / Tanpa TOEFL)** | **Kementerian Kehutanan** *(2024: KLHK)* | 3.066 | 37.976 | **1 : 12,4** *(Longgar)* | 70.000 ***(22,8× lipat!)*** | **112** *(101 Umum)* | Pranata SDM Aparatur (49; 15 prodi), Arsiparis (41; 77 prodi), Pranata Komputer (22; **8 prodi**) | Rp 2,49 – 6,50 jt | **Tanpa TOEFL/BMI.** Paling strategis mengincar **Pranata Komputer Terampil (22 kursi, hanya 8 prodi pesaing)** di Balai luar Jawa/Indonesia Timur. Hindari *Arsiparis* jika tidak siap bersaing lintas 77 prodi. |
+| **#3 (Pusat Jakarta / Tanpa TOEFL)** | **Kementerian Koperasi** *(2024: Kemenkop UKM)* | 139 | 9.650 | **1 : 69,4** *(Sangat Ketat di 2024)* | 986 ***(7,1× lipat!)*** | **62** *(58 Umum)* | Arsiparis (48; **6 prodi**), Pranata Komputer (13; **7 prodi**), Pengolah Data (1; 4 prodi) | Rp 4,98 – 6,36 jt | **Tanpa TOEFL/BMI, 100% unit pusat Jakarta.** Karena kuota 2026 naik 7× lipat, rasio akan jauh lebih longgar dari 2024. Pilih **Arsiparis Terampil pada 16 unit berkuota 2 kursi** agar lebih aman. |
+| **#4 (Ketat, Gaji Tertinggi)** | **BPKP** | 831 | 35.278 | **1 : 42,5** *(Ketat)* | 2.007 ***(2,4× lipat)*** | **18** *(18 Umum)* | Pengolah Data & Informasi — Pusdiklatwas (**9 prodi** lintas IT, Komunikasi, Pendidikan) | **Rp 7,70 – 9,20 jt** | **IPK ≥ 3,00, tanpa TOEFL/BMI.** Gaji tertinggi, tetapi kuota kecil (18 kursi) dan bersaing dengan prodi non-IT yang gemuk (*Komunikasi*, *Adm. Pendidikan*). Cocok hanya jika sangat yakin tembus papan atas SKD/SKB. |
+| **#5 (Sangat Sempit)** | **Kementerian Kelautan & Perikanan (KKP)** | 300 | 16.554 | **1 : 55,2** *(Sangat Ketat)* | 2.132 ***(7,1× lipat!)*** | **2** *(2 Umum)* | Pranata SDM Aparatur Terampil (**15 prodi**, 2 unit pusat @1 kursi) | Rp 6,40 – 6,90 jt | **Tanpa TOEFL/BMI.** Gaji bagus, tapi hanya **2 kursi** diperebutkan 15 prodi (termasuk Manajemen, Administrasi, Akuntansi/SDM). Risiko gugur sangat tinggi dibanding 3 pilihan teratas. |
+
+---
+
+### 3.2 Tabel Perbandingan Pelamar 2024 & Rasio Peluang 2026 — Khusus `D-IV Teknologi Rekayasa Perangkat Lunak (TRPL)`
+
+| Peringkat Peluang | Instansi | Formasi Instansi 2024 | Pelamar Submit 2024 (BKN) | Rasio Instansi 2024 | Total Instansi 2026 *(Perubahan)* | Kuota `D-IV TRPL` 2026 *(Umum)* | Jabatan & Prodi Pesaing 2026 | Rentang Gaji 2026 | Filter Masuk & Rekomendasi |
+|---:|---|---:|---:|---:|---|---:|---|---|---|
+| **#1 (Terbaik / Pusat & Gaji Tinggi)** | **Badan Gizi Nasional (BGN)** | *Lembaga baru (N/A)* | *N/A (2024)* | *N/A* | 1.618 *(Baru)* | **26** *(26 Umum)* | Pranata Komputer Ahli Pertama (3 unit pusat: Pusdatin, Biro Mankin, Biro SDMO; **9 prodi** IT) | **Rp 6,90 – 8,73 jt** | **Wajib Surat Pernyataan Kesediaan Penempatan; tanpa TOEFL.** Gaji sangat tinggi, kuota dalam 3 kolam pusat yang relatif besar (tidak terpecah @1 kursi), hanya 9 prodi IT pesaing, dan karena lembaga baru banyak pelamar belum memetakannya. |
+| **#2 (Kuota Terbanyak & Luar Jawa)** | **Kementerian Kehutanan** *(2024: KLHK)* | 3.066 | 37.976 | **1 : 12,4** *(Longgar)* | 70.000 ***(22,8× lipat!)*** | **158** *(148 Umum)* | Arsiparis (102; 354 prodi), Pranata Humas (41; 101 prodi), Pranata Komputer (15; **28 prodi** IT/terkait) | Rp 2,79 – 8,00 jt | **Tanpa TOEFL.** Kuota terbesar untuk `D-IV TRPL`! Peluang sangat bagus pada **Pranata Komputer Ahli Pertama (15 kursi, 28 prodi)** atau penempatan **Balai Taman Nasional/BPHL luar Jawa** yang minim peminat. Hindari Arsiparis di Jawa jika tidak siap bersaing lintas 354 prodi. |
+| **#3 (Banyak Lokasi Daerah)** | **Kepolisian Negara RI (Polri)** | *Tidak buka umum massal 2024* | *N/A (2024)* | *N/A* | 750 *(Baru 2026)* | **52** *(51 Umum + 1 Cumlaude)* | Pranata Komputer Ahli Pertama (49 unit Mabes & Polda/Polres RI; **10–15 prodi** S-1/D-IV IT) | Rp 5,50 – 7,50 jt | **Wajib SKCK; tanpa TOEFL di SSCASN.** Persaingan keras dengan S-1 TI/SI pada unit 1 kursi di Mabes/Jawa/Bali. **Strategi terbaik:** incar **Bidtik Polda NTT (2 kursi)**, **Bidtik Polda Papua Tengah (2 kursi)**, Polda/Polres luar Jawa, atau jalur **Cumlaude Korbrimob (1 kursi)**. |
+| **#4 (Sangat Sempit)** | **Kementerian Kelautan & Perikanan (KKP)** | 300 | 16.554 | **1 : 55,2** *(Sangat Ketat)* | 2.132 ***(7,1× lipat!)*** | **2** *(2 Umum)* | Perencana Ahli Pertama (1 unit: Biro Perencanaan Setjen; **4 prodi**: D-IV TRPL, S-1 Ilmu Kelautan, S-1 PWK, S-1 Geodesi/Geomatika) | **Rp 8,00 – 8,50 jt** | **Tanpa TOEFL.** Gaji tinggi di pusat dan pesaing hanya 4 prodi (*niche*), namun kuota sangat kecil (**2 kursi**) di instansi yang historisnya ketat (1:55,2 di 2024). Risiko gugur tinggi dibanding BGN, Kemenhut, dan Polri. |
+
+> **Rekomendasi Timing:** Masih ada **11 instansi pusat** yang belum merilis rincian formasinya (termasuk **BPS 7.285 formasi**, **Kemdiktisaintek**, **Kemenkeu**, **Kemenkes**, **Kemenag**, **Kemenimipas**), sementara pendaftaran ditutup **21 Desember 2026**. Sebaiknya buat akun SSCASN dulu dan tunggu seluruh instansi tayang sebelum klik *Akhiri Pendaftaran (Submit)*.
+
+### Tautan Resmi & Pengumuman PDF yang Sudah Diverifikasi
+- **Portal Utama & Daftar Formasi SSCASN:** [https://sscasn.bkn.go.id/daftar-formasi](https://sscasn.bkn.go.id/daftar-formasi)
+- **Buat Akun & Login SSCASN 2026:** [https://daftar-sscasn.bkn.go.id/akun](https://daftar-sscasn.bkn.go.id/akun)
+- **Kejaksaan RI (PDF Resmi 2026):** [PENG-1_2026_Pengadaan_CPNS_2026_signed.pdf](https://rekrutmen.kejaksaan.go.id/media/pengumuman/2026/PENG-1_2026_Pengadaan_CPNS_2026_signed.pdf) *(Helpdesk WA: `08111919414`)*
+- **BPKP (Portal & PDF Resmi 2026):** [rekrutmen.bpkp.go.id](https://rekrutmen.bpkp.go.id) | [Pengumuman Utama](https://storage-sdm.bpkp.go.id/rekrutmen/cms-public/assets/42831bd0a1570ec06f14c3985ee3d08314e11fdcf84323737e6a097634f9cd4b.pdf) | [Lampiran I](https://storage-sdm.bpkp.go.id/rekrutmen/cms-public/assets/f2565f03cc8e104f3ba99827bff10cea40adcc1c18b3dacfca94969367ee40e6.pdf)
+- **BPK (PDF Resmi 2026 — tidak ada D-III TI/D-IV TRPL):** [1-S.Peng CPNS BPK TA 2026](https://rekrutmen-asn.bpk.go.id/wp-content/uploads/2026/11/1-S.Peng-Pengumuman-Tentang-Pengadaan-Calon-Pegawai-Negeri-Sipil-Pada-Pelaksana-Badan-Pemeriksa-Keuangan-TA-2026.pdf)
+- **Kementerian Hukum (PDF Resmi 2026 — tidak ada D-III TI/D-IV TRPL):** [casn.kemenkum.go.id](https://casn.kemenkum.go.id/pengumuman/pengumuman-seleksi-pengadaan-cpns-kementerian-hukum-t-a-2026)
+- **Kementerian Luar Negeri (Portal Resmi 2026 — tidak ada D-III TI/D-IV TRPL):** [e-casn.kemlu.go.id](https://e-casn.kemlu.go.id/pengumuman/detail/343243399)
+- **BSSN (PDF Resmi 2026 — khusus SMA/SMK):** [PUM-Seleksi-Pengadaan-CPNS-BSSN-TA-2026_revisi-BKN.pdf](https://www.bssn.go.id/media/uploads/2026/11/PUM-Seleksi-Pengadaan-CPNS-BSSN-TA-2026_revisi-BKN.pdf)
+
+### Checklist Penyederhanaan Berkas CPNS 2026 (BKN)
+- [ ] Akun SSCASN 2026 aktif ([daftar-sscasn.bkn.go.id](https://daftar-sscasn.bkn.go.id/akun))
+- [ ] **Surat Lamaran & Pernyataan** digabung 1 dokumen (diunduh otomatis dari SSCASN, tanda tangan + meterai tempel/e-meterai Rp 10.000)
+- [ ] **Transkrip Nilai Asli** (scan berwarna, bukan legalisir) digabung **sertifikat/screenshot akreditasi PT & Prodi saat kelulusan** (BAN-PT/LAM/PDDikti) dalam 1 PDF
+- [ ] Pasfoto **tidak wajib diunggah** di tahap awal sesuai penyederhanaan BKN 2026 (tetap wajib swafoto saat buat akun)
+- [ ] *(Opsional jika memenuhi syarat)* Cek opsi penggunaan **nilai SKD CPNS 2024** sesuai KepmenPANRB No. 674 Tahun 2026
+- [ ] *(Khusus Kejaksaan RI)* Siapkan **TOEFL/IELTS/TOEIC asli** (D-III min. TOEFL 400) & **Surat Dokter Tinggi/Berat/BMI**
+- [ ] *(Khusus Polri)* Siapkan **SKCK** asli yang masih berlaku
+- [ ] *(Khusus BGN)* Siapkan **Surat Pernyataan Kesediaan Penempatan**
