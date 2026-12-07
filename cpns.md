@@ -1,49 +1,52 @@
 # Update Lengkap Formasi CPNS 2026: `D-III Teknologi Informasi` & `D-IV TRPL`
 
-> **Terakhir diperbarui:** Rabu, **2 Desember 2026 pukul 09.00 WIB**  
-> **Sumber Data:** API Live Resmi *Daftar Formasi* SSCASN BKN (`sscasn.bkn.go.id/daftar-formasi` via endpoint berbasis event `/portal/api/event` & `/portal/api/spf/01a1f6d0-b9de-7098-8ffc-ea929f5ad285` — *Seleksi CASN Nasional 2026*) + Portal & PDF Pengumuman Resmi Instansi *(Kejaksaan RI, BPKP, BPK, Kementerian Hukum, Kemlu, BSSN, Kemenkeu, Kementerian Pertanian, BPS, Kemendikdasmen, Kemenkes, Kemenag, Kemenimipas, BIN, dan Kemendukbangga/BKKBN)*.  
+> **Terakhir diperbarui:** Senin, **7 Desember 2026 pukul 13.00 WIB**  
+> **Sumber Data:** API Live Resmi *Daftar Formasi* SSCASN BKN (`sscasn.bkn.go.id/daftar-formasi` via endpoint berbasis event `/portal/api/event` & `/portal/api/spf/01a1f6d0-b9de-7098-8ffc-ea929f5ad285` — *Seleksi CASN Nasional 2026*) + Portal & PDF Pengumuman Resmi Instansi *(Kejaksaan RI, BPKP, BPK, Kementerian Hukum, Kemlu, BSSN, Kemenkeu, Kementerian Pertanian, BPS, Kemendikdasmen, Kemenkes, Kemenag, Kemenimipas, BIN, Kemendukbangga/BKKBN, dan **Kemdiktisaintek**)*.  
 > **Dasar Hukum:** KepmenPANRB No. 613 Tahun 2026 (Total Nasional: **154.052 formasi**, 100% Instansi Pusat di **24 Kementerian/Lembaga**, 0 formasi Pemda) & Surat Kepala BKN No. 7758/B-KS.04.01/SD/K/2026.
 
 ---
 
-## 0. Status Sinkronisasi Nasional CPNS 2026 (22 / 24 Instansi Pusat 100% Live di SSCASN)
+## 0. Status Sinkronisasi Nasional CPNS 2026 (22 / 24 Live SSCASN + 1 PDF Resmi = 23 / 24 Terverifikasi)
 
-Per **2 Desember 2026 pukul 09.00 WIB**, API live resmi SSCASN BKN telah **pulih penuh** dengan skema endpoint baru berbasis event (`/portal/api/event` → `/portal/api/spf/{event_id}`). Sebanyak **22 dari 24 instansi pusat CPNS 2026** kini **100% tayang live di SSCASN** dengan total **`21.429` baris formasi** dan **`132.498` kuota** (+7 instansi live dibanding snapshot 30 Nov 13:00 WIB):
-- **BARU LIVE & FORMASI BARU — Kementerian Imigrasi dan Pemasyarakatan / Kemenimipas (`SDM/SA.02.01/19/2026`, `206` baris, `10.629` kuota):** Membuka **`+38` kuota `D-III Teknologi Informasi`** (*Pranata Komputer Terampil*, 100% Umum: 37 kursi *UPT Imigrasi dan Pemasyarakatan 1* + 1 kursi *Unit Pusat 1*, gaji Rp 5,24–6,55 jt, **eksklusif 1 prodi tunggal `D-III TEKNOLOGI INFORMASI` tanpa pesaing prodi lain!**) dan terkonfirmasi final **`0` kuota `D-IV TRPL`** *(9 Prakom Ahli Pertama hanya menerima `D-IV/S-1 Teknologi Informasi`)*.
-- **KEMBALI LIVE — Kemendukbangga / BKKBN (`7608/KP.02.02/B4/2026`, `173` baris, `1.049` kuota):** Resmi tayang kembali live di SSCASN dengan rincian identik (`506` `D-III TI` [500 PLKB + 6 Prakom] & `1` `D-IV TRPL` [Prakom Banten]).
-- **RESMI LIVE — Kemendikdasmen (`26289/B/MDM.A/KP.01.01/2026`, `1.229` baris, `3.187` kuota):** Resmi tayang live di SSCASN → **`43` kuota `D-III TI`** (100% Umum, 10 baris — 100% identik dengan PDF resmi 30 Nov) & **`0` kuota `D-IV TRPL`**.
-- **TERKONFIRMASI FINAL `0` / `0` DI LIVE SSCASN (+4 Instansi):** **Badan Intelijen Negara / BIN** (`202` baris, `300` kuota), **Kemenkes** (`9.922` baris, `12.612` kuota), **BPS** (`135` baris, `7.285` kuota), dan **Kemenag** (`2.319` baris, `5.840` kuota) seluruhnya sudah live di SSCASN dan terverifikasi final **`0` `D-III TI`** serta **`0` `D-IV TRPL`**.
-- **Catatan Non-CPNS di API SSCASN (Event Terpisah):** **Kementerian Sosial** kini dipisahkan ke 2 event khusus PPPK (*Seleksi CASN Sekolah Rakyat 2026*: `1.754` baris / `8.180` kuota PPPK Guru & Teknis; dan *Seleksi CASN Guru Agama Sekolah Rakyat 2026*: `258` baris / `331` kuota PPPK Guru — total `2.012` baris / `8.511` kuota non-CPNS), sehingga tidak masuk hitungan 24 instansi CPNS 2026.
+Per **7 Desember 2026 pukul 13.00 WIB**, data API live resmi SSCASN BKN (`/portal/api/spf/01a1f6d0-b9de-7098-8ffc-ea929f5ad285`) tetap menampilkan **22 dari 24 instansi pusat CPNS 2026** (`21.429` baris formasi, `132.498` kuota — identik dengan snapshot 2 Des 2026), namun **1 instansi lagi resmi merilis pengumuman & lampiran lengkap** di portal resminya sehingga total **23 dari 24 instansi pusat (`142.954` kuota)** kini sudah terverifikasi rincian prodi & lokasinya:
+- **BARU RILIS PDF RESMI (429 hal.) — Kementerian Pendidikan Tinggi, Sains, dan Teknologi / Kemdiktisaintek (`4471/DST/A3/KP.01.00/2026`, terbit 3 Des 2026, `6.772` baris lampiran, `10.456` kuota — belum tayang di API live SSCASN, jadwal pendaftaran 5–21 Des 2026):**
+  - Alokasi: 8.291 Dosen + 1.618 JF Non-Dosen + 113 Pelaksana (Lampiran II: `10.022` kuota di Unit Utama, 124 PTN, 13 LLDIKTI) serta 225 Guru + 209 Tendik/Nakes/Pelaksana SMA Unggul Garuda Baru (Lampiran I: `434` kuota di 7 lokasi).
+  - Membuka **`+42` kuota `D-III Teknologi Informasi`** (**41 Umum, 1 Disabilitas**; 6 jabatan di 27 unit PTN/LLDIKTI/Pusat; **IPK ≥ 2,80**, tanpa TOEFL/BMI, SKB murni CAT; catatan: 26 baris token eksak `D-III TEKNOLOGI INFORMASI` = 40 kursi + 1 baris Lamp. II No. 646 LLDIKTI Wil. X = 2 kursi dengan format `D-III TEKNOLOGI INFORMASI (BASIC D-III TEKNOLOGI INFORMASI)`).
+  - Membuka **`+16` kuota `D-IV TRPL`** (**100% Umum**; 5 jabatan di 11 unit), mencakup terobosan besar: **1 kursi EKSKLUSIF 1 prodi tunggal `D-IV TRPL`** (*Pranata Laboratorium Pendidikan Ahli Pertama* — Politeknik Negeri Padang), **1 kursi 2 prodi** (*Arsiparis Ahli Pertama* — Politeknik Negeri Padang), **5 kursi pusat** (*Pranata Komputer Ahli Pertama* — Pusdatin Setjen), **2 kursi pusat** (*Penelaah Teknis Kebijakan* — Itjen), dan **7 kursi bergaji tertinggi Rp 9,88–11,67 jt** (*Pranata Laboratorium Pendidikan Ahli Pertama* — 7 lokasi **SMA Unggul Garuda Baru**, wajib IELTS ≥ 5,5 / TOEFL iBT ≥ 51 / PTE ≥ 45,4 & tinggal di asrama).
+- **22 Instansi Pusat Live di SSCASN (Tidak Berubah dari 2 Des 2026):** Seluruh `21.429` baris / `132.498` kuota (termasuk `1.333` D-III TI di 10 instansi & `240` D-IV TRPL di 6 instansi) terverifikasi 100% stabil tanpa perubahan kuota/syarat.
+- **Sisa Belum Rilis / Belum Tayang:** Tinggal **1 instansi pusat terakhir**, yakni **Kementerian Pemuda dan Olahraga (Kemenpora)** (`kemenpora.go.id/pengumuman` per 7 Des 2026 pukul 13.00 WIB belum menayangkan pengumuman CPNS 2026).
+- **Catatan Non-CPNS di API SSCASN (Event Terpisah):** **Kementerian Sosial** tetap dipisahkan ke 2 event khusus PPPK (*Seleksi CASN Sekolah Rakyat 2026* & *Seleksi CASN Guru Agama Sekolah Rakyat 2026* — total `2.012` baris / `8.511` kuota non-CPNS), sehingga tidak masuk hitungan 24 instansi CPNS 2026.
 
-| No | Instansi Pusat CPNS (Aktif 100% Live di SSCASN — 2 Des 2026 09:00 WIB) | Baris Formasi | Total Kuota | Kuota `D-III TI` | Kuota `D-IV TRPL` |
-|---:|---|---:|---:|---:|---:|
-| 1 | Kementerian Kehutanan | 3.782 | 70.000 | **112** | **158** |
-| 2 | Kementerian Kesehatan *(BARU Live)* | 9.922 | 12.612 | 0 | 0 |
-| 3 | **Kementerian Imigrasi dan Pemasyarakatan** *(BARU Live)* | 206 | 10.629 | **38** | 0 |
-| 4 | Badan Pusat Statistik *(BARU Live)* | 135 | 7.285 | 0 | 0 |
-| 5 | Kementerian Agama *(BARU Live)* | 2.319 | 5.840 | 0 | 0 |
-| 6 | Mahkamah Agung RI | 22 | 4.430 | 0 | 0 |
-| 7 | **Kementerian Pendidikan Dasar dan Menengah** *(BARU Live)* | 1.229 | 3.187 | **43** | 0 |
-| 8 | Kementerian Pertanian | 1.013 | 2.364 | **22** | **1** |
-| 9 | Kementerian Kelautan dan Perikanan | 606 | 2.132 | **2** | **2** |
-| 10 | Badan Pengawasan Keuangan dan Pembangunan | 27 | 2.007 | **18** | 0 |
-| 11 | Kementerian Keuangan | 158 | 1.915 | **10** | 0 |
-| 12 | Kejaksaan Republik Indonesia | 30 | 1.660 | **520** | 0 |
-| 13 | Badan Gizi Nasional | 552 | 1.618 | 0 | **26** |
-| 14 | Kementerian Hukum | 53 | 1.297 | 0 | 0 |
-| 15 | **Kemendukbangga / BKKBN** *(Kembali Live)* | 173 | 1.049 | **506** | **1** |
-| 16 | Kementerian Hak Asasi Manusia | 16 | 1.000 | 0 | 0 |
-| 17 | Kementerian Koperasi | 274 | 986 | **62** | 0 |
-| 18 | Badan Pemeriksa Keuangan | 51 | 952 | 0 | 0 |
-| 19 | Kepolisian Negara | 633 | 750 | 0 | **52** |
-| 20 | Badan Intelijen Negara *(BARU Live)* | 202 | 300 | 0 | 0 |
-| 21 | Kementerian Luar Negeri | 24 | 285 | 0 | 0 |
-| 22 | Badan Siber dan Sandi Negara | 2 | 200 | 0 | 0 |
-| | **TOTAL LIVE DI SSCASN (22 / 24 Instansi Pusat CPNS)** | **21.429** | **132.498** | **1.333** | **240** |
+| No | Instansi Pusat CPNS (Status per 7 Des 2026 13:00 WIB) | Status Sumber | Baris Formasi | Total Kuota | Kuota `D-III TI` | Kuota `D-IV TRPL` |
+|---:|---|---|---:|---:|---:|---:|
+| 1 | Kementerian Kehutanan | Live SSCASN | 3.782 | 70.000 | **112** | **158** |
+| 2 | Kementerian Kesehatan | Live SSCASN | 9.922 | 12.612 | 0 | 0 |
+| 3 | **Kementerian Imigrasi dan Pemasyarakatan** | Live SSCASN | 206 | 10.629 | **38** | 0 |
+| 4 | Badan Pusat Statistik | Live SSCASN | 135 | 7.285 | 0 | 0 |
+| 5 | Kementerian Agama | Live SSCASN | 2.319 | 5.840 | 0 | 0 |
+| 6 | Mahkamah Agung RI | Live SSCASN | 22 | 4.430 | 0 | 0 |
+| 7 | **Kementerian Pendidikan Dasar dan Menengah** | Live SSCASN | 1.229 | 3.187 | **43** | 0 |
+| 8 | Kementerian Pertanian | Live SSCASN | 1.013 | 2.364 | **22** | **1** |
+| 9 | Kementerian Kelautan dan Perikanan | Live SSCASN | 606 | 2.132 | **2** | **2** |
+| 10 | Badan Pengawasan Keuangan dan Pembangunan | Live SSCASN | 27 | 2.007 | **18** | 0 |
+| 11 | Kementerian Keuangan | Live SSCASN | 158 | 1.915 | **10** | 0 |
+| 12 | Kejaksaan Republik Indonesia | Live SSCASN | 30 | 1.660 | **520** | 0 |
+| 13 | Badan Gizi Nasional | Live SSCASN | 552 | 1.618 | 0 | **26** |
+| 14 | Kementerian Hukum | Live SSCASN | 53 | 1.297 | 0 | 0 |
+| 15 | **Kemendukbangga / BKKBN** | Live SSCASN | 173 | 1.049 | **506** | **1** |
+| 16 | Kementerian Hak Asasi Manusia | Live SSCASN | 16 | 1.000 | 0 | 0 |
+| 17 | Kementerian Koperasi | Live SSCASN | 274 | 986 | **62** | 0 |
+| 18 | Badan Pemeriksa Keuangan | Live SSCASN | 51 | 952 | 0 | 0 |
+| 19 | Kepolisian Negara | Live SSCASN | 633 | 750 | 0 | **52** |
+| 20 | Badan Intelijen Negara | Live SSCASN | 202 | 300 | 0 | 0 |
+| 21 | Kementerian Luar Negeri | Live SSCASN | 24 | 285 | 0 | 0 |
+| 22 | Badan Siber dan Sandi Negara | Live SSCASN | 2 | 200 | 0 | 0 |
+| | **SUBTOTAL LIVE DI SSCASN (22 / 24 Instansi Pusat CPNS)** | **Live SSCASN** | **21.429** | **132.498** | **1.333** | **240** |
+| 23 | **Kemdiktisaintek** *(BARU PDF `4471/DST/A3/KP.01.00/2026`)* | **PDF Resmi (429 hal.)** | 6.772 | 10.456 | **42** | **16** |
+| | **TOTAL TERVERIFIKASI (23 / 24 Instansi Pusat CPNS)** | **Live + PDF Resmi** | **28.201** | **142.954** | **1.375** | **256** |
 
-### 2 Instansi Pusat yang Belum Rilis Pengumuman Resmi & Belum Tayang di SSCASN
-1. **Kementerian Pendidikan Tinggi, Sains, dan Teknologi (Kemdiktisaintek)** *(mengonfirmasi alokasi **10.456 formasi**: 10.022 dosen & tendik PTN + 225 guru & 209 tendik SMA Unggul Garuda — ditargetkan tampil penuh di SSCASN mulai **3 Desember 2026**; portal [osdm.kemdiktisaintek.go.id/pengadaan](https://osdm.kemdiktisaintek.go.id/pengadaan) masih berstatus "Menunggu Jadwal")*
-2. **Kementerian Pemuda dan Olahraga (Kemenpora)** *(portal [kemenpora.go.id/pengumuman](https://www.kemenpora.go.id/pengumuman) — belum ada pengumuman CPNS 2026)*
+### 1 Instansi Pusat yang Belum Rilis Pengumuman Resmi & Belum Tayang di SSCASN
+1. **Kementerian Pemuda dan Olahraga (Kemenpora)** *(portal [kemenpora.go.id/pengumuman](https://www.kemenpora.go.id/pengumuman) — per 7 Desember 2026 pukul 13.00 WIB belum ada pengumuman CPNS 2026)*
 
 ### Jadwal Resmi Seleksi CPNS 2026
 | Tahapan | Jadwal |
@@ -62,8 +65,8 @@ Per **2 Desember 2026 pukul 09.00 WIB**, API live resmi SSCASN BKN telah **pulih
 
 ## 1. Formasi `D-III Teknologi Informasi`
 
-> **Ringkasan 100% Live SSCASN (2 Des 2026 pukul 09.00 WIB):** **10 Instansi aktif** · **23 Jabatan** · **206 Baris Formasi** · **1.333 Kuota** (**1.257 Umum**, **76 Khusus** *[51 Disabilitas, 25 Putra/Putri Papua]*)  
-> *Pembaruan 2 Des 2026:* **Kemenimipas** resmi live di SSCASN membuka **`+38` kuota** *Pranata Komputer Terampil* (**eksklusif 1 prodi tunggal `D-III TEKNOLOGI INFORMASI`**, 100% Umum, tanpa TOEFL di SSCASN); **Kemendukbangga / BKKBN** (`506` kuota) kembali live; **Kemendikdasmen** (`43` kuota) resmi live identik dengan PDF; sedangkan **BIN**, **BPS**, **Kemenkes**, dan **Kemenag** terverifikasi final **`0` formasi `D-III TI`**.
+> **Ringkasan Terverifikasi (7 Des 2026 pukul 13.00 WIB):** **11 Instansi aktif** *(10 live SSCASN + 1 PDF resmi Kemdiktisaintek)* · **29 Jabatan** *(23 live + 6 PDF)* · **233 Baris Formasi** *(206 live SSCASN + 27 unit/28 baris kebutuhan PDF Kemdiktisaintek)* · **1.375 Kuota** (**1.298 Umum**, **77 Khusus** *[52 Disabilitas, 25 Putra/Putri Papua]*)  
+> *Pembaruan 7 Des 2026:* **Kemdiktisaintek** resmi merilis PDF `4471/DST/A3/KP.01.00/2026` (429 hal.) yang membuka **`+42` kuota baru `D-III TI`** (**41 Umum, 1 Disabilitas**) pada **6 jabatan** di **27 unit PTN, LLDIKTI, & Pusat** (*IPK ≥ 2,80, tanpa TOEFL/BMI, SKB murni CAT*; mencakup unit berpesaing sangat sempit seperti **Politeknik Negeri Jakarta [2 prodi]** dan **Politeknik Negeri Samarinda [3 prodi, 3 kursi]**). Sementara itu, seluruh 10 instansi di API live SSCASN (`1.333` kuota) tetap stabil tanpa perubahan.
 
 ### 1.1 Tabel Rekapitulasi per Instansi & Jabatan
 
@@ -74,24 +77,30 @@ Per **2 Desember 2026 pukul 09.00 WIB**, API live resmi SSCASN BKN telah **pulih
 | 3 | **Kementerian Kehutanan** | Pranata Sumber Daya Manusia Aparatur Terampil | **49** | 39 | 5 | 5 | 27 | 15 prodi | Rp 2,49 jt – 6,50 jt | 18–35 th | Akta Lahir (jalur Papua); Suket Kepala Desa/Suku (jalur Papua) |
 | 4 | **Kementerian Koperasi** | Arsiparis Terampil | **48** | 44 | 4 | 0 | 28 | 6 prodi | Rp 4,98 jt – 6,35 jt | 18–35 th | Standar SSCASN *(tanpa TOEFL/BMI)* |
 | 5 | **Kementerian Kehutanan** | Arsiparis Terampil | **41** | 40 | 1 | 0 | 37 | 77 prodi | Rp 2,49 jt – 6,50 jt | 18–35 th | Standar SSCASN *(tanpa TOEFL/BMI)* |
-| 6 | **Kemenimipas** *(BARU Live 2 Des)* | Pranata Komputer Terampil | **38** | 38 | 0 | 0 | 2 | **1 prodi tunggal!** | Rp 5,24 jt – 6,55 jt | 18–35 th | Standar SSCASN *(tanpa TOEFL/BMI di SSCASN)*; cek IPK ≥ 2,75 & syarat tinggi badan 160/155 cm di Pengumuman `SDM/SA.02.01/19/2026` |
+| 6 | **Kemenimipas** *(Live SSCASN)* | Pranata Komputer Terampil | **38** | 38 | 0 | 0 | 2 | **1 prodi tunggal!** | Rp 5,24 jt – 6,55 jt | 18–35 th | Standar SSCASN *(tanpa TOEFL/BMI di SSCASN)*; cek IPK ≥ 2,75 & syarat tinggi badan 160/155 cm di Pengumuman `SDM/SA.02.01/19/2026` |
 | 7 | **Kemendikdasmen** *(Live SSCASN)* | PENGOLAH DATA DAN INFORMASI | **37** | 37 | 0 | 0 | 5 | **4–6 prodi** *(8 gabungan)* | Rp 5,44 jt – 6,64 jt | 18–35 th | IPK ≥ 3,00; SKB murni CAT; standar SSCASN *(tanpa TOEFL/BMI)* |
 | 8 | **Kementerian Kehutanan** | Pranata Komputer Terampil | **22** | 22 | 0 | 0 | 19 | 8 prodi | Rp 2,49 jt – 6,50 jt | 18–35 th | Standar SSCASN *(tanpa TOEFL/BMI)* |
 | 9 | **Badan Pengawasan Keuangan dan Pembangunan** | PENGOLAH DATA DAN INFORMASI | **18** | 18 | 0 | 0 | 1 | 9 prodi | Rp 7,70 jt – 9,20 jt | 18–35 th | Standar SSCASN *(tanpa TOEFL/BMI)* |
-| 10 | **Kementerian Koperasi** | Pranata Komputer Terampil | **13** | 13 | 0 | 0 | 13 | 7 prodi | Rp 4,98 jt – 6,36 jt | 18–35 th | Standar SSCASN *(tanpa TOEFL/BMI)* |
-| 11 | **Kementerian Keuangan** | PENGOLAH DATA DAN INFORMASI | **10** | 10 | 0 | 0 | 1 | 4 prodi | Rp 6,10 jt – 10,16 jt | 18–25 th | IPK ≥ 3,00; usia ≤ 25 th 0 bln 0 hr saat *submit*; tanpa TOEFL/BMI; ikatan dinas 5 th; SKB Psikotes & TKK (gugur) |
-| 12 | **Kementerian Pertanian** | PENGOLAH DATA DAN INFORMASI | **9** | 7 | 2 | 0 | 4 | 5–9 prodi *(15 gabungan)* | Rp 2,49 jt – 6,00 jt | 18–35 th | IPK ≥ 3,00; tanpa TOEFL/BMI; jalur Disabilitas wajib Surat Dokter RS Pemerintah/Puskesmas & link video 3–5 menit |
-| 13 | **Kemendukbangga / BKKBN** | Pranata Komputer Terampil | **6** | 6 | 0 | 0 | 6 | 8 prodi | Rp 2,49 jt – 7,55 jt | 18–35 th | TOEFL (ITP/prediction) ≥ 450 atau IELTS ≥ 5.0 (kecuali Papua) |
-| 14 | **Kementerian Pertanian** | Pranata Komputer Terampil | **6** | 6 | 0 | 0 | 5 | 3–5 prodi *(6 gabungan)* | Rp 2,49 jt – 6,00 jt | 18–35 th | IPK ≥ 3,00; standar SSCASN *(tanpa TOEFL/BMI)* |
-| 15 | **Kemendikdasmen** *(Live SSCASN)* | Pranata Komputer Terampil | **3** | 3 | 0 | 0 | 2 | **3 prodi** *(5 gabungan)* | Rp 5,06 jt – 6,82 jt | 18–35 th | IPK ≥ 3,00; SKB murni CAT; standar SSCASN *(tanpa TOEFL/BMI)* |
-| 16 | **Kementerian Pertanian** | Arsiparis Terampil | **3** | 3 | 0 | 0 | 1 | 6 prodi | Rp 2,49 jt – 6,00 jt | 18–35 th | IPK ≥ 3,00; standar SSCASN *(tanpa TOEFL/BMI)* |
-| 17 | **Kementerian Kelautan dan Perikanan** | Pranata Sumber Daya Manusia Aparatur Terampil | **2** | 2 | 0 | 0 | 2 | 15 prodi | Rp 6,40 jt – 6,90 jt | 18–35 th | Standar SSCASN *(tanpa TOEFL/BMI)* |
-| 18 | **Kemendikdasmen** *(Live SSCASN)* | Arsiparis Terampil | **2** | 2 | 0 | 0 | 2 | 4–8 prodi *(11 gabungan)* | Rp 5,06 jt – 6,82 jt | 18–35 th | IPK ≥ 3,00; SKB murni CAT; standar SSCASN *(tanpa TOEFL/BMI)* |
-| 19 | **Kementerian Pertanian** | Pranata Hubungan Masyarakat Terampil | **2** | 2 | 0 | 0 | 2 | 4–7 prodi *(9 gabungan)* | Rp 2,49 jt – 6,00 jt | 18–35 th | IPK ≥ 3,00; standar SSCASN *(tanpa TOEFL/BMI)* |
-| 20 | **Kementerian Koperasi** | PENGOLAH DATA DAN INFORMASI | **1** | 1 | 0 | 0 | 1 | 4 prodi | Rp 4,98 jt – 6,18 jt | 18–35 th | Standar SSCASN *(tanpa TOEFL/BMI)* |
-| 21 | **Kemendikdasmen** *(Live SSCASN)* | Pranata Hubungan Masyarakat Terampil | **1** | 1 | 0 | 0 | 1 | 7 prodi | Rp 5,06 jt – 6,82 jt | 18–35 th | IPK ≥ 3,00; SKB murni CAT; standar SSCASN *(tanpa TOEFL/BMI)* |
-| 22 | **Kementerian Pertanian** | Penata Laksana Barang Terampil | **1** | 1 | 0 | 0 | 1 | **2 prodi** | Rp 2,79 jt – 6,70 jt | 18–35 th | IPK ≥ 3,00; standar SSCASN *(tanpa TOEFL/BMI)* |
-| 23 | **Kementerian Pertanian** | Pranata Sumber Daya Manusia Aparatur Terampil | **1** | 1 | 0 | 0 | 1 | 4 prodi | Rp 2,49 jt – 6,00 jt | 18–35 th | IPK ≥ 3,00; standar SSCASN *(tanpa TOEFL/BMI)* |
+| 10 | **Kemdiktisaintek** *(BARU PDF 3 Des)* | Pranata Komputer Terampil | **17** | 16 | 1 | 0 | 11 | **2–12 prodi** *(15 gabungan)* | Rp 2,49 jt – 6,00 jt | 18–35 th | IPK ≥ 2,80; tanpa TOEFL/BMI; SKB murni CAT; ikatan pengabdian 5 th; jalur Disabilitas wajib Suket Dokter RS Pemerintah/Puskesmas & link video *(incl. No. 646 LLDIKTI X format `(BASIC D-III TI)`)* |
+| 11 | **Kemdiktisaintek** *(BARU PDF 3 Des)* | Pranata Sumber Daya Manusia Aparatur Terampil | **15** | 15 | 0 | 0 | 7 | **3–18 prodi** *(21 gabungan)* | Rp 2,49 jt – 6,00 jt | 18–35 th | IPK ≥ 2,80; tanpa TOEFL/BMI; SKB murni CAT; ikatan pengabdian 5 th |
+| 12 | **Kementerian Koperasi** | Pranata Komputer Terampil | **13** | 13 | 0 | 0 | 13 | 7 prodi | Rp 4,98 jt – 6,36 jt | 18–35 th | Standar SSCASN *(tanpa TOEFL/BMI)* |
+| 13 | **Kementerian Keuangan** | PENGOLAH DATA DAN INFORMASI | **10** | 10 | 0 | 0 | 1 | 4 prodi | Rp 6,10 jt – 10,16 jt | 18–25 th | IPK ≥ 3,00; usia ≤ 25 th 0 bln 0 hr saat *submit*; tanpa TOEFL/BMI; ikatan dinas 5 th; SKB Psikotes & TKK (gugur) |
+| 14 | **Kementerian Pertanian** | PENGOLAH DATA DAN INFORMASI | **9** | 7 | 2 | 0 | 4 | 5–9 prodi *(15 gabungan)* | Rp 2,49 jt – 6,00 jt | 18–35 th | IPK ≥ 3,00; tanpa TOEFL/BMI; jalur Disabilitas wajib Surat Dokter RS Pemerintah/Puskesmas & link video 3–5 menit |
+| 15 | **Kemendukbangga / BKKBN** | Pranata Komputer Terampil | **6** | 6 | 0 | 0 | 6 | 8 prodi | Rp 2,49 jt – 7,55 jt | 18–35 th | TOEFL (ITP/prediction) ≥ 450 atau IELTS ≥ 5.0 (kecuali Papua) |
+| 16 | **Kementerian Pertanian** | Pranata Komputer Terampil | **6** | 6 | 0 | 0 | 5 | 3–5 prodi *(6 gabungan)* | Rp 2,49 jt – 6,00 jt | 18–35 th | IPK ≥ 3,00; standar SSCASN *(tanpa TOEFL/BMI)* |
+| 17 | **Kemdiktisaintek** *(BARU PDF 3 Des)* | Arsiparis Terampil | **5** | 5 | 0 | 0 | 4 | 4–38 prodi *(44 gabungan)* | Rp 2,49 jt – 6,00 jt | 18–35 th | IPK ≥ 2,80; tanpa TOEFL/BMI; SKB murni CAT; ikatan pengabdian 5 th |
+| 18 | **Kemendikdasmen** *(Live SSCASN)* | Pranata Komputer Terampil | **3** | 3 | 0 | 0 | 2 | **3 prodi** *(5 gabungan)* | Rp 5,06 jt – 6,82 jt | 18–35 th | IPK ≥ 3,00; SKB murni CAT; standar SSCASN *(tanpa TOEFL/BMI)* |
+| 19 | **Kementerian Pertanian** | Arsiparis Terampil | **3** | 3 | 0 | 0 | 1 | 6 prodi | Rp 2,49 jt – 6,00 jt | 18–35 th | IPK ≥ 3,00; standar SSCASN *(tanpa TOEFL/BMI)* |
+| 20 | **Kemdiktisaintek** *(BARU PDF 3 Des)* | Pranata Laboratorium Pendidikan Terampil | **3** | 3 | 0 | 0 | 3 | **2–6 prodi** *(8 gabungan)* | Rp 2,49 jt – 6,00 jt | 18–35 th | IPK ≥ 2,80; tanpa TOEFL/BMI; SKB murni CAT; ikatan pengabdian 5 th |
+| 21 | **Kementerian Kelautan dan Perikanan** | Pranata Sumber Daya Manusia Aparatur Terampil | **2** | 2 | 0 | 0 | 2 | 15 prodi | Rp 6,40 jt – 6,90 jt | 18–35 th | Standar SSCASN *(tanpa TOEFL/BMI)* |
+| 22 | **Kemendikdasmen** *(Live SSCASN)* | Arsiparis Terampil | **2** | 2 | 0 | 0 | 2 | 4–8 prodi *(11 gabungan)* | Rp 5,06 jt – 6,82 jt | 18–35 th | IPK ≥ 3,00; SKB murni CAT; standar SSCASN *(tanpa TOEFL/BMI)* |
+| 23 | **Kementerian Pertanian** | Pranata Hubungan Masyarakat Terampil | **2** | 2 | 0 | 0 | 2 | 4–7 prodi *(9 gabungan)* | Rp 2,49 jt – 6,00 jt | 18–35 th | IPK ≥ 3,00; standar SSCASN *(tanpa TOEFL/BMI)* |
+| 24 | **Kementerian Koperasi** | PENGOLAH DATA DAN INFORMASI | **1** | 1 | 0 | 0 | 1 | 4 prodi | Rp 4,98 jt – 6,18 jt | 18–35 th | Standar SSCASN *(tanpa TOEFL/BMI)* |
+| 25 | **Kemendikdasmen** *(Live SSCASN)* | Pranata Hubungan Masyarakat Terampil | **1** | 1 | 0 | 0 | 1 | 7 prodi | Rp 5,06 jt – 6,82 jt | 18–35 th | IPK ≥ 3,00; SKB murni CAT; standar SSCASN *(tanpa TOEFL/BMI)* |
+| 26 | **Kementerian Pertanian** | Penata Laksana Barang Terampil | **1** | 1 | 0 | 0 | 1 | **2 prodi** | Rp 2,79 jt – 6,70 jt | 18–35 th | IPK ≥ 3,00; standar SSCASN *(tanpa TOEFL/BMI)* |
+| 27 | **Kementerian Pertanian** | Pranata Sumber Daya Manusia Aparatur Terampil | **1** | 1 | 0 | 0 | 1 | 4 prodi | Rp 2,49 jt – 6,00 jt | 18–35 th | IPK ≥ 3,00; standar SSCASN *(tanpa TOEFL/BMI)* |
+| 28 | **Kemdiktisaintek** *(BARU PDF 3 Des)* | Penata Laksana Barang Terampil | **1** | 1 | 0 | 0 | 1 | **3 prodi** | Rp 2,49 jt – 6,00 jt | 18–35 th | IPK ≥ 2,80; tanpa TOEFL/BMI; SKB murni CAT; ikatan pengabdian 5 th |
+| 29 | **Kemdiktisaintek** *(BARU PDF 3 Des)* | PENGOLAH DATA DAN INFORMASI | **1** | 1 | 0 | 0 | 1 | 10 prodi | Rp 2,79 jt – 6,70 jt | 18–35 th | IPK ≥ 2,80; tanpa TOEFL/BMI; SKB murni CAT; ikatan pengabdian 5 th |
 
 ### 1.2 Rincian Detail Lengkap per Instansi, Jabatan, Syarat & Seluruh Lokasi Penempatan
 
@@ -668,29 +677,160 @@ Per **2 Desember 2026 pukul 09.00 WIB**, API live resmi SSCASN BKN telah **pulih
 | 1 | UPT Imigrasi dan Pemasyarakatan 1 | UMUM | **37** | **1 prodi tunggal** (`D-III TI`) | Rp 5.242.880 – Rp 6.553.600 |
 | 2 | Unit Pusat 1 | UMUM | **1** | **1 prodi tunggal** (`D-III TI`) | Rp 5.242.880 – Rp 6.553.600 |
 
+#### 1.2.24. Kementerian Pendidikan Tinggi, Sains, dan Teknologi (Kemdiktisaintek) *(BARU PDF Resmi `4471/DST/A3/KP.01.00/2026`)* — Pranata Komputer Terampil (17 Kuota)
+
+- **Rentang Penghasilan (PDF Resmi):** Rp 2.485.900 s.d. Rp 5.996.300
+- **Batas Usia:** 18 – 35 tahun (per tanggal pendaftaran daring di SSCASN)
+- **Uraian Tugas (*Jobdesc*):** Melaksanakan kegiatan teknologi informasi berbasis komputer yang meliputi tata kelola dan tata laksana teknologi informasi, infrastruktur teknologi informasi, serta sistem informasi dan multimedia.
+- **Seluruh Prodi Pesaing (15 prodi gabungan; 2–12 prodi per unit):** `D-III KOMPUTER DAN SISTEM INFORMASI`, `D-III MANAJEMEN INFORMASI`, `D-III MANAJEMEN INFORMATIKA`, `D-III MANAJEMEN KOMPUTER`, `D-III REKAYASA PERANGKAT LUNAK APLIKASI`, `D-III SISTEM DAN TEKNOLOGI INFORMASI`, `D-III SISTEM INFORMASI`, `D-III TEKNIK INFORMATIKA`, `D-III TEKNIK KOMPUTER`, `D-III TEKNIK KOMPUTER DAN JARINGAN`, `D-III TEKNIK KOMPUTER KONTROL`, `D-III TEKNOLOGI INFORMASI`, `D-III TEKNOLOGI KOMPUTER`, `D-III TEKNOLOGI KOMPUTER GRAFIS`, `D-III TEKNOLOGI SISTEM INFORMASI`
+- **Persyaratan Unggah Dokumen & Ketentuan Khusus (PDF Resmi `4471/DST/A3/KP.01.00/2026` — Lampiran II Unit Utama/PTN/LLDIKTI):**
+  1. Transkrip nilai asli & ijazah (bukan SKL sementara) dengan **IPK minimal 2,80** (Tenaga Kependidikan & Teknis) dari PT/Prodi terakreditasi BAN-PT/LAM saat kelulusan, digabung dalam 1 PDF.
+  2. Scan berwarna Surat Lamaran & Pernyataan (diunduh dari SSCASN, tanda tangan basah/elektronik + meterai/e-meterai Rp 10.000,-).
+  3. *(Khusus jalur Penyandang Disabilitas)* Wajib melampirkan Surat Keterangan Dokter RS Pemerintah/Puskesmas yang menyatakan jenis & derajat kedisabilitasan + tautan (*link*) video singkat aktivitas sehari-hari sesuai jabatan.
+  4. **Tanpa syarat TOEFL/IELTS, tanpa syarat tinggi badan/BMI, SKB murni CAT BKN**, dan ikatan pengabdian minimal **5 tahun** (tidak pindah instansi/mutasi antar satker).
+
+**Daftar Lengkap Unit / Lokasi Penempatan (11 unit / 12 baris kebutuhan):**
+
+| No | Ref. PDF | Unit Kerja / Lokasi Penempatan | Jenis Formasi | Kuota | Prodi Pesaing Unit | Rentang Gaji (PDF) |
+|---:|---|---|---|---:|---|---|
+| 1 | Lamp. II No. 1352 | Kemdiktisaintek \| Politeknik Negeri Samarinda \| Bagian Perencanaan, Keuangan, dan Umum | UMUM | **2** | **3 prodi** | Rp 2.485.900 – Rp 5.996.300 |
+| 2 | Lamp. II No. 1352 | Kemdiktisaintek \| Politeknik Negeri Samarinda \| Bagian Perencanaan, Keuangan, dan Umum | PENYANDANG DISABILITAS | **1** | **3 prodi** | Rp 2.485.900 – Rp 5.996.300 |
+| 3 | Lamp. II No. 634 | Kemdiktisaintek \| Lembaga Layanan Pendidikan Tinggi Wilayah III \| Bagian Umum | UMUM | **2** | 7 prodi | Rp 2.485.900 – Rp 5.996.300 |
+| 4 | Lamp. II No. 642 | Kemdiktisaintek \| Lembaga Layanan Pendidikan Tinggi Wilayah VI \| Bagian Umum | UMUM | **2** | 6 prodi | Rp 2.485.900 – Rp 5.996.300 |
+| 5 | Lamp. II No. 646 | Kemdiktisaintek \| Lembaga Layanan Pendidikan Tinggi Wilayah X \| Bagian Umum *(format `(BASIC D-III TI)` di PDF)* | UMUM | **2** | 6 prodi | Rp 2.485.900 – Rp 5.996.300 |
+| 6 | Lamp. II No. 1608 | Kemdiktisaintek \| Sekretariat Jenderal \| Pusat Data dan Teknologi Informasi \| Bidang Tata Kelola Sistem Pemerintahan Berbasis Elektronik dan Transformasi Digital | UMUM | **2** | 9 prodi | Rp 2.485.900 – Rp 5.996.300 |
+| 7 | Lamp. II No. 651 | Kemdiktisaintek \| Lembaga Layanan Pendidikan Tinggi Wilayah XII | UMUM | **1** | 5 prodi | Rp 2.485.900 – Rp 5.996.300 |
+| 8 | Lamp. II No. 934 | Kemdiktisaintek \| Politeknik Negeri Jakarta \| Unit Penunjang akademik Teknologi Informasi dan Komunikasi \| Jurusan Teknik Informatika dan Komputer | UMUM | **1** | **2 prodi** | Rp 2.485.900 – Rp 5.996.300 |
+| 9 | Lamp. II No. 935 | Kemdiktisaintek \| Politeknik Negeri Jakarta \| Unit Penunjang akademik Teknologi Informasi dan Komunikasi \| Jurusan Administrasi Niaga | UMUM | **1** | **2 prodi** | Rp 2.485.900 – Rp 5.996.300 |
+| 10 | Lamp. II No. 1975 | Kemdiktisaintek \| Universitas Bengkulu \| Fakultas Keguruan dan Ilmu Pendidikan \| Bagian Umum | UMUM | **1** | 12 prodi | Rp 2.485.900 – Rp 5.996.300 |
+| 11 | Lamp. II No. 3398 | Kemdiktisaintek \| Universitas Lampung \| Unit Penunjang Akademik Teknologi Informasi dan Komunikasi | UMUM | **1** | 4 prodi | Rp 2.485.900 – Rp 5.996.300 |
+| 12 | Lamp. II No. 6387 | Kemdiktisaintek \| Universitas Tidar \| Unit Penunjang Akademik Teknologi Informasi dan Komunikasi | UMUM | **1** | 4 prodi | Rp 2.485.900 – Rp 5.996.300 |
+
+#### 1.2.25. Kementerian Pendidikan Tinggi, Sains, dan Teknologi (Kemdiktisaintek) *(BARU PDF Resmi `4471/DST/A3/KP.01.00/2026`)* — Pranata Sumber Daya Manusia Aparatur Terampil (15 Kuota)
+
+- **Rentang Penghasilan (PDF Resmi):** Rp 2.485.900 s.d. Rp 5.996.300
+- **Batas Usia:** 18 – 35 tahun (per tanggal pendaftaran daring di SSCASN)
+- **Uraian Tugas (*Jobdesc*):** Melaksanakan kegiatan penataan administrasi pengelolaan dan pelayanan kepegawaian ASN.
+- **Seluruh Prodi Pesaing (21 prodi gabungan; 3–18 prodi per unit):** `D-III ADMINISTRASI NEGARA`, `D-III ADMINISTRASI PERKANTORAN`, `D-III ADMINISTRASI PUBLIK`, `D-III KESEKRETARIATAN`, `D-III KOMPUTER DAN SISTEM INFORMASI`, `D-III MANAJEMEN`, `D-III MANAJEMEN ADMINISTRASI`, `D-III MANAJEMEN INFORMASI DAN DOKUMEN`, `D-III MANAJEMEN INFORMATIKA`, `D-III MANAJEMEN KOMPUTER`, `D-III MANAJEMEN PERKANTORAN`, `D-III MANAJEMEN PERSONALIA`, `D-III MANAJEMEN SUMBER DAYA MANUSIA`, `D-III SEKRETARI`, `D-III SEKRETARIAT`, `D-III SISTEM INFORMASI`, `D-III TEKNIK INFORMASI`, `D-III TEKNIK INFORMATIKA`, `D-III TEKNIK KOMPUTER`, `D-III TEKNOLOGI INFORMASI`, `D-III TEKNOLOGI KOMPUTER`
+- **Persyaratan Unggah Dokumen & Ketentuan Khusus (PDF Resmi `4471/DST/A3/KP.01.00/2026` — Lampiran II Unit Utama/PTN/LLDIKTI):**
+  1. Transkrip nilai asli & ijazah (bukan SKL sementara) dengan **IPK minimal 2,80** (Tenaga Kependidikan & Teknis) dari PT/Prodi terakreditasi BAN-PT/LAM saat kelulusan, digabung dalam 1 PDF.
+  2. Scan berwarna Surat Lamaran & Pernyataan (diunduh dari SSCASN, tanda tangan basah/elektronik + meterai/e-meterai Rp 10.000,-).
+  3. **Tanpa syarat TOEFL/IELTS, tanpa syarat tinggi badan/BMI, SKB murni CAT BKN**, dan ikatan pengabdian minimal **5 tahun** (tidak pindah instansi/mutasi antar satker).
+
+**Daftar Lengkap Unit / Lokasi Penempatan (7 unit / 7 baris kebutuhan):**
+
+| No | Ref. PDF | Unit Kerja / Lokasi Penempatan | Jenis Formasi | Kuota | Prodi Pesaing Unit | Rentang Gaji (PDF) |
+|---:|---|---|---|---:|---|---|
+| 1 | Lamp. II No. 633 | Kemdiktisaintek \| Lembaga Layanan Pendidikan Tinggi Wilayah III \| Bagian Umum | UMUM | **6** | 10 prodi | Rp 2.485.900 – Rp 5.996.300 |
+| 2 | Lamp. II No. 647 | Kemdiktisaintek \| Lembaga Layanan Pendidikan Tinggi Wilayah X \| Bagian Umum | UMUM | **2** | 7 prodi | Rp 2.485.900 – Rp 5.996.300 |
+| 3 | Lamp. II No. 3759 | Kemdiktisaintek \| Universitas Negeri Gorontalo \| Biro Keuangan, Kerja Sama, dan Umum | UMUM | **2** | 17 prodi | Rp 2.485.900 – Rp 5.996.300 |
+| 4 | Lamp. II No. 6330 | Kemdiktisaintek \| Universitas Teuku Umar \| Biro Perencanaan, Keuangan, dan Umum \| Bagian Umum | UMUM | **2** | 7 prodi | Rp 2.485.900 – Rp 5.996.300 |
+| 5 | Lamp. II No. 650 | Kemdiktisaintek \| Lembaga Layanan Pendidikan Tinggi Wilayah XII \| Bagian Umum | UMUM | **1** | 13 prodi | Rp 2.485.900 – Rp 5.996.300 |
+| 6 | Lamp. II No. 1652 | Kemdiktisaintek \| Inspektorat Jenderal \| Sekretariat Inspektorat Jenderal \| Bagian Umum | UMUM | **1** | 18 prodi | Rp 2.485.900 – Rp 5.996.300 |
+| 7 | Lamp. II No. 6378 | Kemdiktisaintek \| Universitas Tidar \| Biro Perencanaan, Keuangan, dan Umum | UMUM | **1** | **3 prodi** | Rp 2.485.900 – Rp 5.996.300 |
+
+#### 1.2.26. Kementerian Pendidikan Tinggi, Sains, dan Teknologi (Kemdiktisaintek) *(BARU PDF Resmi `4471/DST/A3/KP.01.00/2026`)* — Arsiparis Terampil (5 Kuota)
+
+- **Rentang Penghasilan (PDF Resmi):** Rp 2.485.900 s.d. Rp 5.996.300
+- **Batas Usia:** 18 – 35 tahun (per tanggal pendaftaran daring di SSCASN)
+- **Uraian Tugas (*Jobdesc*):** Melaksanakan kegiatan pengelolaan arsip dinamis, pengelolaan arsip statis, pembinaan kearsipan, serta pengolahan dan penyajian arsip menjadi informasi.
+- **Seluruh Prodi Pesaing (44 prodi gabungan; 4–38 prodi per unit):** `D-III ADMINISTRASI BISNIS`, `D-III ADMINISTRASI NEGARA`, `D-III ADMINISTRASI NIAGA`, `D-III ADMINISTRASI PERKANTORAN`, `D-III ADMINISTRASI PERPAJAKAN`, `D-III ADMINISTRASI PUBLIK`, `D-III AGRIBISNIS`, `D-III AKUNTANSI`, `D-III ANALISIS KIMIA`, `D-III BAHASA INDONESIA`, `D-III BAHASA INGGRIS`, `D-III BUDI DAYA TANAMAN HORTIKULTURA`, `D-III DESAIN GRAFIS`, `D-III DESAIN KOMUNIKASI VISUAL`, `D-III GAMBAR ARSITEKTUR`, `D-III HUBUNGAN MASYARAKAT`, `D-III ILMU INFORMASI PERPUSTAKAAN DAN KEARSIPAN`, `D-III ILMU KOMPUTER`, `D-III INFORMATIKA`, `D-III JURNALISTIK`, `D-III KEARSIPAN`, `D-III KESEKRETARIATAN`, `D-III MANAJEMEN`, `D-III MANAJEMEN ADMINISTRASI`, `D-III MANAJEMEN ASET`, `D-III MANAJEMEN INFORMATIKA`, `D-III MANAJEMEN LOGISTIK`, `D-III MANAJEMEN PAJAK`, `D-III MANAJEMEN PEMASARAN`, `D-III MANAJEMEN PERKANTORAN`, `D-III MANAJEMEN SUMBER DAYA MANUSIA`, `D-III MULTIMEDIA`, `D-III PENERBITAN`, `D-III PERPUSTAKAAN`, `D-III PRODUKSI FILM DAN TELEVISI`, `D-III REKAYASA PERANGKAT LUNAK APLIKASI`, `D-III SEKRETARIS`, `D-III SISTEM INFORMASI`, `D-III SISTEM INFORMASI AKUNTANSI`, `D-III STATISTIKA BISNIS`, `D-III STATISTIKA TERAPAN`, `D-III TEKNISI PERPUSTAKAAN`, `D-III TEKNOLOGI INFORMASI`, `D-III TEKNOLOGI KOMPUTER`
+- **Persyaratan Unggah Dokumen & Ketentuan Khusus (PDF Resmi `4471/DST/A3/KP.01.00/2026` — Lampiran II Unit Utama/PTN/LLDIKTI):**
+  1. Transkrip nilai asli & ijazah (bukan SKL sementara) dengan **IPK minimal 2,80** (Tenaga Kependidikan & Teknis) dari PT/Prodi terakreditasi BAN-PT/LAM saat kelulusan, digabung dalam 1 PDF.
+  2. Scan berwarna Surat Lamaran & Pernyataan (diunduh dari SSCASN, tanda tangan basah/elektronik + meterai/e-meterai Rp 10.000,-).
+  3. **Tanpa syarat TOEFL/IELTS, tanpa syarat tinggi badan/BMI, SKB murni CAT BKN**, dan ikatan pengabdian minimal **5 tahun** (tidak pindah instansi/mutasi antar satker).
+
+**Daftar Lengkap Unit / Lokasi Penempatan (4 unit / 4 baris kebutuhan):**
+
+| No | Ref. PDF | Unit Kerja / Lokasi Penempatan | Jenis Formasi | Kuota | Prodi Pesaing Unit | Rentang Gaji (PDF) |
+|---:|---|---|---|---:|---|---|
+| 1 | Lamp. II No. 638 | Kemdiktisaintek \| Lembaga Layanan Pendidikan Tinggi Wilayah V \| Bagian Umum | UMUM | **2** | 4 prodi | Rp 2.485.900 – Rp 5.996.300 |
+| 2 | Lamp. II No. 69 | Kemdiktisaintek \| Direktorat Jenderal Sains dan Teknologi \| Direktorat Bina Talenta Sains dan Teknologi \| Subbagian Tata Usaha | UMUM | **1** | 38 prodi | Rp 2.485.900 – Rp 5.996.300 |
+| 3 | Lamp. II No. 1567 | Kemdiktisaintek \| Politeknik Pertanian Negeri Pangkajene Kepulauan \| Bagian Perencanaan, Keuangan, dan Umum \| Subbagian Umum | UMUM | **1** | 14 prodi | Rp 2.485.900 – Rp 5.996.300 |
+| 4 | Lamp. II No. 1646 | Kemdiktisaintek \| Direktorat Jenderal Sains dan Teknologi \| Sekretariat Direktorat Jenderal Sains dan Teknologi \| Bagian Keuangan dan Umum | UMUM | **1** | 38 prodi | Rp 2.485.900 – Rp 5.996.300 |
+
+#### 1.2.27. Kementerian Pendidikan Tinggi, Sains, dan Teknologi (Kemdiktisaintek) *(BARU PDF Resmi `4471/DST/A3/KP.01.00/2026`)* — Pranata Laboratorium Pendidikan Terampil (3 Kuota)
+
+- **Rentang Penghasilan (PDF Resmi):** Rp 2.485.900 s.d. Rp 5.996.300
+- **Batas Usia:** 18 – 35 tahun (per tanggal pendaftaran daring di SSCASN)
+- **Uraian Tugas (*Jobdesc*):** Melaksanakan kegiatan pengelolaan laboratorium yang meliputi perencanaan, pengoperasian peralatan dan penggunaan bahan, pemeliharaan/perawatan peralatan dan bahan, pengevaluasian sistem kerja, dan pengembangan kegiatan laboratorium.
+- **Seluruh Prodi Pesaing (8 prodi gabungan; 2–6 prodi per unit):** `D-III ILMU KOMPUTER`, `D-III MANAJEMEN INFORMATIKA`, `D-III SISTEM INFORMASI`, `D-III TEKNIK INFORMATIKA`, `D-III TEKNIK KOMPUTER`, `D-III TEKNOLOGI ELEKTRONIKA`, `D-III TEKNOLOGI INFORMASI`, `D-III TEKNOLOGI KOMPUTER`
+- **Persyaratan Unggah Dokumen & Ketentuan Khusus (PDF Resmi `4471/DST/A3/KP.01.00/2026` — Lampiran II Unit Utama/PTN/LLDIKTI):**
+  1. Transkrip nilai asli & ijazah (bukan SKL sementara) dengan **IPK minimal 2,80** (Tenaga Kependidikan & Teknis) dari PT/Prodi terakreditasi BAN-PT/LAM saat kelulusan, digabung dalam 1 PDF.
+  2. Scan berwarna Surat Lamaran & Pernyataan (diunduh dari SSCASN, tanda tangan basah/elektronik + meterai/e-meterai Rp 10.000,-).
+  3. **Tanpa syarat TOEFL/IELTS, tanpa syarat tinggi badan/BMI, SKB murni CAT BKN**, dan ikatan pengabdian minimal **5 tahun** (tidak pindah instansi/mutasi antar satker).
+
+**Daftar Lengkap Unit / Lokasi Penempatan (3 unit / 3 baris kebutuhan):**
+
+| No | Ref. PDF | Unit Kerja / Lokasi Penempatan | Jenis Formasi | Kuota | Prodi Pesaing Unit | Rentang Gaji (PDF) |
+|---:|---|---|---|---:|---|---|
+| 1 | Lamp. II No. 989 | Kemdiktisaintek \| Politeknik Negeri Jakarta \| Jurusan Teknik Informatika dan Komputer | UMUM | **1** | **2 prodi** | Rp 2.485.900 – Rp 5.996.300 |
+| 2 | Lamp. II No. 6200 | Kemdiktisaintek \| Universitas Tanjungpura \| Fakultas Matematika dan Ilmu Pengetahuan Alam \| Laboratorium Rekayasa Sistem Komputer | UMUM | **1** | 4 prodi | Rp 2.485.900 – Rp 5.996.300 |
+| 3 | Lamp. II No. 6205 | Kemdiktisaintek \| Universitas Tanjungpura \| Fakultas Keguruan dan Ilmu Pendidikan \| Laboratorium Komputer | UMUM | **1** | 6 prodi | Rp 2.485.900 – Rp 5.996.300 |
+
+#### 1.2.28. Kementerian Pendidikan Tinggi, Sains, dan Teknologi (Kemdiktisaintek) *(BARU PDF Resmi `4471/DST/A3/KP.01.00/2026`)* — Penata Laksana Barang Terampil (1 Kuota)
+
+- **Rentang Penghasilan (PDF Resmi):** Rp 2.485.900 s.d. Rp 5.996.300
+- **Batas Usia:** 18 – 35 tahun (per tanggal pendaftaran daring di SSCASN)
+- **Uraian Tugas (*Jobdesc*):** Melaksanakan kegiatan Pengelolaan Barang Milik Negara/Daerah (BMN/D).
+- **Seluruh Prodi Pesaing (3 prodi):** `D-III ADMINISTRASI BISNIS`, `D-III AKUNTANSI`, `D-III TEKNOLOGI INFORMASI`
+- **Persyaratan Unggah Dokumen & Ketentuan Khusus (PDF Resmi `4471/DST/A3/KP.01.00/2026` — Lampiran II Unit Utama/PTN/LLDIKTI):**
+  1. Transkrip nilai asli & ijazah (bukan SKL sementara) dengan **IPK minimal 2,80** (Tenaga Kependidikan & Teknis) dari PT/Prodi terakreditasi BAN-PT/LAM saat kelulusan, digabung dalam 1 PDF.
+  2. Scan berwarna Surat Lamaran & Pernyataan (diunduh dari SSCASN, tanda tangan basah/elektronik + meterai/e-meterai Rp 10.000,-).
+  3. **Tanpa syarat TOEFL/IELTS, tanpa syarat tinggi badan/BMI, SKB murni CAT BKN**, dan ikatan pengabdian minimal **5 tahun** (tidak pindah instansi/mutasi antar satker).
+
+**Daftar Lengkap Unit / Lokasi Penempatan (1 unit / 1 baris kebutuhan):**
+
+| No | Ref. PDF | Unit Kerja / Lokasi Penempatan | Jenis Formasi | Kuota | Prodi Pesaing Unit | Rentang Gaji (PDF) |
+|---:|---|---|---|---:|---|---|
+| 1 | Lamp. II No. 1132 | Kemdiktisaintek \| Politeknik Negeri Madiun \| Bagian Perencanaan, Keuangan, dan Umum \| Subbagian Umum | UMUM | **1** | **3 prodi** | Rp 2.485.900 – Rp 5.996.300 |
+
+#### 1.2.29. Kementerian Pendidikan Tinggi, Sains, dan Teknologi (Kemdiktisaintek) *(BARU PDF Resmi `4471/DST/A3/KP.01.00/2026`)* — PENGOLAH DATA DAN INFORMASI (1 Kuota)
+
+- **Rentang Penghasilan (PDF Resmi):** Rp 2.785.700 s.d. Rp 6.700.850
+- **Batas Usia:** 18 – 35 tahun (per tanggal pendaftaran daring di SSCASN)
+- **Uraian Tugas (*Jobdesc*):** Melaksanakan kegiatan pengumpulan, pengolahan, verifikasi, dan penyajian data serta informasi sesuai prosedur yang berlaku.
+- **Seluruh Prodi Pesaing (10 prodi):** `D-III ADMINISTRASI`, `D-III ILMU KOMPUTER`, `D-III INFORMATIKA`, `D-III MANAJEMEN`, `D-III PEMERINTAHAN`, `D-III SISTEM INFORMASI`, `D-III STATISTIKA`, `D-III TEKNIK INFORMATIKA`, `D-III TEKNIK KOMPUTER`, `D-III TEKNOLOGI INFORMASI`
+- **Persyaratan Unggah Dokumen & Ketentuan Khusus (PDF Resmi `4471/DST/A3/KP.01.00/2026` — Lampiran II Unit Utama/PTN/LLDIKTI):**
+  1. Transkrip nilai asli & ijazah (bukan SKL sementara) dengan **IPK minimal 2,80** (Tenaga Kependidikan & Teknis) dari PT/Prodi terakreditasi BAN-PT/LAM saat kelulusan, digabung dalam 1 PDF.
+  2. Scan berwarna Surat Lamaran & Pernyataan (diunduh dari SSCASN, tanda tangan basah/elektronik + meterai/e-meterai Rp 10.000,-).
+  3. **Tanpa syarat TOEFL/IELTS, tanpa syarat tinggi badan/BMI, SKB murni CAT BKN**, dan ikatan pengabdian minimal **5 tahun** (tidak pindah instansi/mutasi antar satker).
+
+**Daftar Lengkap Unit / Lokasi Penempatan (1 unit / 1 baris kebutuhan):**
+
+| No | Ref. PDF | Unit Kerja / Lokasi Penempatan | Jenis Formasi | Kuota | Prodi Pesaing Unit | Rentang Gaji (PDF) |
+|---:|---|---|---|---:|---|---|
+| 1 | Lamp. II No. 67 | Kemdiktisaintek \| Direktorat Jenderal Riset dan Pengembangan \| Direktorat Bina Talenta Penelitian dan Pengembangan \| Subbagian Tata Usaha | UMUM | **1** | 10 prodi | Rp 2.785.700 – Rp 6.700.850 |
+
 ---
 
 ## 2. Formasi `D-IV Teknologi Rekayasa Perangkat Lunak (TRPL)`
 
-> **Ringkasan 100% Live SSCASN (2 Des 2026 pukul 09.00 WIB):** **6 Instansi aktif** · **8 Jabatan** · **186 Baris Formasi** · **240 Kuota** (**229 Umum**, **11 Khusus** *[1 Cumlaude, 6 Disabilitas, 4 Putra/Putri Papua]*)  
-> **Verifikasi Final 2 Des 2026:** **Kemendukbangga / BKKBN** (`1` kuota) resmi tayang kembali live di SSCASN. Sementara itu, seluruh **6 instansi pusat baru yang masuk live SSCASN** (**Kemenimipas**, **BIN**, **BPS**, **Kemendikdasmen**, **Kemenkes**, dan **Kemenag**) **terkonfirmasi final `0` formasi `D-IV TRPL`**:
-> - **Kemenimipas:** 9 formasi *Pranata Komputer Ahli Pertama* hanya mencantumkan `D-IV TEKNOLOGI INFORMASI | S-1 TEKNOLOGI INFORMASI` (**tanpa `D-IV TRPL`**).
-> - **BIN:** Kualifikasi D-IV IT hanya mencantumkan `D-IV Informatika`, `D-IV Sistem Informasi`, dan `D-IV Teknik Informatika` (**tanpa `D-IV TRPL`**).
-> - **BPS:** Seluruh 283 formasi *Pranata Komputer Ahli Pertama* tidak mencantumkan `D-IV TEKNOLOGI REKAYASA PERANGKAT LUNAK`.
-> - Sisa potensi tambahan `D-IV TRPL` kini hanya tinggal dari **2 instansi**: **Kemdiktisaintek** *(target tayang 3 Des 2026)* dan **Kemenpora**.
+> **Ringkasan Terverifikasi (7 Des 2026 pukul 13.00 WIB):** **7 Instansi aktif** *(6 live SSCASN + 1 PDF resmi Kemdiktisaintek)* · **13 Jabatan** *(8 live + 5 PDF)* · **197 Baris Formasi** *(186 live SSCASN + 11 baris PDF Kemdiktisaintek)* · **256 Kuota** (**245 Umum**, **11 Khusus** *[1 Cumlaude, 6 Disabilitas, 4 Putra/Putri Papua]*)  
+> **Pembaruan 7 Des 2026:** **Kemdiktisaintek** resmi merilis PDF `4471/DST/A3/KP.01.00/2026` (429 hal.) yang membuka **`+16` kuota baru `D-IV TRPL` (100% Umum)** pada **5 jabatan / 11 unit**, termasuk dua temuan paling menonjol di CPNS 2026 sejauh ini:
+> - **EKSKLUSIF 1 PRODI TUNGGAL `D-IV TRPL`:** *Pranata Laboratorium Pendidikan Ahli Pertama* di **Politeknik Negeri Padang** (1 kursi Umum, **tanpa pesaing S-1/D-IV lain sama sekali**, IPK ≥ 2,80, tanpa TOEFL, SKB murni CAT) serta *Arsiparis Ahli Pertama* **Politeknik Negeri Padang** (1 kursi, **cuma 2 prodi**).
+> - **GAJI TERTINGGI `D-IV TRPL` (Rp 9,88 jt – 11,67 jt):** *Pranata Laboratorium Pendidikan Ahli Pertama* di **7 lokasi SMA Unggul Garuda Baru** (7 kursi Umum @1 kursi/lokasi; wajib **IELTS ≥ 5,5 / TOEFL iBT ≥ 51 / PTE ≥ 45,4**, bersedia tinggal di asrama, dan SKB CAT 80% + Psikotes 10% [gugur] + Wawancara 10%).
+> - **Pusat Jakarta tanpa TOEFL:** *Pranata Komputer Ahli Pertama* di **Pusdatin Setjen Kemdiktisaintek** (**5 kursi Umum**, 21 prodi) & *Penelaah Teknis Kebijakan* di **Inspektorat Jenderal** (**2 kursi Umum**, 29 prodi).
+> - *(Catatan khusus lulusan S-2: Lampiran II Kemdiktisaintek juga memuat 8 baris **Dosen Asisten Ahli** berjenjang **S-2** yang menerima ijazah dasar `(BASIC D-IV TEKNOLOGI REKAYASA PERANGKAT LUNAK)` — tidak dimasukkan ke hitungan 16 kuota jenjang D-IV di atas.)*
+> - Sisa potensi tambahan `D-IV TRPL` kini tinggal dari **1 instansi terakhir**: **Kemenpora**.
 
 ### 2.1 Tabel Rekapitulasi per Instansi & Jabatan
 
-| No | Instansi | Jabatan | Total | Umum | Cumlaude | Disabilitas | Papua | Unit/Lokasi | Prodi Pesaing | Rentang Gaji (SSCASN) | Usia | Syarat Khusus (SSCASN / PDF Resmi) |
+| No | Instansi | Jabatan | Total | Umum | Cumlaude | Disabilitas | Papua | Unit/Lokasi | Prodi Pesaing | Rentang Gaji (SSCASN / PDF) | Usia | Syarat Khusus (SSCASN / PDF Resmi) |
 |---:|---|---|---:|---:|---:|---:|---:|---:|---:|---|---|---|
 | 1 | **Kementerian Kehutanan** | Arsiparis Ahli Pertama | **102** | 97 | 0 | 2 | 3 | 81 | 350 prodi | Rp 2,79 jt – 8,00 jt | 18–35 th | Akta Lahir (jalur Papua); Suket Kepala Desa/Suku (jalur Papua) |
 | 2 | **Kepolisian Negara** | Pranata Komputer Ahli Pertama | **52** | 51 | 1 | 0 | 0 | 49 | 10–15 prodi | Rp 5,50 jt – 7,50 jt | 18–35 th | SKCK (berkelakuan baik); Surat Dokter Tinggi/Berat/BMI (dr. PNS/Fasyankes Pemerintah) |
 | 3 | **Kementerian Kehutanan** | Pranata Hubungan Masyarakat Ahli Pertama | **41** | 40 | 0 | 0 | 1 | 29 | 101 prodi | Rp 2,79 jt – 8,00 jt | 18–35 th | Akta Lahir (jalur Papua); Suket Kepala Desa/Suku (jalur Papua) |
 | 4 | **Badan Gizi Nasional** | Pranata Komputer Ahli Pertama | **26** | 26 | 0 | 0 | 0 | 3 | 9 prodi | Rp 6,90 jt – 8,73 jt | 18–35 th | Surat Pernyataan Kesediaan Penempatan |
 | 5 | **Kementerian Kehutanan** | Pranata Komputer Ahli Pertama | **15** | 11 | 0 | 4 | 0 | 10 | 28 prodi | Rp 2,79 jt – 8,00 jt | 18–35 th | Standar SSCASN *(tanpa TOEFL/BMI)* |
-| 6 | **Kementerian Kelautan dan Perikanan** | Perencana Ahli Pertama | **2** | 2 | 0 | 0 | 0 | 1 | 4 prodi | Rp 8,00 jt – 8,50 jt | 18–35 th | Standar SSCASN *(tanpa TOEFL/BMI)* |
-| 7 | **Kemendukbangga / BKKBN** | Pranata Komputer Ahli Pertama | **1** | 1 | 0 | 0 | 0 | 1 | 24 prodi | Rp 2,79 jt – 9,02 jt | 18–35 th | TOEFL (ITP/prediction) ≥ 450 atau IELTS ≥ 5.0 (kecuali Papua) |
-| 8 | **Kementerian Pertanian** | Pranata Komputer Ahli Pertama | **1** | 1 | 0 | 0 | 0 | 1 | 10 prodi | Rp 2,79 jt – 7,38 jt | 18–35 th | IPK ≥ 3,00; standar SSCASN *(tanpa TOEFL/BMI)* |
+| 6 | **Kemdiktisaintek** *(BARU PDF 3 Des)* | Pranata Laboratorium Pendidikan Ahli Pertama *(SMA Unggul Garuda Baru)* | **7** | 7 | 0 | 0 | 0 | 7 | 29 prodi | **Rp 9,88 jt – 11,67 jt** | 18–35 th | IPK ≥ 2,80; **wajib IELTS ≥ 5,5 / TOEFL iBT ≥ 51 / PTE ≥ 45,4**; bersedia tinggal di asrama; SKB CAT 80% + Psikotes 10% (gugur) + Wawancara 10% |
+| 7 | **Kemdiktisaintek** *(BARU PDF 3 Des)* | Pranata Komputer Ahli Pertama *(Pusdatin Setjen)* | **5** | 5 | 0 | 0 | 0 | 1 | 21 prodi | Rp 2,79 jt – 7,38 jt | 18–35 th | IPK ≥ 2,80; tanpa TOEFL/BMI; SKB murni CAT; ikatan pengabdian 5 th |
+| 8 | **Kementerian Kelautan dan Perikanan** | Perencana Ahli Pertama | **2** | 2 | 0 | 0 | 0 | 1 | 4 prodi | Rp 8,00 jt – 8,50 jt | 18–35 th | Standar SSCASN *(tanpa TOEFL/BMI)* |
+| 9 | **Kemdiktisaintek** *(BARU PDF 3 Des)* | PENELAAH TEKNIS KEBIJAKAN *(Inspektorat Jenderal)* | **2** | 2 | 0 | 0 | 0 | 1 | 29 prodi | Rp 2,79 jt – 6,70 jt | 18–35 th | IPK ≥ 2,80; tanpa TOEFL/BMI; SKB murni CAT; ikatan pengabdian 5 th |
+| 10 | **Kemendukbangga / BKKBN** | Pranata Komputer Ahli Pertama | **1** | 1 | 0 | 0 | 0 | 1 | 24 prodi | Rp 2,79 jt – 9,02 jt | 18–35 th | TOEFL (ITP/prediction) ≥ 450 atau IELTS ≥ 5.0 (kecuali Papua) |
+| 11 | **Kementerian Pertanian** | Pranata Komputer Ahli Pertama | **1** | 1 | 0 | 0 | 0 | 1 | 10 prodi | Rp 2,79 jt – 7,38 jt | 18–35 th | IPK ≥ 3,00; standar SSCASN *(tanpa TOEFL/BMI)* |
+| 12 | **Kemdiktisaintek** *(BARU PDF 3 Des)* | Arsiparis Ahli Pertama *(Politeknik Negeri Padang)* | **1** | 1 | 0 | 0 | 0 | 1 | **2 prodi** | Rp 2,79 jt – 7,38 jt | 18–35 th | IPK ≥ 2,80; tanpa TOEFL/BMI; SKB murni CAT; ikatan pengabdian 5 th |
+| 13 | **Kemdiktisaintek** *(BARU PDF 3 Des)* | Pranata Laboratorium Pendidikan Ahli Pertama *(Politeknik Negeri Padang)* | **1** | 1 | 0 | 0 | 0 | 1 | **1 prodi tunggal!** | Rp 2,79 jt – 7,38 jt | 18–35 th | IPK ≥ 2,80; tanpa TOEFL/BMI; SKB murni CAT; ikatan pengabdian 5 th |
 
 ### 2.2 Rincian Detail Lengkap per Instansi, Jabatan, Syarat & Seluruh Lokasi Penempatan
 
@@ -1009,6 +1149,99 @@ Per **2 Desember 2026 pukul 09.00 WIB**, API live resmi SSCASN BKN telah **pulih
 |---:|---|---|---:|---|---|
 | 1 | Kementerian Pertanian \| BADAN PERAKITAN DAN MODERNISASI PERTANIAN \| BALAI BESAR PERAKITAN DAN MODERNISASI SUMBER DAYA LAHAN PERTANIAN | UMUM | **1** | 10 prodi | Rp 2.785.700 – Rp 7.380.850 |
 
+#### 2.2.9. Kementerian Pendidikan Tinggi, Sains, dan Teknologi (Kemdiktisaintek) *(BARU PDF Resmi `4471/DST/A3/KP.01.00/2026`)* — Pranata Laboratorium Pendidikan Ahli Pertama — SMA Unggul Garuda Baru (7 Kuota)
+
+- **Rentang Penghasilan (PDF Resmi):** Rp 9.880.850 s.d. Rp 11.670.350
+- **Batas Usia:** 18 – 35 tahun (per tanggal pendaftaran daring di SSCASN)
+- **Uraian Tugas (*Jobdesc*):** Melaksanakan pengelolaan, perencanaan kegiatan, pengoperasian instrumen, penyiapan bahan praktikum dan riset ilmiah peserta didik, pemeliharaan peralatan, serta penerapan standar keselamatan dan kesehatan kerja (K3) di laboratorium sains dan teknologi SMA Unggul Garuda Baru.
+- **Seluruh Prodi Pesaing (29 prodi):** `D-IV TEKNIK KOMPUTER`, `D-IV TEKNIK KOMPUTER DAN JARINGAN`, `D-IV TEKNIK MEKATRONIKA`, `D-IV TEKNIK MULTIMEDIA`, `D-IV TEKNIK MULTIMEDIA DAN JARINGAN`, `D-IV TEKNIK MULTIMEDIA DIGITAL`, `D-IV TEKNOLOGI GAME`, `D-IV TEKNOLOGI GRAFIKA`, `D-IV TEKNOLOGI INFORMATIKA MULTIMEDIA DIGITAL`, `D-IV TEKNOLOGI JARINGAN`, `D-IV TEKNOLOGI JARINGAN TELEKOMUNIKASI`, `D-IV TEKNOLOGI MEKATRONIKA`, `D-IV TEKNOLOGI PERMAINAN`, `D-IV TEKNOLOGI REKAYASA INTERNET`, `D-IV TEKNOLOGI REKAYASA KOMPUTER`, `D-IV TEKNOLOGI REKAYASA KOMPUTER JARINGAN`, `D-IV TEKNOLOGI REKAYASA PERANGKAT LUNAK`, `S-1 DESAIN KOMUNIKASI VISUAL`, `S-1 MEKATRONIKA`, `S-1 PENDIDIKAN TEKNIK MEKATRONIKA`, `S-1 PENDIDIKAN TEKNOLOGI INFORMASI`, `S-1 REKAYASA PERANGKAT LUNAK`, `S-1 SAINS DATA`, `S-1 SISTEM INFORMASI`, `S-1 TEKNIK INFORMATIKA`, `S-1 TEKNIK KOMPUTER`, `S-1 TEKNIK MEKATRONIKA`, `S-1 TEKNIK PERANGKAT LUNAK`, `S-1 TEKNOLOGI REKAYASA PERANGKAT LUNAK`
+- **Persyaratan Unggah Dokumen & Ketentuan Khusus (PDF Resmi `4471/DST/A3/KP.01.00/2026` — SMA Unggul Garuda Baru):**
+  1. Transkrip nilai asli & ijazah (bukan SKL sementara) dengan **IPK minimal 2,80** (Tenaga Kependidikan) dari PT/Prodi terakreditasi BAN-PT/LAM saat kelulusan, digabung dalam 1 PDF.
+  2. Scan berwarna Surat Lamaran & Pernyataan (diunduh dari SSCASN, tanda tangan basah/elektronik + meterai/e-meterai Rp 10.000,-).
+  3. **Wajib Sertifikat Bahasa Inggris Aktif:** skor minimal **IELTS ≥ 5,5**, **TOEFL iBT ≥ 51**, atau **PTE Academic ≥ 45,4** (diunggah di kolom sertifikat bahasa asing).
+  4. **Bersedia bertempat tinggal di lingkungan sekolah berasrama** dan ikatan pengabdian minimal **5 tahun** (tidak pindah instansi/mutasi antar satker).
+  5. **Tahapan SKB:** SKB CAT BKN (**80%**) + SKB Tambahan **Psikotes (10%, menggugurkan — wajib direkomendasikan)** + **Wawancara (10%, tidak menggugurkan)**.
+
+**Daftar Lengkap Unit / Lokasi Penempatan (7 unit / 7 baris kebutuhan):**
+
+| No | Ref. PDF | Unit Kerja / Lokasi Penempatan | Jenis Formasi | Kuota | Prodi Pesaing Unit | Rentang Gaji (PDF) |
+|---:|---|---|---|---:|---|---|
+| 1 | Lamp. I No. 209 | Kemdiktisaintek \| SMA Unggul Garuda Belitung Timur, Provinsi Kepulauan Bangka Belitung | UMUM | **1** | 29 prodi | Rp 9.880.850 – Rp 11.670.350 |
+| 2 | Lamp. I No. 210 | Kemdiktisaintek \| SMA Unggul Garuda Timor Tengah Selatan, Provinsi Nusa Tenggara Timur | UMUM | **1** | 29 prodi | Rp 9.880.850 – Rp 11.670.350 |
+| 3 | Lamp. I No. 211 | Kemdiktisaintek \| SMA Unggul Garuda Konawe Selatan, Provinsi Sulawesi Tenggara | UMUM | **1** | 29 prodi | Rp 9.880.850 – Rp 11.670.350 |
+| 4 | Lamp. I No. 212 | Kemdiktisaintek \| SMA Unggul Garuda Bulungan, Provinsi Kalimantan Utara | UMUM | **1** | 29 prodi | Rp 9.880.850 – Rp 11.670.350 |
+| 5 | Lamp. I No. 213 | Kemdiktisaintek \| SMA Unggul Garuda Manokwari, Provinsi Papua Barat | UMUM | **1** | 29 prodi | Rp 9.880.850 – Rp 11.670.350 |
+| 6 | Lamp. I No. 214 | Kemdiktisaintek \| SMA Unggul Garuda Rejang Lebong, Provinsi Bengkulu | UMUM | **1** | 29 prodi | Rp 9.880.850 – Rp 11.670.350 |
+| 7 | Lamp. I No. 215 | Kemdiktisaintek \| SMA Unggul Garuda Mempawah, Provinsi Kalimantan Barat | UMUM | **1** | 29 prodi | Rp 9.880.850 – Rp 11.670.350 |
+
+#### 2.2.10. Kementerian Pendidikan Tinggi, Sains, dan Teknologi (Kemdiktisaintek) *(BARU PDF Resmi `4471/DST/A3/KP.01.00/2026`)* — Pranata Komputer Ahli Pertama (5 Kuota)
+
+- **Rentang Penghasilan (PDF Resmi):** Rp 2.785.700 s.d. Rp 7.380.850
+- **Batas Usia:** 18 – 35 tahun (per tanggal pendaftaran daring di SSCASN)
+- **Uraian Tugas (*Jobdesc*):** Melaksanakan kegiatan teknologi informasi berbasis komputer yang meliputi tata kelola dan tata laksana teknologi informasi.
+- **Seluruh Prodi Pesaing (21 prodi):** `D-IV ILMU KOMPUTER`, `D-IV KEAMANAN SISTEM INFORMASI`, `D-IV MANAJEMEN INFORMATIKA`, `D-IV REKAYASA KEAMANAN SIBER`, `D-IV REKAYASA KOMPUTER JARINGAN`, `D-IV REKAYASA PERANGKAT LUNAK`, `D-IV SISTEM INFORMASI`, `D-IV TEKNIK INFORMATIKA`, `D-IV TEKNIK KOMPUTER`, `D-IV TEKNOLOGI INFORMASI`, `D-IV TEKNOLOGI REKAYASA KOMPUTER`, `D-IV TEKNOLOGI REKAYASA KOMPUTER JARINGAN`, `D-IV TEKNOLOGI REKAYASA PERANGKAT LUNAK`, `S-1 ILMU KOMPUTER`, `S-1 INFORMATIKA`, `S-1 KECERDASAN BUATAN`, `S-1 REKAYASA PERANGKAT LUNAK`, `S-1 SISTEM INFORMASI`, `S-1 TEKNIK INFORMATIKA`, `S-1 TEKNIK KOMPUTER`, `S-1 TEKNOLOGI INFORMASI`
+- **Persyaratan Unggah Dokumen & Ketentuan Khusus (PDF Resmi `4471/DST/A3/KP.01.00/2026` — Lampiran II Unit Utama/PTN/LLDIKTI):**
+  1. Transkrip nilai asli & ijazah (bukan SKL sementara) dengan **IPK minimal 2,80** (Tenaga Kependidikan & Teknis) dari PT/Prodi terakreditasi BAN-PT/LAM saat kelulusan, digabung dalam 1 PDF.
+  2. Scan berwarna Surat Lamaran & Pernyataan (diunduh dari SSCASN, tanda tangan basah/elektronik + meterai/e-meterai Rp 10.000,-).
+  3. **Tanpa syarat TOEFL/IELTS, tanpa syarat tinggi badan/BMI, SKB murni CAT BKN**, dan ikatan pengabdian minimal **5 tahun** (tidak pindah instansi/mutasi antar satker).
+
+**Daftar Lengkap Unit / Lokasi Penempatan (1 unit / 1 baris kebutuhan):**
+
+| No | Ref. PDF | Unit Kerja / Lokasi Penempatan | Jenis Formasi | Kuota | Prodi Pesaing Unit | Rentang Gaji (PDF) |
+|---:|---|---|---|---:|---|---|
+| 1 | Lamp. II No. 1607 | Kemdiktisaintek \| Sekretariat Jenderal \| Pusat Data dan Teknologi Informasi \| Bidang Tata Kelola Sistem Pemerintahan Berbasis Elektronik dan Transformasi Digital | UMUM | **5** | 21 prodi | Rp 2.785.700 – Rp 7.380.850 |
+
+#### 2.2.11. Kementerian Pendidikan Tinggi, Sains, dan Teknologi (Kemdiktisaintek) *(BARU PDF Resmi `4471/DST/A3/KP.01.00/2026`)* — PENELAAH TEKNIS KEBIJAKAN (2 Kuota)
+
+- **Rentang Penghasilan (PDF Resmi):** Rp 2.785.700 s.d. Rp 6.700.850
+- **Batas Usia:** 18 – 35 tahun (per tanggal pendaftaran daring di SSCASN)
+- **Uraian Tugas (*Jobdesc*):** Melaksanakan dukungan teknis dalam rangka penyiapan bahan, penelaahan, dan analisis kebijakan.
+- **Seluruh Prodi Pesaing (29 prodi):** `D-IV ILMU KOMPUTER`, `D-IV KEAMANAN SISTEM INFORMASI`, `D-IV KOMPUTER`, `D-IV MANAJEMEN INFORMATIKA`, `D-IV REKAYASA KEAMANAN SIBER`, `D-IV REKAYASA PERANGKAT LUNAK`, `D-IV SAINS DATA TERAPAN`, `D-IV SISTEM INFORMASI`, `D-IV TEKNIK INFORMATIKA`, `D-IV TEKNIK KOMPUTER`, `D-IV TEKNIK KOMPUTER DAN JARINGAN`, `D-IV TEKNOLOGI INFORMASI`, `D-IV TEKNOLOGI REKAYASA KOMPUTER`, `D-IV TEKNOLOGI REKAYASA KOMPUTER JARINGAN`, `D-IV TEKNOLOGI REKAYASA PERANGKAT LUNAK`, `S-1 ILMU INFORMATIKA`, `S-1 ILMU KOMPUTER`, `S-1 INFORMATIKA`, `S-1 KOMPUTER`, `S-1 REKAYASA KOMPUTER`, `S-1 REKAYASA PERANGKAT LUNAK`, `S-1 REKAYASA SISTEM KOMPUTER`, `S-1 SAINS DATA`, `S-1 SISTEM DAN TEKNOLOGI INFORMASI`, `S-1 SISTEM INFORMASI`, `S-1 SISTEM KOMPUTER`, `S-1 TEKNIK INFORMATIKA`, `S-1 TEKNIK KOMPUTER`, `S-1 TEKNOLOGI INFORMASI`
+- **Persyaratan Unggah Dokumen & Ketentuan Khusus (PDF Resmi `4471/DST/A3/KP.01.00/2026` — Lampiran II Unit Utama/PTN/LLDIKTI):**
+  1. Transkrip nilai asli & ijazah (bukan SKL sementara) dengan **IPK minimal 2,80** (Tenaga Kependidikan & Teknis) dari PT/Prodi terakreditasi BAN-PT/LAM saat kelulusan, digabung dalam 1 PDF.
+  2. Scan berwarna Surat Lamaran & Pernyataan (diunduh dari SSCASN, tanda tangan basah/elektronik + meterai/e-meterai Rp 10.000,-).
+  3. **Tanpa syarat TOEFL/IELTS, tanpa syarat tinggi badan/BMI, SKB murni CAT BKN**, dan ikatan pengabdian minimal **5 tahun** (tidak pindah instansi/mutasi antar satker).
+
+**Daftar Lengkap Unit / Lokasi Penempatan (1 unit / 1 baris kebutuhan):**
+
+| No | Ref. PDF | Unit Kerja / Lokasi Penempatan | Jenis Formasi | Kuota | Prodi Pesaing Unit | Rentang Gaji (PDF) |
+|---:|---|---|---|---:|---|---|
+| 1 | Lamp. II No. 1655 | Kemdiktisaintek \| Inspektorat Jenderal \| Sekretariat Inspektorat Jenderal \| Bagian Fasilitasi Tindak Lanjut Pelaporan Hasil Pengawasan | UMUM | **2** | 29 prodi | Rp 2.785.700 – Rp 6.700.850 |
+
+#### 2.2.12. Kementerian Pendidikan Tinggi, Sains, dan Teknologi (Kemdiktisaintek) *(BARU PDF Resmi `4471/DST/A3/KP.01.00/2026`)* — Arsiparis Ahli Pertama (1 Kuota)
+
+- **Rentang Penghasilan (PDF Resmi):** Rp 2.785.700 s.d. Rp 7.380.850
+- **Batas Usia:** 18 – 35 tahun (per tanggal pendaftaran daring di SSCASN)
+- **Uraian Tugas (*Jobdesc*):** Melaksanakan kegiatan pengelolaan arsip dinamis, pengelolaan arsip statis, pembinaan kearsipan, serta pengolahan dan penyajian arsip menjadi informasi.
+- **Seluruh Prodi Pesaing (2 prodi):** `D-IV TEKNOLOGI REKAYASA PERANGKAT LUNAK`, `S-1 EKONOMI SYARIAH`
+- **Persyaratan Unggah Dokumen & Ketentuan Khusus (PDF Resmi `4471/DST/A3/KP.01.00/2026` — Lampiran II Unit Utama/PTN/LLDIKTI):**
+  1. Transkrip nilai asli & ijazah (bukan SKL sementara) dengan **IPK minimal 2,80** (Tenaga Kependidikan & Teknis) dari PT/Prodi terakreditasi BAN-PT/LAM saat kelulusan, digabung dalam 1 PDF.
+  2. Scan berwarna Surat Lamaran & Pernyataan (diunduh dari SSCASN, tanda tangan basah/elektronik + meterai/e-meterai Rp 10.000,-).
+  3. **Tanpa syarat TOEFL/IELTS, tanpa syarat tinggi badan/BMI, SKB murni CAT BKN**, dan ikatan pengabdian minimal **5 tahun** (tidak pindah instansi/mutasi antar satker).
+
+**Daftar Lengkap Unit / Lokasi Penempatan (1 unit / 1 baris kebutuhan):**
+
+| No | Ref. PDF | Unit Kerja / Lokasi Penempatan | Jenis Formasi | Kuota | Prodi Pesaing Unit | Rentang Gaji (PDF) |
+|---:|---|---|---|---:|---|---|
+| 1 | Lamp. II No. 1295 | Kemdiktisaintek \| Politeknik Negeri Padang \| Bagian Keuangan dan Umum \| Sub Bagian Umum | UMUM | **1** | **2 prodi** | Rp 2.785.700 – Rp 7.380.850 |
+
+#### 2.2.13. Kementerian Pendidikan Tinggi, Sains, dan Teknologi (Kemdiktisaintek) *(BARU PDF Resmi `4471/DST/A3/KP.01.00/2026`)* — Pranata Laboratorium Pendidikan Ahli Pertama (PTN — Politeknik Negeri Padang) (1 Kuota)
+
+- **Rentang Penghasilan (PDF Resmi):** Rp 2.785.700 s.d. Rp 7.380.850
+- **Batas Usia:** 18 – 35 tahun (per tanggal pendaftaran daring di SSCASN)
+- **Uraian Tugas (*Jobdesc*):** Melaksanakan kegiatan pengelolaan laboratorium yang meliputi perencanaan, pengoperasian peralatan dan penggunaan bahan, pemeliharaan/perawatan peralatan dan bahan, pengevaluasian sistem kerja, dan pengembangan kegiatan laboratorium.
+- **Seluruh Prodi Pesaing (HANYA 1 PRODI TUNGGAL!):** `D-IV TEKNOLOGI REKAYASA PERANGKAT LUNAK`
+- **Persyaratan Unggah Dokumen & Ketentuan Khusus (PDF Resmi `4471/DST/A3/KP.01.00/2026` — Lampiran II Unit Utama/PTN/LLDIKTI):**
+  1. Transkrip nilai asli & ijazah (bukan SKL sementara) dengan **IPK minimal 2,80** (Tenaga Kependidikan & Teknis) dari PT/Prodi terakreditasi BAN-PT/LAM saat kelulusan, digabung dalam 1 PDF.
+  2. Scan berwarna Surat Lamaran & Pernyataan (diunduh dari SSCASN, tanda tangan basah/elektronik + meterai/e-meterai Rp 10.000,-).
+  3. **Tanpa syarat TOEFL/IELTS, tanpa syarat tinggi badan/BMI, SKB murni CAT BKN**, dan ikatan pengabdian minimal **5 tahun** (tidak pindah instansi/mutasi antar satker).
+
+**Daftar Lengkap Unit / Lokasi Penempatan (1 unit / 1 baris kebutuhan):**
+
+| No | Ref. PDF | Unit Kerja / Lokasi Penempatan | Jenis Formasi | Kuota | Prodi Pesaing Unit | Rentang Gaji (PDF) |
+|---:|---|---|---|---:|---|---|
+| 1 | Lamp. II No. 1301 | Kemdiktisaintek \| Politeknik Negeri Padang \| Jurusan Teknologi Informasi \| Program Studi D-III Teknik Komputer | UMUM | **1** | **1 prodi tunggal** | Rp 2.785.700 – Rp 7.380.850 |
+
 > **Verifikasi Final Live SSCASN (2 Des 2026) — BPS, Kemenimipas, BIN, Kemendikdasmen, Kemenkes & Kemenag (`0` formasi `D-IV TRPL`):**  
 > - **BPS (`135` baris, `7.285` kuota):** Seluruh **283 formasi Pranata Komputer Ahli Pertama** BPS hanya membuka kualifikasi `D-IV Teknik Informatika / Manajemen Informatika / Manajemen Informasi / Matematika / Ilmu Komputer / Teknik Komputer / Teknik Elektro / DKV / Sistem Informasi / Statistika / Sains Data Terapan / Teknik Geomatika / Teknik Geodesi / Pendidikan TI / Pendidikan Komputer / Pendidikan TIF / Teknologi Informasi / Informatika / Teknik Sipil` beserta padanan S-1 — **tidak memasukkan `D-IV TEKNOLOGI REKAYASA PERANGKAT LUNAK`**.  
 > - **Kemenimipas (`206` baris, `10.629` kuota):** 9 formasi *Pranata Komputer Ahli Pertama* hanya mencantumkan `D-IV TEKNOLOGI INFORMASI | S-1 TEKNOLOGI INFORMASI` (**tidak memasukkan `D-IV TRPL`**).  
@@ -1026,15 +1259,16 @@ Per **2 Desember 2026 pukul 09.00 WIB**, API live resmi SSCASN BKN telah **pulih
 | Peringkat Peluang | Instansi | Formasi Instansi 2024 | Pelamar Submit 2024 (BKN) | Rasio Instansi 2024 | Total Instansi 2026 *(Perubahan)* | Kuota `D-III TI` 2026 *(Umum)* | Jabatan & Prodi Pesaing 2026 | Rentang Gaji 2026 | Filter Masuk & Rekomendasi |
 |---:|---|---:|---:|---:|---|---:|---|---|---|
 | **#1 (Terbaik / Kuota Jumbo IT)** | **Kejaksaan RI** | 9.694 | 80.929 | **1 : 8,3** *(Sangat Longgar)* | 1.660 *(0,17×)* | **520** *(470 Umum)* | Pranata Komputer Terampil (**4 prodi** D-III IT murni, 1 kolam besar) | Rp 7,08 – 7,64 jt | **Wajib TOEFL min. 400 + IPK ≥ 3,00 + Tinggi 160/155 cm & BMI 18,5–28.** Filter awal memangkas pesaing & prodi hanya 4 D-III IT; peluang statistik tertinggi bila memenuhi syarat fisik & TOEFL. |
-| **#2 (BARU / 1 Prodi Tunggal!)** | **Kemenimipas** *(2024: Kemenkumham; BARU Live 2 Des)* | 9.070 *(gabungan)* | 491.651 *(dominan SLTA)* | **1 : 54,2** *(Ketat di SLTA)* | 10.629 *(pemekaran)* | **38** *(38 Umum)* | Pranata Komputer Terampil (**HANYA 1 PRODI TUNGGAL `D-III TI`!** 37 kursi UPT + 1 Pusat) | Rp 5,24 – 6,55 jt | **TEROBOSAN BESAR!** Satu-satunya formasi CPNS 2026 yang **eksklusif 100% hanya untuk `D-III Teknologi Informasi`** tanpa pesaing D-III TIF/SI/MI/TK; **tanpa TOEFL di SSCASN**. Kolam 37 kursi UPT sangat strategis *(cek IPK ≥ 2,75 & syarat tinggi badan 160/155 cm di Pengumuman `SDM/SA.02.01/19/2026`)*. |
+| **#2 (1 Prodi Tunggal!)** | **Kemenimipas** *(2024: Kemenkumham)* | 9.070 *(gabungan)* | 491.651 *(dominan SLTA)* | **1 : 54,2** *(Ketat di SLTA)* | 10.629 *(pemekaran)* | **38** *(38 Umum)* | Pranata Komputer Terampil (**HANYA 1 PRODI TUNGGAL `D-III TI`!** 37 kursi UPT + 1 Pusat) | Rp 5,24 – 6,55 jt | **TEROBOSAN BESAR!** Satu-satunya formasi `D-III TI` CPNS 2026 yang **eksklusif 100% hanya untuk `D-III Teknologi Informasi`** tanpa pesaing D-III TIF/SI/MI/TK; **tanpa TOEFL di SSCASN**. Kolam 37 kursi UPT sangat strategis *(cek IPK ≥ 2,75 & syarat tinggi badan 160/155 cm di Pengumuman `SDM/SA.02.01/19/2026`)*. |
 | **#3 (Kuat / Tanpa TOEFL & Tinggi)** | **Kementerian Kehutanan** *(2024: KLHK)* | 3.066 | 37.976 | **1 : 12,4** *(Longgar)* | 70.000 ***(22,8× lipat!)*** | **112** *(101 Umum)* | Pranata SDM Aparatur (49; 15 prodi), Arsiparis (41; 77 prodi), Pranata Komputer (22; **8 prodi**) | Rp 2,49 – 6,50 jt | **Tanpa TOEFL/BMI/tinggi badan.** Paling strategis mengincar **Pranata Komputer Terampil (22 kursi, hanya 8 prodi pesaing)** di Balai luar Jawa/Indonesia Timur. |
-| **#4 (Kuota Jumbo / Daerah)** | **Kemendukbangga / BKKBN** | 1.206 | 36.373 | **1 : 30,2** *(Menengah–Ketat)* | 1.049 *(0,87×)* | **506** *(497 Umum)* | Petugas Lapangan KB Terampil (**500**; 64 prodi, 21 provinsi / 26 baris), Pranata Komputer Terampil (**6**; **8 prodi**, 6 provinsi) | Rp 2,49 – 7,55 jt | **Resmi kembali live di SSCASN.** Wajib TOEFL ITP/Prediction ≥ 450 atau IELTS ≥ 5,0 *(kecuali Papua)*. Meski 64 prodi untuk PLKB, syarat TOEFL menyaring banyak pelamar & kuota provinsi besar (Aceh 64, Jateng 58, Jatim 57, Kalbar 46, dll.). |
+| **#4 (Kuota Jumbo / Daerah)** | **Kemendukbangga / BKKBN** | 1.206 | 36.373 | **1 : 30,2** *(Menengah–Ketat)* | 1.049 *(0,87×)* | **506** *(497 Umum)* | Petugas Lapangan KB Terampil (**500**; 64 prodi, 21 provinsi / 26 baris), Pranata Komputer Terampil (**6**; **8 prodi**, 6 provinsi) | Rp 2,49 – 7,55 jt | **Live di SSCASN.** Wajib TOEFL ITP/Prediction ≥ 450 atau IELTS ≥ 5,0 *(kecuali Papua)*. Meski 64 prodi untuk PLKB, syarat TOEFL menyaring banyak pelamar & kuota provinsi besar (Aceh 64, Jateng 58, Jatim 57, Kalbar 46, dll.). |
 | **#5 (Regional & Tanpa TOEFL/Tinggi)** | **Kemendikdasmen** *(2024: Kemendikbudristek; Live SSCASN)* | 12.843 *(gabungan)* | ±66.164 *(jelang tutup)* | **~1 : 5,2** *(Longgar; dominan dosen)* | 3.187 *(pemekaran)* | **43** *(43 Umum)* | Pengolah Data & Informasi (**37**; **6 prodi** D-III IT di SNT Reg. I–IV & 4 prodi Aceh), Pranata Komputer (**3**; **3 prodi**), Arsiparis (2), Pranata Humas (1) | Rp 5,06 – 6,82 jt | **IPK ≥ 3,00, tanpa TOEFL/BMI/tinggi badan, SKB murni CAT.** Sangat menarik bagi pelamar tanpa TOEFL! **Opsi terkuat:** *Pengolah Data & Informasi* SNT Regional I (14 kursi), Regional II (10 kursi), Regional III (7 kursi), Regional IV (5 kursi) yang **hanya 6 prodi D-III IT**, atau *Prakom Terampil* Balai GTK Sulut (**2 kursi, cuma 3 prodi**). |
-| **#6 (Pusat Jakarta / Tanpa TOEFL)** | **Kementerian Koperasi** *(2024: Kemenkop UKM)* | 139 | 9.650 | **1 : 69,4** *(Sangat Ketat di 2024)* | 986 ***(7,1× lipat!)*** | **62** *(58 Umum)* | Arsiparis (48; **6 prodi**), Pranata Komputer (13; **7 prodi**), Pengolah Data (1; 4 prodi) | Rp 4,98 – 6,36 jt | **Tanpa TOEFL/BMI, 100% unit pusat Jakarta.** Kuota 2026 naik 7× lipat sehingga rasio jauh melonggar dibanding 2024. Pilih **Arsiparis Terampil pada unit berkuota 2 kursi**. |
-| **#7 (Tanpa TOEFL / Banyak Pilihan Niche)** | **Kementerian Pertanian (Kementan)** | 1.212 | 34.014 | **1 : 28,1** *(Menengah–Ketat)* | 2.364 ***(1,95× lipat)*** | **22** *(20 Umum)* | Pengolah Data & Informasi (9; 5–9 prodi), Pranata Komputer (6; **3–5 prodi**), Arsiparis (3; 6 prodi), Pranata Humas (2), Penata Laksana Barang (1; **2 prodi**), Pranata SDM (1; 4 prodi) | Rp 2,49 – 6,70 jt | **IPK ≥ 3,00, tanpa TOEFL/BMI.** Kuota 2026 hampir 2× lipat dari 2024. Opsi paling efisien: **Prakom Terampil BPP Lampung (hanya 3 prodi)**, **Prakom Pusdatin Setjen (2 kursi, 4 prodi)**, atau **Penata Laksana Barang PSEKP (hanya 2 prodi, gaji s.d. 6,70 jt)**. |
-| **#8 (Gaji Tertinggi / Usia ≤25)** | **Kementerian Keuangan (DJBC)** | 1.230 | ~39.069 | **1 : 31,8** *(Ketat)* | 1.915 *(1,56×)* | **10** *(10 Umum)* | Pengolah Data & Informasi — DJBC (**4 prodi** D-III IT murni) | **Rp 6,10 – 10,16 jt** | **PDF `PENG-1/PANREK/2026` terverifikasi:** Usia **≤ 25 th 0 bln 0 hr saat *submit***, **IPK ≥ 3,00**, **tanpa TOEFL & tanpa syarat tinggi badan/BMI/belum menikah**; ikatan dinas 5 th; SKB mencakup **Psikotes (30%, gugur) & TKK (20%, gugur)**. Gaji tertinggi & pesaing cuma 4 prodi, tapi kuota hanya **10 kursi**. |
-| **#9 (Ketat, Gaji Tinggi)** | **BPKP** | 831 | 35.278 | **1 : 42,5** *(Ketat)* | 2.007 ***(2,4× lipat)*** | **18** *(18 Umum)* | Pengolah Data & Informasi — Pusdiklatwas (**9 prodi** lintas IT, Komunikasi, Pendidikan) | **Rp 7,70 – 9,20 jt** | **IPK ≥ 3,00, tanpa TOEFL/BMI, usia s.d. 35 th.** Gaji sangat tinggi, namun kuota kecil (18 kursi) dan bersaing lintas prodi non-IT yang gemuk (*Komunikasi*, *Adm. Pendidikan*). |
-| **#10 (Sangat Sempit)** | **Kementerian Kelautan & Perikanan (KKP)** | 300 | 16.554 | **1 : 55,2** *(Sangat Ketat)* | 2.132 ***(7,1× lipat!)*** | **2** *(2 Umum)* | Pranata SDM Aparatur Terampil (**15 prodi**, 2 unit pusat @1 kursi) | Rp 6,40 – 6,90 jt | **Tanpa TOEFL/BMI.** Hanya **2 kursi** diperebutkan 15 prodi (termasuk Manajemen, Administrasi, Akuntansi/SDM). Risiko gugur sangat tinggi dibanding pilihan teratas. |
+| **#6 (BARU / IPK ≥ 2,80, PTN & LLDIKTI)** | **Kemdiktisaintek** *(2024: Kemendikbudristek; BARU PDF 3 Des)* | 12.843 *(gabungan)* | ±66.164 *(jelang tutup)* | **~1 : 5,2** *(Longgar; dominan dosen)* | 10.456 *(pemekaran)* | **42** *(41 Umum + 1 Disabilitas)* | Pranata Komputer (17; **2–12 prodi**), Pranata SDM (15; 3–18 prodi), Arsiparis (5; 4–38 prodi), PLP Terampil (3; **2–6 prodi**), Penata Laksana Barang (1; **3 prodi**), Pengolah Data (1; 10 prodi) | Rp 2,49 – 6,70 jt | **IPK ≥ 2,80 (lebih longgar!), tanpa TOEFL/BMI, SKB murni CAT, ikatan 5 th.** Banyak unit *niche* berpesaing sangat sempit: **Prakom & PLP Politeknik Negeri Jakarta (cuma 2 prodi)**, **Prakom Polnes Samarinda (3 kursi, 3 prodi)**, **Arsiparis LLDIKTI Wil. V Yogya (2 kursi, 4 prodi)**, dan **Pranata SDM LLDIKTI Wil. III (6 kursi)**. |
+| **#7 (Pusat Jakarta / Tanpa TOEFL)** | **Kementerian Koperasi** *(2024: Kemenkop UKM)* | 139 | 9.650 | **1 : 69,4** *(Sangat Ketat di 2024)* | 986 ***(7,1× lipat!)*** | **62** *(58 Umum)* | Arsiparis (48; **6 prodi**), Pranata Komputer (13; **7 prodi**), Pengolah Data (1; 4 prodi) | Rp 4,98 – 6,36 jt | **Tanpa TOEFL/BMI, 100% unit pusat Jakarta.** Kuota 2026 naik 7× lipat sehingga rasio jauh melonggar dibanding 2024. Pilih **Arsiparis Terampil pada unit berkuota 2 kursi**. |
+| **#8 (Tanpa TOEFL / Banyak Pilihan Niche)** | **Kementerian Pertanian (Kementan)** | 1.212 | 34.014 | **1 : 28,1** *(Menengah–Ketat)* | 2.364 ***(1,95× lipat)*** | **22** *(20 Umum)* | Pengolah Data & Informasi (9; 5–9 prodi), Pranata Komputer (6; **3–5 prodi**), Arsiparis (3; 6 prodi), Pranata Humas (2), Penata Laksana Barang (1; **2 prodi**), Pranata SDM (1; 4 prodi) | Rp 2,49 – 6,70 jt | **IPK ≥ 3,00, tanpa TOEFL/BMI.** Kuota 2026 hampir 2× lipat dari 2024. Opsi paling efisien: **Prakom Terampil BPP Lampung (hanya 3 prodi)**, **Prakom Pusdatin Setjen (2 kursi, 4 prodi)**, atau **Penata Laksana Barang PSEKP (hanya 2 prodi, gaji s.d. 6,70 jt)**. |
+| **#9 (Gaji Tertinggi / Usia ≤25)** | **Kementerian Keuangan (DJBC)** | 1.230 | ~39.069 | **1 : 31,8** *(Ketat)* | 1.915 *(1,56×)* | **10** *(10 Umum)* | Pengolah Data & Informasi — DJBC (**4 prodi** D-III IT murni) | **Rp 6,10 – 10,16 jt** | **PDF `PENG-1/PANREK/2026` terverifikasi:** Usia **≤ 25 th 0 bln 0 hr saat *submit***, **IPK ≥ 3,00**, **tanpa TOEFL & tanpa syarat tinggi badan/BMI/belum menikah**; ikatan dinas 5 th; SKB mencakup **Psikotes (30%, gugur) & TKK (20%, gugur)**. Gaji tertinggi & pesaing cuma 4 prodi, tapi kuota hanya **10 kursi**. |
+| **#10 (Ketat, Gaji Tinggi)** | **BPKP** | 831 | 35.278 | **1 : 42,5** *(Ketat)* | 2.007 ***(2,4× lipat)*** | **18** *(18 Umum)* | Pengolah Data & Informasi — Pusdiklatwas (**9 prodi** lintas IT, Komunikasi, Pendidikan) | **Rp 7,70 – 9,20 jt** | **IPK ≥ 3,00, tanpa TOEFL/BMI, usia s.d. 35 th.** Gaji sangat tinggi, namun kuota kecil (18 kursi) dan bersaing lintas prodi non-IT yang gemuk (*Komunikasi*, *Adm. Pendidikan*). |
+| **#11 (Sangat Sempit)** | **Kementerian Kelautan & Perikanan (KKP)** | 300 | 16.554 | **1 : 55,2** *(Sangat Ketat)* | 2.132 ***(7,1× lipat!)*** | **2** *(2 Umum)* | Pranata SDM Aparatur Terampil (**15 prodi**, 2 unit pusat @1 kursi) | Rp 6,40 – 6,90 jt | **Tanpa TOEFL/BMI.** Hanya **2 kursi** diperebutkan 15 prodi (termasuk Manajemen, Administrasi, Akuntansi/SDM). Risiko gugur sangat tinggi dibanding pilihan teratas. |
 
 ---
 
@@ -1045,19 +1279,21 @@ Per **2 Desember 2026 pukul 09.00 WIB**, API live resmi SSCASN BKN telah **pulih
 | **#1 (Terbaik / Pusat & Gaji Tinggi)** | **Badan Gizi Nasional (BGN)** | *Lembaga baru (N/A)* | *N/A (2024)* | *N/A* | 1.618 *(Baru)* | **26** *(26 Umum)* | Pranata Komputer Ahli Pertama (3 unit pusat: Pusdatin, Biro Mankin, Biro SDMO; **9 prodi** IT) | **Rp 6,90 – 8,73 jt** | **Wajib Surat Pernyataan Kesediaan Penempatan; tanpa TOEFL.** Gaji sangat tinggi, kuota dalam 3 kolam pusat yang relatif besar (tidak terpecah @1 kursi), hanya 9 prodi IT pesaing, dan karena lembaga baru banyak pelamar belum memetakannya. |
 | **#2 (Kuota Terbanyak & Luar Jawa)** | **Kementerian Kehutanan** *(2024: KLHK)* | 3.066 | 37.976 | **1 : 12,4** *(Longgar)* | 70.000 ***(22,8× lipat!)*** | **158** *(148 Umum)* | Arsiparis (102; 350 prodi), Pranata Humas (41; 101 prodi), Pranata Komputer (15; **28 prodi** IT/terkait) | Rp 2,79 – 8,00 jt | **Tanpa TOEFL.** Kuota terbesar untuk `D-IV TRPL`! Peluang sangat bagus pada **Pranata Komputer Ahli Pertama (15 kursi, 28 prodi)** atau penempatan **Balai Taman Nasional/BPHL luar Jawa** yang minim peminat. Hindari Arsiparis di Jawa jika tidak siap bersaing lintas 350 prodi. |
 | **#3 (Banyak Lokasi Daerah)** | **Kepolisian Negara RI (Polri)** | *Tidak buka umum massal 2024* | *N/A (2024)* | *N/A* | 750 *(Baru 2026)* | **52** *(51 Umum + 1 Cumlaude)* | Pranata Komputer Ahli Pertama (49 unit Mabes & Polda/Polres RI; **10–15 prodi** S-1/D-IV IT) | Rp 5,50 – 7,50 jt | **Wajib SKCK; tanpa TOEFL di SSCASN.** Persaingan keras dengan S-1 TI/SI pada unit 1 kursi di Mabes/Jawa/Bali. **Strategi terbaik:** incar **Bidtik Polda NTT (2 kursi)**, **Bidtik Polda Papua Tengah (2 kursi)**, Polda/Polres luar Jawa, atau jalur **Cumlaude Korbrimob (1 kursi)**. |
-| **#4 (Sangat Sempit)** | **Kementerian Kelautan & Perikanan (KKP)** | 300 | 16.554 | **1 : 55,2** *(Sangat Ketat)* | 2.132 ***(7,1× lipat!)*** | **2** *(2 Umum)* | Perencana Ahli Pertama (1 unit: Biro Perencanaan Setjen; **4 prodi**: D-IV TRPL, S-1 Ilmu Kelautan, S-1 PWK, S-1 Geodesi/Geomatika) | **Rp 8,00 – 8,50 jt** | **Tanpa TOEFL.** Gaji tinggi di pusat dan pesaing hanya 4 prodi (*niche*), namun kuota sangat kecil (**2 kursi**) di instansi yang historisnya ketat (1:55,2 di 2024). |
-| **#5 (Sangat Sempit / 1 Kursi)** | **Kementerian Pertanian (Kementan)** | 1.212 | 34.014 | **1 : 28,1** *(Menengah–Ketat)* | 2.364 ***(1,95× lipat)*** | **1** *(1 Umum)* | Pranata Komputer Ahli Pertama (1 unit: Balai Besar Perakitan & Modernisasi Sumber Daya Lahan Pertanian; **10 prodi** IT) | Rp 2,79 – 7,38 jt | **IPK ≥ 3,00, tanpa TOEFL.** Hanya **1 kursi** diperebutkan 10 prodi S-1/D-IV IT (termasuk S-1 TIF/Ilkom/SI). Terlalu berisiko dibanding BGN, Kemenhut, dan Polri. |
-| **#6 (Paling Sempit / 1 Kursi + TOEFL)** | **Kemendukbangga / BKKBN** | 1.206 | 36.373 | **1 : 30,2** *(Menengah–Ketat)* | 1.049 *(0,87×)* | **1** *(1 Umum)* | Pranata Komputer Ahli Pertama (1 unit: Perwakilan BKKBN Prov. Banten; **24 prodi** IT) | **Rp 2,79 – 9,02 jt** | **Resmi kembali live di SSCASN.** Wajib TOEFL ITP/Prediction ≥ 450 atau IELTS ≥ 5,0. Rentang atas gaji tinggi, namun hanya **1 kursi** di Banten diperebutkan 24 prodi S-1/D-IV IT. Sangat berisiko dibanding BGN, Kemenhut, dan Polri. |
+| **#4 (BARU / 1 Prodi Tunggal & Gaji Tertinggi!)** | **Kemdiktisaintek** *(2024: Kemendikbudristek; BARU PDF 3 Des)* | 12.843 *(gabungan)* | ±66.164 *(jelang tutup)* | **~1 : 5,2** *(Longgar; dominan dosen)* | 10.456 *(pemekaran)* | **16** *(16 Umum)* | PLP Ahli Pertama SMA Unggul Garuda (**7**; 29 prodi), Prakom Pusdatin (**5**; 21 prodi), Penelaah Teknis Itjen (2; 29 prodi), Arsiparis PNP (**1**; **2 prodi**), PLP PNP (**1**; **1 prodi tunggal!**) | **Rp 2,79 – 11,67 jt** *(SMA Garuda: Rp 9,88–11,67 jt!)* | **TEROBOSAN D-IV TRPL!** IPK ≥ 2,80. Punya **3 jalur emas berbeda**: **(1) PLP Ahli Pertama Politeknik Negeri Padang (1 kursi, EKSKLUSIF 1 PRODI TUNGGAL `D-IV TRPL` tanpa pesaing S-1/D-IV lain, tanpa TOEFL, SKB murni CAT!)** & Arsiparis PNP (2 prodi); **(2) 7 kursi SMA Unggul Garuda Baru (GAJI TERTINGGI Rp 9,88–11,67 jt; filter IELTS ≥ 5,5 / TOEFL iBT ≥ 51 & asrama menyaring ketat pelamar!)**; **(3) 5 kursi Prakom Pusdatin Setjen (pusat Jakarta, tanpa TOEFL, SKB murni CAT)**. |
+| **#5 (Sangat Sempit)** | **Kementerian Kelautan & Perikanan (KKP)** | 300 | 16.554 | **1 : 55,2** *(Sangat Ketat)* | 2.132 ***(7,1× lipat!)*** | **2** *(2 Umum)* | Perencana Ahli Pertama (1 unit: Biro Perencanaan Setjen; **4 prodi**: D-IV TRPL, S-1 Ilmu Kelautan, S-1 PWK, S-1 Geodesi/Geomatika) | **Rp 8,00 – 8,50 jt** | **Tanpa TOEFL.** Gaji tinggi di pusat dan pesaing hanya 4 prodi (*niche*), namun kuota sangat kecil (**2 kursi**) di instansi yang historisnya ketat (1:55,2 di 2024). |
+| **#6 (Sangat Sempit / 1 Kursi)** | **Kementerian Pertanian (Kementan)** | 1.212 | 34.014 | **1 : 28,1** *(Menengah–Ketat)* | 2.364 ***(1,95× lipat)*** | **1** *(1 Umum)* | Pranata Komputer Ahli Pertama (1 unit: Balai Besar Perakitan & Modernisasi Sumber Daya Lahan Pertanian; **10 prodi** IT) | Rp 2,79 – 7,38 jt | **IPK ≥ 3,00, tanpa TOEFL.** Hanya **1 kursi** diperebutkan 10 prodi S-1/D-IV IT (termasuk S-1 TIF/Ilkom/SI). Terlalu berisiko dibanding BGN, Kemenhut, Polri, dan Kemdiktisaintek. |
+| **#7 (Paling Sempit / 1 Kursi + TOEFL)** | **Kemendukbangga / BKKBN** | 1.206 | 36.373 | **1 : 30,2** *(Menengah–Ketat)* | 1.049 *(0,87×)* | **1** *(1 Umum)* | Pranata Komputer Ahli Pertama (1 unit: Perwakilan BKKBN Prov. Banten; **24 prodi** IT) | **Rp 2,79 – 9,02 jt** | **Live di SSCASN.** Wajib TOEFL ITP/Prediction ≥ 450 atau IELTS ≥ 5,0. Rentang atas gaji tinggi, namun hanya **1 kursi** di Banten diperebutkan 24 prodi S-1/D-IV IT. Sangat berisiko dibanding BGN, Kemenhut, Polri, dan Kemdiktisaintek. |
 
-> **Update Final Live SSCASN untuk `D-IV TRPL` (2 Des 2026):** Seluruh 6 instansi baru yang masuk live SSCASN — **Kemenimipas** *(9 Prakom hanya `D-IV/S-1 TI`)*, **BIN** *(D-IV IT tanpa TRPL)*, **BPS** *(283 Prakom tanpa TRPL)*, **Kemendikdasmen**, **Kemenkes**, dan **Kemenag** — **terkonfirmasi final `0` formasi `D-IV TRPL`**. Dengan demikian, **Badan Gizi Nasional (26 kursi)**, **Kemenhut (158 kursi, khususnya 15 Prakom)**, dan **Polri (52 kursi)** tetap menjadi tiga opsi utama `D-IV TRPL` sambil menunggu 2 instansi terakhir (**Kemdiktisaintek** & **Kemenpora**).
+> **Update Terverifikasi untuk `D-IV TRPL` (7 Des 2026):** Masuknya **Kemdiktisaintek (`+16` kursi)** mengubah peta `D-IV TRPL` secara signifikan: kini tersedia **1 kursi eksklusif 1 prodi tunggal `D-IV TRPL`** (*PLP Ahli Pertama Politeknik Negeri Padang*), **7 kursi bergaji tertinggi Rp 9,88–11,67 jt** (*SMA Unggul Garuda Baru*, wajib IELTS ≥ 5,5 / TOEFL iBT ≥ 51 / PTE ≥ 45,4 & asrama), dan **5 kursi pusat tanpa TOEFL** (*Prakom Pusdatin Setjen*). Pilihan utama `D-IV TRPL` kini mengerucut pada **BGN (26 kursi)**, **Kemenhut (158 kursi)**, **Polri (52 kursi)**, dan **Kemdiktisaintek (16 kursi)** sambil menunggu **1 instansi terakhir (Kemenpora)** serta sinkronisasi Kemdiktisaintek ke portal SSCASN.
 
-> **Rekomendasi Timing:** Sebanyak **22 dari 24 instansi pusat** kini sudah **100% live di SSCASN** — tinggal **2 instansi** yang belum tayang (**Kemdiktisaintek [10.456 formasi, target tayang 3 Des 2026]** & **Kemenpora**). Karena pendaftaran baru ditutup **21 Desember 2026**, sebaiknya tunggu **Kemdiktisaintek (target besok 3 Des)** dan **Kemenpora** masuk SSCASN agar seluruh 24/24 peta peluang final sebelum klik *Akhiri Pendaftaran (Submit)*.
+> **Rekomendasi Timing:** Sebanyak **23 dari 24 instansi pusat** kini sudah terverifikasi rinciannya (**22 live SSCASN + 1 PDF resmi Kemdiktisaintek**) — tinggal **1 instansi terakhir (Kemenpora)** yang belum rilis dan sinkronisasi data **Kemdiktisaintek** ke API/daftar formasi SSCASN. Karena pendaftaran baru ditutup **21 Desember 2026**, sebaiknya tunggu **Kemdiktisaintek tampil di SSCASN** dan **Kemenpora** rilis agar seluruh 24/24 peta peluang 100% final sebelum klik *Akhiri Pendaftaran (Submit)*.
 
 ### Tautan Resmi & Pengumuman PDF yang Sudah Diverifikasi
 - **Portal Utama & Daftar Formasi SSCASN:** [https://sscasn.bkn.go.id/daftar-formasi](https://sscasn.bkn.go.id/daftar-formasi)
 - **Buat Akun & Login SSCASN 2026:** [https://daftar-sscasn.bkn.go.id/akun](https://daftar-sscasn.bkn.go.id/akun)
+- **Kemdiktisaintek (BARU PDF Resmi 429 hal. — +42 D-III TI / +16 D-IV TRPL):** [osdm.kemdiktisaintek.go.id/pengadaan](https://osdm.kemdiktisaintek.go.id/pengadaan) | [PDF 4471/DST/A3/KP.01.00/2026 (429 hal.)](https://osdm.kemdiktisaintek.go.id/pengadaan/uploads/announcements/PENGUMUMAN-SELEKSI-PENERIMAAN-CPNS-KEMDIKTISAINTEK-TA-2026-u-3cda8211ffc8.pdf) *(Helpdesk ULT: `126`, email `ult@kemdiktisaintek.go.id`)*
 - **Kejaksaan RI (PDF Resmi 2026):** [PENG-1_2026_Pengadaan_CPNS_2026_signed.pdf](https://rekrutmen.kejaksaan.go.id/media/pengumuman/2026/PENG-1_2026_Pengadaan_CPNS_2026_signed.pdf) *(Helpdesk WA: `08111919414`)*
-- **Kemenimipas (Live SSCASN 2 Des — +38 D-III TI [1 Prodi Tunggal!] / 0 D-IV TRPL):** [seleksicasn.kemenimipas.go.id](https://seleksicasn.kemenimipas.go.id) *(Pengumuman `SDM/SA.02.01/19/2026`)*
+- **Kemenimipas (Live SSCASN — +38 D-III TI [1 Prodi Tunggal!] / 0 D-IV TRPL):** [seleksicasn.kemenimipas.go.id](https://seleksicasn.kemenimipas.go.id) *(Pengumuman `SDM/SA.02.01/19/2026`)*
 - **BPKP (Portal & PDF Resmi 2026):** [rekrutmen.bpkp.go.id](https://rekrutmen.bpkp.go.id) | [Pengumuman Utama](https://storage-sdm.bpkp.go.id/rekrutmen/cms-public/assets/42831bd0a1570ec06f14c3985ee3d08314e11fdcf84323737e6a097634f9cd4b.pdf) | [Lampiran I](https://storage-sdm.bpkp.go.id/rekrutmen/cms-public/assets/f2565f03cc8e104f3ba99827bff10cea40adcc1c18b3dacfca94969367ee40e6.pdf)
 - **Kementerian Pertanian (Portal Formasi & PDF Resmi 2026):** [casn.pertanian.go.id/2026/formasi](https://casn.pertanian.go.id/2026/formasi?jalur=CPNS) | [PDF B-3728/KP.110/A2/11/2026](https://casn.pertanian.go.id/berkas/01a229d1-adaa-7c41-9d0c-3d29e7ffad16/pengumuman-cpns-kementan-tahun-2026.pdf) *(Helpdesk: `082123443490`, email `casn@pertanian.go.id`)*
 - **Kemendikdasmen (Live SSCASN & PDF Resmi 2026 — +43 D-III TI / 0 D-IV TRPL):** [casn.kemendikdasmen.go.id/cpns/cpns2026](https://casn.kemendikdasmen.go.id/cpns/cpns2026) | [PDF 26289/B/MDM.A/KP.01.01/2026 (157 hal.)](https://casn.kemendikdasmen.go.id/download/pdf/casn2026/Pengumuman%20Pengadaan%20CPNS%20TA%202026_lamp2.pdf) *(Helpdesk: `177`, email `pengaduan@kemendikdasmen.go.id`)*
@@ -1066,7 +1302,7 @@ Per **2 Desember 2026 pukul 09.00 WIB**, API live resmi SSCASN BKN telah **pulih
 - **Kemendukbangga / BKKBN (Live SSCASN — Pengumuman `7608/KP.02.02/B4/2026`):** [kemendukbangga.go.id](https://kemendukbangga.go.id) / [bkkbn.go.id](https://www.bkkbn.go.id)
 - **Kemenkes (Live SSCASN & PDF Resmi `KP.01.02/A/19423/2026` — 0 D-III TI / 0 D-IV TRPL):** [casn.kemkes.go.id](https://casn.kemkes.go.id) | [PDF Pengumuman CPNS 2026](https://casn.kemkes.go.id/documents26/cpns/Pengumuman_Pengadaan_CPNS_2026.pdf)
 - **Kemenag (Live SSCASN — Pengumuman `1/SJ/KP.00.1/Peng/11/2026`, 100% Dosen S-2/S-3, 0 D-III TI / 0 D-IV TRPL):** [kemenag.go.id](https://kemenag.go.id)
-- **BIN (Live SSCASN 2 Des — Pengumuman `PENG-01/PANSEL CPNS/XI/2026`, 0 D-III TI / 0 D-IV TRPL):** [bin.go.id](https://www.bin.go.id)
+- **BIN (Live SSCASN — Pengumuman `PENG-01/PANSEL CPNS/XI/2026`, 0 D-III TI / 0 D-IV TRPL):** [bin.go.id](https://www.bin.go.id)
 - **BPK (PDF Resmi 2026 — tidak ada D-III TI/D-IV TRPL):** [1-S.Peng CPNS BPK TA 2026](https://rekrutmen-asn.bpk.go.id/wp-content/uploads/2026/11/1-S.Peng-Pengumuman-Tentang-Pengadaan-Calon-Pegawai-Negeri-Sipil-Pada-Pelaksana-Badan-Pemeriksa-Keuangan-TA-2026.pdf)
 - **Kementerian Hukum (PDF Resmi 2026 — tidak ada D-III TI/D-IV TRPL):** [casn.kemenkum.go.id](https://casn.kemenkum.go.id/pengumuman/pengumuman-seleksi-pengadaan-cpns-kementerian-hukum-t-a-2026)
 - **Kementerian Luar Negeri (Portal Resmi 2026 — tidak ada D-III TI/D-IV TRPL):** [e-casn.kemlu.go.id](https://e-casn.kemlu.go.id/pengumuman/detail/343243399)
@@ -1085,6 +1321,7 @@ Per **2 Desember 2026 pukul 09.00 WIB**, API live resmi SSCASN BKN telah **pulih
 - [ ] *(Khusus BGN)* Siapkan **Surat Pernyataan Kesediaan Penempatan**
 - [ ] *(Khusus Kementan)* Pastikan **IPK ≥ 3,00** (D-III/D-IV/S-1); jalur Disabilitas wajib Surat Dokter RS Pemerintah/Puskesmas + tautan video aktivitas 3–5 menit
 - [ ] *(Khusus Kemendikdasmen — D-III TI)* Pastikan **IPK ≥ 3,00** (non-Guru), transkrip asli (bukan transkrip sementara), tanpa TOEFL/BMI, SKB murni CAT
+- [ ] *(Khusus Kemdiktisaintek — D-III TI & D-IV TRPL)* Pastikan **IPK ≥ 2,80** (Tendik & Teknis), ijazah & transkrip asli (bukan SKL sementara), ikatan pengabdian 5 tahun; khusus **SMA Unggul Garuda Baru (D-IV TRPL)** wajib **IELTS ≥ 5,5 / TOEFL iBT ≥ 51 / PTE ≥ 45,4**, bersedia tinggal di asrama, & siap SKB Psikotes (gugur) + Wawancara *(unit PTN/LLDIKTI/Pusat tanpa TOEFL & SKB murni CAT)*
 - [ ] *(Khusus Kemenkeu DJBC — D-III TI)* Pastikan **IPK ≥ 3,00**, usia **maks. 25 th 0 bln 0 hr saat *submit*** (pendaftaran tutup 21 Des 2026), tanpa TOEFL/tinggi badan, siap **Psikotes & TKK (sistem gugur)**
 
 ---
@@ -1100,3 +1337,4 @@ Per **2 Desember 2026 pukul 09.00 WIB**, API live resmi SSCASN BKN telah **pulih
 | **30 Nov 2026, 14:25** | 15 / 24 CPNS Live SSCASN *(17/24 termasuk BKKBN & BPS)* | 91.596 | 746 live *(1.252 incl. BKKBN)* | 239 live *(240 incl. BKKBN)* | **Verifikasi penuh PDF Resmi Kemenkeu `PENG-1/PANREK/2026` (20 hal.) + konfirmasi tertulis Kemenkeu PRIME:** Lampiran No. 108 (`Pengolah Data & Informasi` DJBC, 10 kursi D-III TI) mensyaratkan **IPK ≥ 3,00**, **usia maks. 25 th 0 bln 0 hr saat *submit*** (pendaftaran tutup 21 Des 2026), **tanpa TOEFL & tanpa syarat tinggi badan/BMI/belum menikah**, ikatan dinas 5 tahun, dan SKB meliputi **CAT 50% + Psikotes 30% (gugur) + TKK 20% (gugur)**. |
 | **1 Des 2026, 09:00** | **15 / 24 SSCASN** *(API 502; +7 portal/PDF resmi = **22 / 24**)* | **91.596 live** *(132.498 total 22 instansi)* | **1.295** *(+43 Kemendikdasmen; 746 live + 506 BKKBN + 43 PDF)* | **240** *(239 live + 1 BKKBN)* | API live SSCASN sedang **HTTP 502 Bad Gateway**, namun **+5 instansi & Lampiran 1 BPS terverifikasi dari portal resmi:** **(1) Kemendikdasmen** (`26289/B/MDM.A/KP.01.01/2026`, 3.187 kuota → **`+43` D-III TI** 100% Umum: 37 *Pengolah Data & Informasi* [36 di SNT Reg. I–IV, 6 prodi IT; 1 Aceh], 3 *Prakom Terampil* [3 prodi], 2 *Arsiparis*, 1 *Pranata Humas*; IPK ≥ 3,00, tanpa TOEFL/BMI, SKB CAT; **`0` D-IV TRPL**); **(2) Lampiran 1 BPS (184 hal.)** terkonfirmasi final **`0` D-III TI & `0` D-IV TRPL** (283 Prakom tanpa `D-IV TRPL`); **(3) Kemenkes** (`KP.01.02/A/19423/2026`, 12.612 kuota, 100% Medis/Nakes → **`0`/`0`**); **(4) Kemenag** (`1/SJ/KP.00.1/Peng/11/2026`, 5.840 kuota, 100% Dosen S-2/S-3 → **`0`/`0`**); **(5) Kemenimipas** (`SDM/SA.02.01/19/2026`, 10.629 kuota) & **BIN** (`PENG-01/PANSEL CPNS/XI/2026`, 300 kuota) resmi rilis pengumuman (menunggu verifikasi kode prodi eksak saat API SSCASN pulih). Sisa belum rilis: **Kemdiktisaintek** (target SSCASN 3 Des) & **Kemenpora**. |
 | **2 Des 2026, 09:00** | **22 / 24 CPNS Live SSCASN** *(+7 live; API pulih via endpoint event)* | **132.498** *(21.429 baris live; PPPK Kemensos dipisah ke event Sekolah Rakyat)* | **1.333** *(+38 Kemenimipas; 100% live di 10 instansi)* | **240** *(tetap; 100% live di 6 instansi)* | **API SSCASN pulih penuh** (`/portal/api/event` + `/portal/api/spf/01a1f6d0-b9de-7098-8ffc-ea929f5ad285`), **22/24 instansi CPNS 100% live:** **(1) Kemenimipas BARU LIVE** (`10.629` kuota) → membuka **`+38` D-III TI** (*Pranata Komputer Terampil*, 100% Umum: 37 UPT + 1 Pusat, gaji Rp 5,24–6,55 jt, **eksklusif 1 prodi tunggal `D-III TEKNOLOGI INFORMASI` tanpa pesaing prodi lain!**) & terkonfirmasi **`0` D-IV TRPL** (9 Prakom Ahli Pertama hanya `D-IV/S-1 TI`); **(2) Kemendukbangga/BKKBN kembali live** (`506` D-III TI & `1` D-IV TRPL); **(3) Kemendikdasmen resmi live** (`43` D-III TI, 100% identik dengan PDF; `0` D-IV TRPL); **(4) BIN (`300`), BPS (`7.285`), Kemenkes (`12.612`), & Kemenag (`5.840`) resmi live** dan seluruhnya terkonfirmasi final **`0` D-III TI & `0` D-IV TRPL**. Sisa 2 instansi belum rilis/tayang: **Kemdiktisaintek** *(10.456 formasi, target 3 Des)* & **Kemenpora**. |
+| **7 Des 2026, 13:00** | **22 / 24 Live SSCASN** *(+1 PDF resmi Kemdiktisaintek = **23 / 24**)* | **132.498 live** *(142.954 total 23 instansi)* | **1.375** *(+42 Kemdiktisaintek; 1.333 live)* | **256** *(+16 Kemdiktisaintek; 240 live)* | API live SSCASN tetap **22/24** (`21.429` baris / `132.498` kuota, stabil), namun **Kemdiktisaintek resmi merilis PDF `4471/DST/A3/KP.01.00/2026` (429 hal., `6.772` baris, `10.456` kuota)** di `osdm.kemdiktisaintek.go.id/pengadaan`: **(1) `+42` D-III TI** (41 Umum, 1 Disabilitas; 6 jabatan di 27 unit PTN/LLDIKTI/Pusat; IPK ≥ 2,80, tanpa TOEFL/BMI, SKB murni CAT; mencakup PNJ 2 prodi & Polnes 3 kursi/3 prodi); **(2) `+16` D-IV TRPL** (100% Umum; 5 jabatan di 11 unit — mencakup **1 kursi EKSKLUSIF 1 prodi tunggal `D-IV TRPL`** di Politeknik Negeri Padang [PLP Ahli Pertama], 1 kursi 2 prodi Arsiparis PNP, **7 kursi bergaji tertinggi Rp 9,88–11,67 jt** di SMA Unggul Garuda Baru [wajib IELTS ≥ 5,5/TOEFL iBT ≥ 51 & asrama], 5 kursi Prakom Pusdatin Setjen, & 2 kursi Penelaah Teknis Itjen). Sisa **1 instansi terakhir** belum rilis/tayang: **Kemenpora**. |
